@@ -1,14 +1,14 @@
 {
- "name": "Code de poche",
- "short_name": "Code",
- "description": "Cours, examens blancs, panneaux et astuces pour le code de la route.",
+ "name": "Les Bousquetaires",
+ "short_name": "Bousquetaires",
+ "description": "Apprendre le code de la route pas à pas : leçons, quiz, examens blancs et panneaux.",
  "lang": "fr",
  "id": "./",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
  "background_color": "#ffffff",
- "theme_color": "#0b4ea2",
+ "theme_color": "#ffc72c",
  "icons": [
   {
    "src": "icone-192.png",

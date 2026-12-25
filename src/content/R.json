@@ -42,6 +42,11 @@
        "Aucune : ils servent à être vu",
        "Véhicule arrêté dans un endroit mal éclairé"
       ]
+     ],
+     "img": [
+      "v:feux-croisement",
+      "v:feux-route",
+      "v:feux-position"
      ]
     },
     {
@@ -381,6 +386,10 @@
        "Rond bleu avec roue et chaînes",
        "Chaînes montées sur au moins 2 roues motrices, dès le panneau"
       ]
+     ],
+     "img": [
+      "p:B58",
+      "p:B26"
      ]
     },
     {
@@ -784,6 +793,11 @@
        "Allure du pas",
        "Prioritaires ; véhicules admis seulement par exception"
       ]
+     ],
+     "img": [
+      "p:B30",
+      "p:B52",
+      "p:B54"
      ]
     },
     {

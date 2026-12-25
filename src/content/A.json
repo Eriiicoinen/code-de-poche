@@ -242,6 +242,12 @@
        "Ne répond pas, ne respire pas",
        "massage cardiaque et défibrillateur"
       ]
+     ],
+     "img": [
+      "i:garrot",
+      "i:alerter",
+      "i:pls",
+      "i:massage"
      ]
     },
     {

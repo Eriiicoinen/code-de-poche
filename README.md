@@ -1,6 +1,8 @@
-# Code de poche
+# Les Bousquetaires
 
-Application autonome pour préparer le code de la route français (permis B) : cours, examens blancs, panneaux, astuces, révision espacée. Contenu, questions et dessins originaux, sur le programme officiel des 10 thèmes. Aucune affiliation avec un éditeur ou une auto-école.
+*Un code pour tous, tous pour le code !*
+
+Application autonome pour préparer le code de la route français (permis B). On avance sur un parcours de 12 étapes : une idée, une image, une question, puis un duel. S'y ajoutent des examens blancs, un mémo des panneaux et une révision espacée. Contenu, questions et dessins originaux, sur le programme officiel des 10 thèmes. Aucune affiliation avec un éditeur ou une auto-école.
 
 **Application : https://eriiicoinen.github.io/code-de-poche/**
 
@@ -20,10 +22,10 @@ Sur iPhone, un fichier HTML reçu par message s'ouvre en simple aperçu, sans Ja
 ## Organisation
 - `FACTS.md` : règles et chiffres de référence, avec leur source. À relire à chaque changement de réglementation.
 - `SPEC.md` : format du contenu et vocabulaire des scènes.
-- `src/content/*.json` : leçons, questions, astuces, cartes. Garder les identifiants : la progression des utilisateurs y est rattachée.
-- `src/panneaux.js`, `src/illus.js`, `src/scenes.js` : dessins SVG générés par le code.
+- `src/content/*.json` : leçons, questions, astuces, cartes. Garder les identifiants, ainsi que la clé `code-de-poche-1` et le nom du dépôt (ancien nom de l'application) : la progression des utilisateurs y est rattachée.
+- `src/panneaux.js`, `src/illus.js`, `src/scenes.js`, `src/carte.js` (parcours et mascotte) : dessins SVG générés par le code.
 - `src/app.js`, `src/app.css` : application.
 
 Chaque envoi sur la branche `main` met en ligne le dossier `dist/` (GitHub Pages) : lancer `build` avant.
 
-Police Overpass, licence SIL Open Font License (`src/OFL.txt`).
+Polices Lexend et Overpass, licence SIL Open Font License (`src/OFL.txt`).

@@ -53,6 +53,14 @@
        "Route prioritaire",
        "Priorité"
       ]
+     ],
+     "img": [
+      "p:A1a",
+      "p:B14",
+      "p:C1a",
+      "p:AB3a",
+      "p:AB4",
+      "p:AB6"
      ]
     },
     {
@@ -256,6 +264,12 @@
        "Selon la ligne la plus proche de vous",
        "Deux lignes côte à côte"
       ]
+     ],
+     "img": [
+      "l:discontinue",
+      "l:dissuasion",
+      "l:continue",
+      "l:mixte"
      ]
     },
     {
@@ -414,6 +428,12 @@
        "Orange clignotant",
        "Prudence : panneaux, sinon priorité à droite"
       ]
+     ],
+     "img": [
+      "p:R11-rouge",
+      "p:R11-orange",
+      "p:R11-vert",
+      "p:R11-oc"
      ]
     },
     {
@@ -598,21 +618,23 @@
        "Stop",
        "Je m'arrête, puis je cède à droite et à gauche"
       ]
+     ],
+     "img": [
+      "p:AB1",
+      "p:AB2",
+      "p:AB6",
+      "p:AB7",
+      "p:AB3a",
+      "p:AB4"
      ]
     },
     {
      "t": "panneaux",
      "codes": [
-      "AB1",
-      "AB2",
-      "AB6",
-      "AB7",
-      "AB3a",
-      "AB4",
       "AB3b:150 m",
       "AB5"
      ],
-     "legende": "Les deux derniers annoncent un cédez-le-passage et un stop plus loin"
+     "legende": "Ces deux panneaux annoncent un cédez-le-passage et un stop plus loin"
     },
     {
      "t": "h",
