@@ -1,0 +1,5453 @@
+{
+ "theme": "L",
+ "lecons": [
+  {
+   "id": "L-01",
+   "titre": "Lire la signalisation",
+   "min": 10,
+   "intro": "Un panneau se comprend en une seconde si vous savez lire sa forme, sa couleur et son panonceau. Cette leçon vous donne la grille de lecture qui servira partout ailleurs.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Une forme, une famille"
+    },
+    {
+     "t": "p",
+     "x": "Avant même de voir le dessin, la **forme** vous dit ce que l'on attend de vous : vous méfier, obéir ou vous informer. Le stop et le cédez-le-passage ont même une forme unique : on les reconnaît de dos ou couverts de neige."
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Forme",
+      "Message",
+      "Exemple"
+     ],
+     "lignes": [
+      [
+       "Triangle, pointe en haut",
+       "Danger",
+       "Virage, école"
+      ],
+      [
+       "Rond",
+       "Ordre : interdiction ou obligation",
+       "Vitesse limitée"
+      ],
+      [
+       "Carré ou rectangle",
+       "Indication",
+       "Parking, impasse"
+      ],
+      [
+       "Triangle, pointe en bas",
+       "Céder le passage",
+       "Cédez-le-passage"
+      ],
+      [
+       "Octogone",
+       "Arrêt obligatoire",
+       "Stop"
+      ],
+      [
+       "Losange jaune",
+       "Route prioritaire",
+       "Priorité"
+      ]
+     ]
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "A1a",
+      "B14:70",
+      "B21-1",
+      "C1a",
+      "AB3a",
+      "AB4",
+      "AB6"
+     ],
+     "legende": "Un représentant de chaque famille"
+    },
+    {
+     "t": "h",
+     "x": "Ce que disent les couleurs"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Rond à bord rouge** : interdiction, même si le fond est bleu comme pour le stationnement interdit.",
+      "**Rond à fond bleu, sans bord rouge** : obligation.",
+      "**Rond blanc barré de noir** : fin d'une interdiction.",
+      "**Rond bleu barré de rouge** : fin d'une obligation.",
+      "**Fond jaune** sur un panneau de danger ou de direction : signalisation temporaire, le plus souvent des travaux. Elle l'emporte sur la signalisation habituelle."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "À quelle distance se trouve le danger ?"
+    },
+    {
+     "t": "chiffre",
+     "n": "150",
+     "u": "m",
+     "x": "Le panneau est placé avant le danger, pour vous laisser le temps de ralentir : environ 150 m avant hors agglomération, environ 50 m avant en agglomération."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "campagne",
+      "temps": "jour",
+      "voies": "simple",
+      "axe": "continue",
+      "virage": "droite",
+      "panneaux": [
+       [
+        "A1a",
+        "M1:300 m"
+       ]
+      ]
+     },
+     "legende": "Un panonceau de distance remplace la règle des 150 m : ici, le virage commence à environ 300 m."
+    },
+    {
+     "t": "h",
+     "x": "Où commence et où finit une interdiction ?"
+    },
+    {
+     "t": "p",
+     "x": "Une interdiction ou une obligation s'applique **à partir du panneau**. En règle générale, elle prend fin à la prochaine intersection ou au panneau de fin. Un panneau de **zone** va plus loin : il s'applique dans toutes les rues, intersections comprises, jusqu'au panneau de sortie de zone."
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "B31",
+      "B33:70",
+      "B34",
+      "B30",
+      "B51",
+      "B6b1",
+      "B50a"
+     ],
+     "legende": "Fins d'interdiction, puis entrées et sorties de zone"
+    },
+    {
+     "t": "attention",
+     "x": "Le panneau de fin de toutes les interdictions ne concerne que les véhicules **en mouvement** : vitesse, dépassement, klaxon. Il ne met pas fin à une interdiction de stationner."
+    },
+    {
+     "t": "h",
+     "x": "Le panonceau : la précision qui change tout"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Panonceau",
+      "Ce qu'il précise"
+     ],
+     "lignes": [
+      [
+       "Distance seule (150 m)",
+       "Où commence le danger"
+      ],
+      [
+       "Distance entre deux flèches",
+       "Longueur de la section concernée"
+      ],
+      [
+       "Silhouette (camion, vélo…)",
+       "Usagers concernés"
+      ],
+      [
+       "Flèche",
+       "Direction ou côté concerné"
+      ],
+      [
+       "Texte",
+       "Jours, heures, exceptions"
+      ]
+     ]
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "M1:150 m",
+      "M2:800 m",
+      "M4f",
+      "M6h",
+      "M9z:sauf riverains"
+     ],
+     "legende": "Quelques panonceaux courants"
+    },
+    {
+     "t": "h",
+     "x": "Suivre une direction"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Fond bleu** : itinéraire par autoroute.",
+      "**Fond vert** : grande liaison entre villes importantes.",
+      "**Fond blanc** : destination locale.",
+      "**Fond jaune** : déviation ou itinéraire temporaire.",
+      "Les **cartouches** donnent le type de route : rouge pour nationale ou autoroute, jaune pour départementale, blanc pour communale, vert pour européenne."
+     ]
+    }
+   ],
+   "retenir": [
+    "Triangle = danger, rond = ordre, carré = information.",
+    "Bord rouge = interdiction ; fond bleu = obligation ; barre = fin.",
+    "Danger à environ 150 m hors agglomération, 50 m en agglomération, sauf panonceau.",
+    "Un panneau de zone reste valable après les intersections, jusqu'à la sortie de zone.",
+    "Le panonceau à deux flèches donne une longueur, pas une distance.",
+    "La signalisation temporaire jaune l'emporte sur la signalisation permanente."
+   ]
+  },
+  {
+   "id": "L-02",
+   "titre": "Les marquages au sol",
+   "min": 9,
+   "intro": "La route vous parle aussi par terre. Les lignes disent où rouler, ce que vous pouvez franchir et où vous arrêter.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Blanc ou jaune ?"
+    },
+    {
+     "t": "p",
+     "x": "Le marquage permanent est **blanc**. Le **jaune** sert surtout à deux choses : les lignes temporaires d'un chantier, qui remplacent alors les blanches, et les interdictions au bord du trottoir."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Bord de trottoir **jaune continu** : ni arrêt, ni stationnement.",
+      "Bord de trottoir **jaune discontinu** : arrêt possible, stationnement interdit."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Les lignes entre les voies"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Ligne",
+      "Puis-je la franchir ?",
+      "Repère"
+     ],
+     "lignes": [
+      [
+       "Discontinue",
+       "Oui, si c'est sans danger",
+       "Traits espacés"
+      ],
+      [
+       "De dissuasion",
+       "Seulement pour dépasser un véhicule très lent",
+       "Traits rapprochés"
+      ],
+      [
+       "Continue",
+       "Non, ni franchir ni chevaucher",
+       "Trait plein"
+      ],
+      [
+       "Mixte",
+       "Selon la ligne la plus proche de vous",
+       "Deux lignes côte à côte"
+      ]
+     ]
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "campagne",
+      "temps": "jour",
+      "voies": "simple",
+      "axe": "mixte-moi",
+      "vehicules": [
+       {
+        "t": "tracteur",
+        "ou": "devant"
+       }
+      ]
+     },
+     "legende": "Ligne mixte : la partie discontinue est de votre côté, vous pouvez la franchir pour dépasser."
+    },
+    {
+     "t": "astuce",
+     "x": "Devant une ligne mixte, ne regardez que la ligne **la plus proche de vous**. L'autre s'adresse à ceux d'en face. Après un dépassement autorisé, vous avez toujours le droit de revenir dans votre voie."
+    },
+    {
+     "t": "h",
+     "x": "L'exception des cyclistes"
+    },
+    {
+     "t": "p",
+     "x": "Pour dépasser un cycliste, vous pouvez **chevaucher** une ligne continue, donc rouler en partie de l'autre côté, si la visibilité est suffisante et si personne n'arrive en face. Chevaucher ne veut pas dire franchir entièrement."
+    },
+    {
+     "t": "h",
+     "x": "Les flèches"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Flèches de rabattement** : courbées vers la droite, au milieu de la chaussée, elles annoncent souvent une ligne continue. Terminez votre dépassement et rabattez-vous.",
+      "**Flèches de sélection** : peintes dans une file avant une intersection, elles imposent la direction à suivre depuis cette file.",
+      "Si vous êtes dans la mauvaise file, suivez la flèche et corrigez votre itinéraire plus loin."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Les lignes où l'on s'arrête"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Bande blanche continue et large** en travers : ligne de stop, arrêt obligatoire avant la ligne.",
+      "**Bande discontinue** en travers : cédez-le-passage, arrêt seulement si quelqu'un arrive.",
+      "**Ligne au pied d'un feu** : je m'arrête avant elle quand le feu est rouge.",
+      "**Sas vélo** : espace réservé aux cyclistes entre deux lignes devant un feu. Les voitures s'arrêtent avant la première ligne."
+     ]
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "campagne",
+      "temps": "jour",
+      "voies": "simple",
+      "axe": "continue",
+      "intersection": true,
+      "sol": "stop",
+      "panneaux": [
+       "AB4"
+      ]
+     },
+     "legende": "Panneau et bande continue au sol : l'arrêt est obligatoire, avant la ligne."
+    },
+    {
+     "t": "h",
+     "x": "Les espaces réservés"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Bande cyclable** : partie de chaussée réservée aux cyclistes. Une voiture n'y roule pas, n'y stationne pas et ne s'y arrête pas.",
+      "**Voie de bus** : réservée aux transports en commun et aux usagers autorisés par la signalisation.",
+      "**Passage piéton** : priorité au piéton engagé ou qui montre clairement son intention de traverser.",
+      "**Zigzag jaune** : emplacement d'arrêt de bus. On n'y stationne pas."
+     ]
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "B27a",
+      "B22a",
+      "C113"
+     ],
+     "legende": "Voie de bus, piste cyclable obligatoire, piste ou bande conseillée"
+    },
+    {
+     "t": "attention",
+     "x": "Franchir une ligne continue coûte 3 points, la chevaucher sans y être autorisé 1 point."
+    }
+   ],
+   "retenir": [
+    "Ligne continue : je ne la franchis pas et je ne la chevauche pas, sauf pour dépasser un cycliste (chevauchement seul).",
+    "Ligne mixte : la ligne la plus proche de moi décide.",
+    "Ligne de dissuasion : seulement pour dépasser un véhicule très lent.",
+    "Les flèches de rabattement annoncent souvent une ligne continue.",
+    "En chantier, je suis les lignes jaunes.",
+    "Trottoir : jaune continue = rien ; jaune discontinue = arrêt seulement."
+   ]
+  },
+  {
+   "id": "L-03",
+   "titre": "Les feux et les agents",
+   "min": 8,
+   "intro": "Quand la circulation devient dense, un feu ou un agent prend le relais des panneaux. Encore faut-il savoir lequel écouter en premier.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Qui commande ?"
+    },
+    {
+     "t": "ol",
+     "x": [
+      "L'**agent** qui règle la circulation.",
+      "Les **feux**.",
+      "Les **panneaux** de priorité.",
+      "À défaut, la **règle générale** : priorité à droite."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Le niveau du dessus annule celui du dessous. Un panneau de priorité fixé sous un feu tricolore ne compte donc que si le feu est éteint ou clignote à l'orange."
+    },
+    {
+     "t": "h",
+     "x": "Le feu tricolore"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Feu",
+      "Ce que vous faites"
+     ],
+     "lignes": [
+      [
+       "Rouge",
+       "Arrêt avant la ligne ou au pied du feu"
+      ],
+      [
+       "Orange fixe",
+       "Arrêt, sauf si vous ne pouvez plus freiner sans danger"
+      ],
+      [
+       "Vert",
+       "Passage, si l'intersection est dégagée"
+      ],
+      [
+       "Orange clignotant",
+       "Prudence : panneaux, sinon priorité à droite"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "Le feu vert ne donne pas tous les droits. En tournant, vous laissez passer les piétons qui traversent la rue où vous entrez. À gauche, vous cédez aussi le passage aux véhicules d'en face."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "croisement",
+      "forme": "croix",
+      "moi": {
+       "vers": "gauche"
+      },
+      "autres": [
+       {
+        "id": "A",
+        "de": "face",
+        "vers": "moi",
+        "couleur": "rouge"
+       }
+      ],
+      "feux": {
+       "moi": "vert",
+       "face": "vert",
+       "gauche": "rouge",
+       "droite": "rouge"
+      }
+     },
+     "legende": "Mon feu est vert, celui de A aussi. Je tourne à gauche : je laisse passer A."
+    },
+    {
+     "t": "h",
+     "x": "Ne pas bloquer l'intersection"
+    },
+    {
+     "t": "p",
+     "x": "Si la file est arrêtée de l'autre côté, **attendez avant l'intersection**, même au vert. Sinon, vous bloquerez les autres rues quand leur feu passera au vert."
+    },
+    {
+     "t": "h",
+     "x": "Les signaux particuliers"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Rouge clignotant** : arrêt absolu. On le trouve aux passages à niveau et aux ponts mobiles.",
+      "**Flèche dans le feu** : le feu ne concerne que la direction indiquée.",
+      "**Croix rouge au-dessus d'une voie** : voie fermée. **Flèche verte vers le bas** : voie ouverte. **Flèche oblique** : quittez la voie dans le sens de la flèche.",
+      "**Barres blanches** : signaux des bus et des tramways, horizontale pour l'arrêt, verticale pour le passage. Ils ne s'adressent pas aux voitures.",
+      "**Petit panonceau triangulaire avec un vélo** : il autorise les cyclistes, et eux seuls, à franchir la ligne au feu rouge dans la direction indiquée, en cédant le passage."
+     ]
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "R24",
+      "R14d",
+      "R21-croix",
+      "R21-fleche",
+      "R21-oblique",
+      "M12"
+     ],
+     "legende": "Signaux particuliers"
+    },
+    {
+     "t": "h",
+     "x": "Les gestes de l'agent"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Position de l'agent",
+      "Signification"
+     ],
+     "lignes": [
+      [
+       "De face ou de dos",
+       "Arrêt"
+      ],
+      [
+       "De profil",
+       "Passage"
+      ],
+      [
+       "Bras levé",
+       "Arrêt pour tous, sauf si l'arrêt est devenu dangereux"
+      ]
+     ]
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "ville",
+      "temps": "jour",
+      "voies": "simple",
+      "axe": "continue",
+      "intersection": true,
+      "agent": "profil",
+      "feu": "rouge"
+     },
+     "legende": "L'agent est de profil : je passe, même si le feu est rouge."
+    },
+    {
+     "t": "astuce",
+     "x": "**Face ou dos, je m'arrête illico ; de profil, je file.**"
+    },
+    {
+     "t": "h",
+     "x": "Le feu est en panne ?"
+    },
+    {
+     "t": "p",
+     "x": "Feu éteint ou orange clignotant : regardez s'il y a un panneau de priorité. S'il n'y en a pas, la priorité à droite s'applique. Dans tous les cas, ralentissez : les autres peuvent hésiter."
+    }
+   ],
+   "retenir": [
+    "Ordre : agent, feux, panneaux, règle générale.",
+    "Orange fixe : je m'arrête si je peux le faire sans danger.",
+    "Orange clignotant ou feu éteint : panneaux, sinon priorité à droite.",
+    "Agent de face ou de dos : arrêt ; de profil : passage ; bras levé : arrêt pour tous.",
+    "Même au vert, je n'entre pas dans une intersection bloquée.",
+    "Au vert, je laisse passer les piétons en tournant."
+   ]
+  },
+  {
+   "id": "L-04",
+   "titre": "Les intersections et les priorités",
+   "min": 12,
+   "intro": "C'est le cœur de l'examen, et le sujet qui fait le plus hésiter. Une méthode en quatre temps suffit pour résoudre toutes les situations.",
+   "blocs": [
+    {
+     "t": "p",
+     "x": "Repérez d'abord l'intersection de loin : panneaux, marquages, rupture dans les façades ou les haies, véhicules qui traversent, poteaux et lampadaires. Moins vous voyez, plus vous ralentissez."
+    },
+    {
+     "t": "h",
+     "x": "La méthode en quatre temps"
+    },
+    {
+     "t": "ol",
+     "x": [
+      "**Agent ou feu ?** Si oui, je leur obéis.",
+      "**Un panneau ou une ligne au sol ?** Je sais si je suis prioritaire ou si je cède.",
+      "**Rien du tout ?** Priorité à droite.",
+      "**Je tourne à gauche ?** Je cède aussi à ceux d'en face qui vont tout droit ou tournent à droite."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Les panneaux de priorité"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Panneau",
+      "Effet"
+     ],
+     "lignes": [
+      [
+       "Croix dans un triangle",
+       "Priorité à droite à la prochaine intersection"
+      ],
+      [
+       "Flèche dans un triangle",
+       "Je suis prioritaire à la prochaine intersection seulement"
+      ],
+      [
+       "Losange jaune",
+       "Je suis prioritaire à toutes les intersections"
+      ],
+      [
+       "Losange jaune barré",
+       "Fin de cette priorité"
+      ],
+      [
+       "Triangle pointe en bas",
+       "Je cède à droite et à gauche"
+      ],
+      [
+       "Stop",
+       "Je m'arrête, puis je cède à droite et à gauche"
+      ]
+     ]
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "AB1",
+      "AB2",
+      "AB6",
+      "AB7",
+      "AB3a",
+      "AB4",
+      "AB3b:150 m",
+      "AB5"
+     ],
+     "legende": "Les deux derniers annoncent un cédez-le-passage et un stop plus loin"
+    },
+    {
+     "t": "h",
+     "x": "La priorité à droite"
+    },
+    {
+     "t": "p",
+     "x": "Sans aucune signalisation, vous cédez le passage à tout véhicule venant de votre **droite**, vélo compris, même si sa rue est plus petite et même si elle se termine à l'intersection."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "croisement",
+      "forme": "croix",
+      "moi": {
+       "vers": "face"
+      },
+      "autres": [
+       {
+        "id": "A",
+        "de": "droite",
+        "vers": "gauche",
+        "couleur": "rouge"
+       },
+       {
+        "id": "B",
+        "de": "gauche",
+        "vers": "droite",
+        "couleur": "jaune"
+       }
+      ]
+     },
+     "legende": "Aucun signe : je cède à A, qui vient de ma droite. B me cède, car je suis à sa droite. Ordre : A, moi, B."
+    },
+    {
+     "t": "h",
+     "x": "Tourner à gauche"
+    },
+    {
+     "t": "p",
+     "x": "Tourner à gauche coupe la route de ceux d'en face. Vous leur cédez le passage, même si vous êtes sur la route prioritaire, car eux aussi y circulent."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "croisement",
+      "forme": "croix",
+      "moi": {
+       "vers": "gauche"
+      },
+      "autres": [
+       {
+        "id": "A",
+        "de": "face",
+        "vers": "moi",
+        "couleur": "rouge"
+       },
+       {
+        "id": "B",
+        "de": "droite",
+        "vers": "gauche",
+        "couleur": "jaune"
+       }
+      ],
+      "signes": {
+       "moi": "AB6",
+       "face": "AB6",
+       "droite": "AB3a",
+       "gauche": "AB3a"
+      }
+     },
+     "legende": "Je suis prioritaire sur B, mais je laisse passer A. Ordre : A, moi, B."
+    },
+    {
+     "t": "h",
+     "x": "Stop ou cédez-le-passage ?"
+    },
+    {
+     "t": "p",
+     "x": "Au **cédez-le-passage**, vous ralentissez, regardez et ne vous arrêtez que si c'est nécessaire. Au **stop**, vous immobilisez complètement les roues avant la ligne, même si la route est déserte. S'il n'y a pas de ligne, arrêtez-vous à la limite de la route que vous rejoignez."
+    },
+    {
+     "t": "attention",
+     "x": "Le premier arrivé à un stop n'est pas forcément le premier à repartir : cette règle n'existe pas en France. Entre deux conducteurs qui ont chacun un stop face à face, celui qui tourne à gauche cède à l'autre."
+    },
+    {
+     "t": "h",
+     "x": "Les cas particuliers"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Véhicule d'urgence** avec gyrophare et sirène : je facilite toujours son passage.",
+      "**Tramway** : il est prioritaire, sauf feu ou signal contraire.",
+      "**Bus quittant son arrêt en agglomération** : je ralentis ou je m'arrête pour le laisser repartir.",
+      "**Piéton** engagé ou montrant clairement son intention de traverser : je cède.",
+      "**Sortie de parking, de garage, de chemin de terre, départ d'un stationnement** : je cède à tout le monde."
+     ]
+    },
+    {
+     "t": "astuce",
+     "x": "Trois véhicules ? Cherchez d'abord **celui qui n'a personne à céder** : il passe le premier. Retirez-le, puis recommencez avec les autres."
+    }
+   ],
+   "retenir": [
+    "Je me demande toujours : agent ou feu, panneau, priorité à droite, puis tourne-à-gauche.",
+    "Flèche dans un triangle : une seule intersection. Losange jaune : toutes.",
+    "Sans signe, je cède à droite, même à un vélo, même dans une intersection en T.",
+    "À gauche, je cède à ceux d'en face, même au feu vert ou sur route prioritaire.",
+    "Stop : arrêt complet dans tous les cas.",
+    "En quittant un parking ou un garage, je cède à tous."
+   ]
+  },
+  {
+   "id": "L-05",
+   "titre": "Les carrefours giratoires",
+   "min": 7,
+   "intro": "Une bonne file, un clignotant au bon moment et un regard à gauche : le giratoire devient l'intersection la plus simple.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Reconnaître un giratoire"
+    },
+    {
+     "t": "p",
+     "x": "Un triangle à bord rouge avec trois flèches qui tournent annonce le carrefour giratoire. À l'entrée, un cédez-le-passage vous attend. On tourne autour de l'îlot central par la droite, dans le sens inverse des aiguilles d'une montre."
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "AB25",
+      "AB3a"
+     ],
+     "legende": "L'annonce, puis le signal à l'entrée"
+    },
+    {
+     "t": "h",
+     "x": "Entrer"
+    },
+    {
+     "t": "ol",
+     "x": [
+      "Je ralentis et je choisis ma file selon ma sortie.",
+      "Je regarde à **gauche** : les véhicules déjà sur l'anneau sont prioritaires.",
+      "Je m'insère sans m'arrêter si l'espace est suffisant ; sinon, je m'arrête à la ligne."
+     ]
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "croisement",
+      "forme": "giratoire",
+      "moi": {
+       "vers": "face"
+      },
+      "autres": [
+       {
+        "id": "A",
+        "de": "anneau",
+        "vers": "droite",
+        "couleur": "rouge"
+       }
+      ],
+      "signes": {
+       "moi": "AB3a",
+       "droite": "AB3a",
+       "face": "AB3a",
+       "gauche": "AB3a"
+      }
+     },
+     "legende": "A est déjà sur l'anneau et passe devant moi : je le laisse passer."
+    },
+    {
+     "t": "h",
+     "x": "Se placer et signaler"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Je vais…",
+      "À l'approche",
+      "Sur l'anneau"
+     ],
+     "lignes": [
+      [
+       "À droite (1re sortie)",
+       "File de droite, clignotant droit",
+       "Je reste à l'extérieur"
+      ],
+      [
+       "Tout droit",
+       "File de droite, sans clignotant",
+       "Clignotant droit après la sortie qui précède la mienne"
+      ],
+      [
+       "À gauche ou demi-tour",
+       "File de gauche possible, clignotant gauche",
+       "Clignotant gauche, puis droit avant ma sortie"
+      ]
+     ]
+    },
+    {
+     "t": "astuce",
+     "x": "Comptez les sorties avec les yeux. Dès que vous passez devant celle **qui précède** la vôtre, mettez le clignotant droit."
+    },
+    {
+     "t": "h",
+     "x": "Les giratoires à plusieurs voies"
+    },
+    {
+     "t": "p",
+     "x": "Changer de voie sur l'anneau est un changement de file comme un autre : contrôle dans les rétroviseurs et l'angle mort, clignotant, et je cède aux véhicules de la voie où je veux aller. Avant de sortir, je reviens à l'extérieur en sécurité."
+    },
+    {
+     "t": "attention",
+     "x": "Si la voie extérieure n'est pas libre au moment de sortir, ne forcez pas. Refaites un tour : c'est permis et sans danger."
+    },
+    {
+     "t": "h",
+     "x": "Sortir sans oublier personne"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Un **passage piéton** se trouve souvent juste après la sortie : le piéton est prioritaire.",
+      "Un **cycliste** peut rouler à l'extérieur de l'anneau : ne le coupez pas en sortant.",
+      "Un **poids lourd** a besoin de largeur pour tourner : ne vous placez jamais à côté de lui."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Giratoire ou simple place ronde ?"
+    },
+    {
+     "t": "p",
+     "x": "Sans panneau de giratoire ni cédez-le-passage aux entrées, une place circulaire suit la règle générale : **priorité à droite**. Ce sont alors les véhicules qui entrent qui passent, et ceux de l'anneau qui cèdent. C'est rare, mais cela existe dans certaines grandes villes."
+    }
+   ],
+   "retenir": [
+    "À l'entrée, je cède à ceux qui sont déjà sur l'anneau, donc à gauche.",
+    "À droite : file et clignotant droits dès l'approche.",
+    "Tout droit : clignotant droit après la sortie qui précède la mienne.",
+    "À gauche : file de gauche possible, clignotant gauche, puis droit pour sortir.",
+    "Sans panneau ni cédez-le-passage, une place ronde suit la priorité à droite."
+   ]
+  },
+  {
+   "id": "L-06",
+   "titre": "Les vitesses",
+   "min": 9,
+   "intro": "Cinq nombres à connaître par cœur, quelques cas à réviser et une idée simple : la limite est un maximum, jamais un objectif.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Les vitesses maximales"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Route",
+      "Temps sec",
+      "Pluie",
+      "Probatoire"
+     ],
+     "lignes": [
+      [
+       "Autoroute",
+       "130",
+       "110",
+       "110"
+      ],
+      [
+       "2 chaussées séparées par un terre-plein",
+       "110",
+       "100",
+       "100"
+      ],
+      [
+       "2 voies dans mon sens, sans séparateur",
+       "90",
+       "80",
+       "80"
+      ],
+      [
+       "Double sens sans séparateur",
+       "80",
+       "80",
+       "80"
+      ],
+      [
+       "Agglomération",
+       "50",
+       "50",
+       "50"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Sur une route à double sens sans séparateur, certains départements ont relevé la limite à **90 km/h**. Dans ce cas, des panneaux l'indiquent. Sans panneau, retenez 80."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "campagne",
+      "temps": "jour",
+      "voies": "double",
+      "axe": "discontinue",
+      "tableau": {
+       "vitesse": 110
+      }
+     },
+     "legende": "Un terre-plein sépare les deux sens : 110 km/h par temps sec, 100 km/h sous la pluie ou en période probatoire."
+    },
+    {
+     "t": "astuce",
+     "x": "Sous la pluie, on retire 20 sur autoroute et 10 sur les routes à 110 et à 90. En dessous, la limite ne bouge pas, mais votre allure, si."
+    },
+    {
+     "t": "h",
+     "x": "Brouillard et visibilité réduite"
+    },
+    {
+     "t": "chiffre",
+     "n": "50",
+     "u": "km/h",
+     "x": "Vitesse maximale sur toutes les routes, autoroute comprise, quand on ne voit pas à 50 m."
+    },
+    {
+     "t": "h",
+     "x": "En ville"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**50 km/h** entre le panneau d'entrée et le panneau de sortie d'agglomération, même sans panneau de vitesse.",
+      "**30 km/h** dans une zone 30.",
+      "**20 km/h** dans une zone de rencontre : les piétons y sont prioritaires et peuvent marcher sur la chaussée.",
+      "**Allure du pas** dans une aire piétonne, pour les rares véhicules autorisés.",
+      "Jusqu'à **70 km/h** sur certaines sections, si un panneau l'indique."
+     ]
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "EB10:Beaulieu",
+      "EB20:Beaulieu",
+      "B30",
+      "B52",
+      "B54"
+     ],
+     "legende": "Entrée et sortie d'agglomération, zones à vitesse réduite"
+    },
+    {
+     "t": "h",
+     "x": "Trois panneaux ronds ou carrés à ne pas confondre"
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "B14:70",
+      "B25:30",
+      "C4a:70"
+     ],
+     "legende": "Maximum obligatoire, minimum obligatoire, vitesse conseillée"
+    },
+    {
+     "t": "p",
+     "x": "Sur la voie la plus à gauche d'une autoroute, il faut rouler à **80 km/h au minimum** lorsque la circulation est fluide et que les conditions sont bonnes."
+    },
+    {
+     "t": "h",
+     "x": "Adapter son allure"
+    },
+    {
+     "t": "p",
+     "x": "La limite est prévue pour de bonnes conditions. Vous devez ralentir dès que la situation l'exige : virage, sommet de côte, pluie, nuit, passage piéton, sortie d'école, croisement étroit. Rouler **trop lentement** sans raison est aussi un danger."
+    },
+    {
+     "t": "attention",
+     "x": "Doubler sa vitesse multiplie par **quatre** l'énergie du choc et la distance de freinage. Un excès de 50 km/h ou plus est un délit, puni dès la première fois, avec un retrait de 6 points."
+    }
+   ],
+   "retenir": [
+    "130, 110, 90, 80, 50 : du plus protégé au plus exposé.",
+    "Pluie : 110, 100, 80, 80, 50.",
+    "Permis probatoire : 110, 100, 80, 80, 50 par tous les temps.",
+    "Visibilité inférieure à 50 m : 50 km/h partout.",
+    "Zone 30 : 30 km/h ; zone de rencontre : 20 km/h.",
+    "Une limite est un maximum : j'adapte toujours mon allure."
+   ]
+  },
+  {
+   "id": "L-07",
+   "titre": "Distances de sécurité et croisement",
+   "min": 11,
+   "intro": "Un véhicule ne s'arrête jamais sur place. Comprendre les distances, c'est savoir combien d'espace garder devant soi et comment croiser les autres sans se toucher.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Trois distances à distinguer"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Distance de réaction** : parcourue entre le moment où je vois le danger et celui où je freine. Il faut environ 1 seconde à un conducteur attentif.",
+      "**Distance de freinage** : parcourue pendant que je freine, jusqu'à l'arrêt.",
+      "**Distance d'arrêt** : la somme des deux."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Les calculer de tête"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Réaction : dizaines de la vitesse **× 3**. À 90 km/h, 9 × 3 = 27 m.",
+      "Arrêt sur sol sec : dizaines de la vitesse **au carré**. À 50 km/h, 5 × 5 = 25 m.",
+      "Sur sol mouillé, le freinage double. L'arrêt vaut environ une fois et demie celui sur sol sec."
+     ]
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Vitesse",
+      "Réaction",
+      "Arrêt (sec)",
+      "Arrêt (mouillé)"
+     ],
+     "lignes": [
+      [
+       "50 km/h",
+       "15 m",
+       "25 m",
+       "38 m"
+      ],
+      [
+       "80 km/h",
+       "24 m",
+       "64 m",
+       "96 m"
+      ],
+      [
+       "90 km/h",
+       "27 m",
+       "81 m",
+       "122 m"
+      ],
+      [
+       "110 km/h",
+       "33 m",
+       "121 m",
+       "182 m"
+      ],
+      [
+       "130 km/h",
+       "39 m",
+       "169 m",
+       "254 m"
+      ]
+     ]
+    },
+    {
+     "t": "outil",
+     "id": "distance-arret"
+    },
+    {
+     "t": "p",
+     "x": "La fatigue, l'alcool et le téléphone allongent la **réaction**. La pluie, les pneus usés et la charge allongent le **freinage**. La vitesse allonge les deux."
+    },
+    {
+     "t": "h",
+     "x": "La distance de sécurité"
+    },
+    {
+     "t": "chiffre",
+     "n": "2",
+     "u": "secondes",
+     "x": "Intervalle minimal avec le véhicule qui précède, à toutes les vitesses. En mètres : dizaines de la vitesse × 6, soit environ 30 m à 50 km/h et 54 m à 90 km/h."
+    },
+    {
+     "t": "p",
+     "x": "Pour vérifier, choisissez un repère fixe, un panneau ou un arbre. Quand le véhicule de devant le dépasse, comptez deux secondes. Si vous y êtes avant, vous êtes trop près. Sur autoroute, laissez au moins **deux traits** de la bande d'arrêt d'urgence. Sous la pluie ou derrière un poids lourd, augmentez l'écart."
+    },
+    {
+     "t": "outil",
+     "id": "distance-securite"
+    },
+    {
+     "t": "h",
+     "x": "Croiser un autre véhicule"
+    },
+    {
+     "t": "p",
+     "x": "Croiser, c'est passer à côté d'un véhicule venant en sens inverse. Ralentissez si la route est étroite, serrez à droite et regardez loin devant vous, pas le véhicule qui arrive."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Obstacle de mon côté** : c'est à moi de céder le passage.",
+      "**Véhicule large ou long** : sur chaussée étroite, il ralentit ou s'arrête pour laisser passer les plus petits, sauf un bus en agglomération.",
+      "**Passage signalé** : le panneau rond à flèche rouge m'oblige à céder ; le panneau carré bleu me donne la priorité."
+     ]
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "B15",
+      "C18"
+     ],
+     "legende": "Je cède le passage ; j'ai la priorité"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Pente : croisement impossible",
+      "Qui recule ?"
+     ],
+     "lignes": [
+      [
+       "Deux véhicules semblables",
+       "Celui qui descend"
+      ],
+      [
+       "Avec et sans remorque",
+       "Celui qui est seul, sans remorque"
+      ],
+      [
+       "Léger et lourd",
+       "Le plus léger"
+      ],
+      [
+       "Camion et autocar",
+       "Le camion"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "Sur une forte pente, celui qui descend s'arrête **le premier**, car repartir en montée est plus difficile. S'il est nettement plus simple pour celui qui monte de reculer, par exemple près d'un refuge, il le fait."
+    }
+   ],
+   "retenir": [
+    "Arrêt = réaction + freinage.",
+    "Réaction : dizaines × 3. Arrêt sur sec : dizaines au carré.",
+    "Sur le mouillé, seul le freinage double.",
+    "Je garde au moins 2 secondes avec le véhicule de devant.",
+    "Autoroute : au moins deux traits de bande d'arrêt d'urgence.",
+    "Obstacle de mon côté : je cède. En pente, celui qui descend s'arrête d'abord."
+   ]
+  },
+  {
+   "id": "L-08",
+   "titre": "Le dépassement",
+   "min": 10,
+   "intro": "Dépasser est l'une des manœuvres les plus risquées. Elle se prépare, s'exécute vite et se termine proprement ; sinon, on y renonce.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Quatre questions avant de dépasser"
+    },
+    {
+     "t": "ol",
+     "x": [
+      "Est-ce **utile** ? Si je tourne bientôt ou si la file est longue, non.",
+      "Est-ce **autorisé** ? Je regarde les lignes, les panneaux et le lieu.",
+      "Est-ce **sans danger** ? Je vois assez loin et personne n'arrive en face ni ne me dépasse.",
+      "Est-ce **possible** ? J'ai assez de vitesse et une place pour me rabattre."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Là où c'est interdit"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "À l'approche d'un **sommet de côte** ou dans un **virage** sans visibilité, si la manœuvre oblige à passer dans la voie de sens inverse.",
+      "À une **intersection** où je ne suis pas prioritaire, sauf si elle est réglée par des feux ou un agent, ou si je dépasse un deux-roues.",
+      "À l'approche d'un **passage piéton** où quelqu'un traverse.",
+      "À un **passage à niveau** sans barrière ni demi-barrière.",
+      "Quand la **ligne** ou un **panneau** l'interdit."
+     ]
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "B3",
+      "B3a",
+      "B34"
+     ],
+     "legende": "Dépassement interdit, dépassement interdit aux poids lourds, fin d'interdiction"
+    },
+    {
+     "t": "attention",
+     "x": "Le panneau d'interdiction de dépasser ne concerne pas les vélos ni les deux-roues motorisés sans side-car : on peut les dépasser si la ligne et la visibilité le permettent. Un tracteur, lui, est un véhicule à moteur : interdit."
+    },
+    {
+     "t": "h",
+     "x": "Dépasser, étape par étape"
+    },
+    {
+     "t": "ol",
+     "x": [
+      "Je garde mes distances et j'observe loin devant.",
+      "Je contrôle le rétroviseur intérieur, puis le gauche.",
+      "Je mets le clignotant gauche et je vérifie l'**angle mort**.",
+      "Je déboîte sans gêner et j'accélère franchement, sans dépasser la limite.",
+      "Je laisse un **espace latéral** suffisant.",
+      "Clignotant droit, je me rabats quand je vois le véhicule dépassé dans mon **rétroviseur intérieur**."
+     ]
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "dessus",
+      "voies": "double",
+      "axe": "discontinue",
+      "vehicules": [
+       {
+        "id": "Moi",
+        "t": "voiture",
+        "voie": 2,
+        "pos": 40,
+        "couleur": "bleu"
+       },
+       {
+        "id": "A",
+        "t": "camion",
+        "voie": 1,
+        "pos": 50,
+        "couleur": "gris"
+       }
+      ]
+     },
+     "legende": "Près d'un camion, attention à l'appel d'air : je tiens fermement le volant et je ne m'attarde pas."
+    },
+    {
+     "t": "h",
+     "x": "L'espace à laisser sur le côté"
+    },
+    {
+     "t": "chiffre",
+     "n": "1,50",
+     "u": "m",
+     "x": "Distance latérale minimale hors agglomération pour dépasser un piéton, un cycliste ou une trottinette électrique. En agglomération : 1 m."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "dessus",
+      "voies": "simple",
+      "axe": "discontinue",
+      "vehicules": [
+       {
+        "id": "Moi",
+        "t": "voiture",
+        "voie": 1,
+        "pos": 20,
+        "couleur": "bleu"
+       },
+       {
+        "id": "A",
+        "t": "velo",
+        "voie": 1,
+        "pos": 55
+       }
+      ]
+     },
+     "legende": "Un cycliste se dépasse largement, quitte à passer en partie sur l'autre voie quand elle est libre."
+    },
+    {
+     "t": "h",
+     "x": "Par la gauche, sauf exceptions"
+    },
+    {
+     "t": "p",
+     "x": "On dépasse par la gauche. On dépasse **par la droite** un véhicule qui a signalé qu'il tourne à gauche, si la place suffit. Et dans des files denses et continues, avancer plus vite que la file voisine n'est pas un dépassement."
+    },
+    {
+     "t": "h",
+     "x": "Quand c'est moi que l'on dépasse"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Je serre à droite et je garde une allure régulière.",
+      "Je **n'accélère jamais** : c'est interdit et dangereux.",
+      "Si le conducteur s'est trompé, je ralentis pour lui ouvrir un espace."
+     ]
+    }
+   ],
+   "retenir": [
+    "Utile, autorisé, sans danger, possible : une seule réponse négative et je renonce.",
+    "Ligne discontinue ne veut pas dire visibilité suffisante.",
+    "1 m en agglomération, 1,50 m hors agglomération pour les cyclistes et les piétons.",
+    "Je me rabats quand je vois le véhicule dans le rétroviseur intérieur.",
+    "Dépassement par la droite : seulement un véhicule qui tourne à gauche.",
+    "Quand on me dépasse, je serre à droite et je n'accélère pas."
+   ]
+  },
+  {
+   "id": "L-09",
+   "titre": "L'arrêt et le stationnement",
+   "min": 9,
+   "intro": "Deux mots que l'on confond souvent, et des règles qui protègent surtout les autres : piétons, cyclistes, secours.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Arrêt ou stationnement ?"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Critère",
+      "Arrêt",
+      "Stationnement"
+     ],
+     "lignes": [
+      [
+       "Durée",
+       "Le temps nécessaire",
+       "Au-delà"
+      ],
+      [
+       "Pourquoi",
+       "Faire monter ou descendre, charger ou décharger",
+       "Tout autre motif"
+      ],
+      [
+       "Conducteur",
+       "Au volant ou tout près, prêt à déplacer",
+       "Peut s'éloigner"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Couper ou non le moteur n'y change rien. Si vous vous éloignez pour faire une course de deux minutes, vous êtes en **stationnement**."
+    },
+    {
+     "t": "h",
+     "x": "Où se placer"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**En agglomération**, rue à double sens : à droite, dans le sens de la marche.",
+      "**En sens unique** : à droite ou à gauche, si une file peut encore passer.",
+      "**Hors agglomération** : hors de la chaussée si c'est possible, sur l'accotement."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Lire les panneaux"
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "B6a1",
+      "B6d",
+      "B6a2",
+      "B6a3"
+     ],
+     "legende": "Stationnement interdit ; arrêt et stationnement interdits ; interdit du 1er au 15 ; interdit du 16 à la fin du mois"
+    },
+    {
+     "t": "p",
+     "x": "Ces panneaux agissent **de leur côté de la rue seulement**, à partir du panneau et jusqu'à la prochaine intersection. En stationnement alterné, on change de côté le dernier jour de chaque période, entre 20 h 30 et 21 h."
+    },
+    {
+     "t": "astuce",
+     "x": "Alterné : du 1er au 15, côté des numéros **impairs** ; du 16 à la fin, côté **pairs**. Le premier jour de la période donne le côté : 1 est impair, 16 est pair."
+    },
+    {
+     "t": "h",
+     "x": "Gratuit, payant ou limité"
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "C1a",
+      "C1b",
+      "C1c"
+     ],
+     "legende": "Parking ; gratuit à durée limitée avec disque ; payant"
+    },
+    {
+     "t": "h",
+     "x": "Là où c'est interdit"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Sur un **trottoir**, un **passage piéton**, une **bande ou piste cyclable** : très gênant, 135 €.",
+      "À moins de **5 m avant** un passage piéton, hors places matérialisées : le véhicule cacherait les piétons.",
+      "Sur une place réservée aux **personnes handicapées** sans la carte, ou à un arrêt de **bus**.",
+      "En **double file**, devant une **entrée de garage** ou une **bouche d'incendie**.",
+      "Dans un **virage**, près d'un **sommet de côte** ou d'une **intersection** sans visibilité : c'est dangereux, 3 points."
+     ]
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "dessus",
+      "voies": "simple",
+      "axe": "discontinue",
+      "trottoir": true,
+      "passage": 75,
+      "vehicules": [
+       {
+        "id": "Moi",
+        "t": "voiture",
+        "voie": 1,
+        "pos": 40,
+        "couleur": "bleu"
+       }
+      ]
+     },
+     "legende": "Avant le passage piéton, laissez au moins 5 m libres."
+    },
+    {
+     "t": "attention",
+     "x": "Un véhicule laissé plus de **7 jours** au même endroit sur la voie publique est en stationnement abusif. Il peut être mis en fourrière."
+    },
+    {
+     "t": "h",
+     "x": "Les trois façons de se garer"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Créneau** : le long du trottoir, entre deux voitures, en marche arrière.",
+      "**Bataille** : perpendiculaire au trottoir, de préférence en marche arrière pour repartir en voyant bien.",
+      "**Épi** : en biais, souvent en marche avant ; la sortie en marche arrière demande de la prudence.",
+      "En pente, je serre le frein de stationnement, j'engage un rapport et je braque les roues vers le trottoir en descente."
+     ]
+    }
+   ],
+   "retenir": [
+    "Si je m'éloigne de la voiture, c'est un stationnement.",
+    "Un panneau d'interdiction agit de son côté, jusqu'à la prochaine intersection.",
+    "Une barre : stationnement interdit. Une croix : arrêt aussi interdit.",
+    "5 m libres avant un passage piéton.",
+    "Hors agglomération, je me place hors de la chaussée si possible.",
+    "Plus de 7 jours au même endroit : stationnement abusif."
+   ]
+  },
+  {
+   "id": "L-10",
+   "titre": "Autoroute, tunnels, passages à niveau",
+   "min": 11,
+   "intro": "Trois lieux où une erreur pardonne peu. On y entre préparé, et l'on sait à l'avance quoi faire en cas d'imprévu.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Bien se placer sur la chaussée"
+    },
+    {
+     "t": "p",
+     "x": "La règle de base : je circule **sur la voie de droite**, près du bord sans le frôler. Les autres voies servent à dépasser ou à se placer pour tourner à gauche. Dans un virage à gauche, je reste à droite et ne coupe jamais la courbe."
+    },
+    {
+     "t": "h",
+     "x": "Entrer sur l'autoroute"
+    },
+    {
+     "t": "ol",
+     "x": [
+      "Sur la bretelle, j'observe déjà la circulation.",
+      "Sur la **voie d'accélération**, clignotant gauche, j'accélère pour atteindre l'allure des autres.",
+      "Rétroviseurs, angle mort, puis je m'insère. Les véhicules de l'autoroute sont **prioritaires**.",
+      "Je reste d'abord sur la voie de droite, le temps de m'adapter."
+     ]
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "C207",
+      "C208",
+      "C107"
+     ],
+     "legende": "Autoroute, fin d'autoroute, route à accès réglementé"
+    },
+    {
+     "t": "h",
+     "x": "Circuler et sortir"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Je reste à droite et je reviens à droite après chaque dépassement.",
+      "Interdits : l'arrêt, le demi-tour, la marche arrière, les vélos, les cyclomoteurs, les piétons.",
+      "Une pause toutes les **2 heures** au moins, sur une aire.",
+      "Pour sortir, je me place à droite assez tôt et je ralentis **sur la voie de décélération**, pas avant.",
+      "Dans un ralentissement brusque, j'allume mes feux de détresse pour prévenir derrière."
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "Sortie manquée ? On continue jusqu'à la suivante. Une marche arrière, même sur la bande d'arrêt d'urgence, peut tuer."
+    },
+    {
+     "t": "p",
+     "x": "La **bande d'arrêt d'urgence** ne sert qu'à un arrêt pour nécessité absolue, comme une panne ou un malaise, et aux secours. Dormir, téléphoner ou s'y glisser dans un bouchon est interdit."
+    },
+    {
+     "t": "h",
+     "x": "Dans un tunnel"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Feux de croisement allumés, même si le tunnel est éclairé.",
+      "Distances renforcées, pas d'arrêt, pas de demi-tour, pas de marche arrière.",
+      "Je repère les issues et les niches de sécurité en roulant."
+     ]
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "C111",
+      "C112",
+      "CE2a"
+     ],
+     "legende": "Entrée de tunnel, sortie de tunnel, poste d'appel d'urgence"
+    },
+    {
+     "t": "p",
+     "x": "**En cas de fumée ou d'incendie** : je m'arrête à distance, je coupe le moteur, je laisse la clé dans la voiture et je rejoins à pied l'issue de secours avec tous les passagers. La fumée tue plus vite que les flammes."
+    },
+    {
+     "t": "h",
+     "x": "Au passage à niveau"
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "A7",
+      "A8",
+      "J10",
+      "G1",
+      "R24"
+     ],
+     "legende": "Annonces, balise d'approche à 150 m, position, feu clignotant"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Feu rouge clignotant** : arrêt absolu, même si les barrières sont encore levées.",
+      "Sans barrière : je ralentis, je regarde des deux côtés, j'écoute. Un train peut en cacher un autre.",
+      "Je ne m'engage que si je suis sûr de **pouvoir dégager** les voies de l'autre côté."
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "Bloqué sur les voies ? Je fais sortir tout le monde, nous nous éloignons, et j'alerte avec le téléphone du passage à niveau. Si une barrière se ferme sur moi, je l'enfonce : elle est faite pour céder."
+    }
+   ],
+   "retenir": [
+    "Je roule à droite et j'y reviens après chaque dépassement.",
+    "À l'entrée d'une autoroute, je m'adapte à l'allure et je cède le passage.",
+    "Sortie manquée : je continue jusqu'à la suivante.",
+    "Tunnel : feux de croisement, distances, jamais de demi-tour.",
+    "Incendie en tunnel : moteur coupé, clé laissée, issue de secours à pied.",
+    "Passage à niveau : feu rouge clignotant = arrêt, et je ne m'engage que si la sortie est libre."
+   ]
+  }
+ ],
+ "astuces": [
+  {
+   "id": "L-a01",
+   "genre": "memo",
+   "titre": "La forme avant le dessin",
+   "x": "Triangle : je me **méfie**. Rond : j'**obéis**. Carré : je m'**informe**. Avec cette phrase, un panneau inconnu est déjà à moitié compris."
+  },
+  {
+   "id": "L-a02",
+   "genre": "chiffre",
+   "titre": "150 dehors, 50 en ville",
+   "x": "Un panneau de danger est placé à environ **150 m** du danger hors agglomération et **50 m** en agglomération. Un panonceau de distance change tout : c'est alors lui qui compte."
+  },
+  {
+   "id": "L-a03",
+   "genre": "piege",
+   "titre": "Distance ou longueur ?",
+   "x": "Un nombre **seul** sous un panneau : le danger commence dans tant de mètres. Un nombre **entre deux flèches** : le danger dure sur cette longueur. À l'examen, les deux réponses sont souvent proposées."
+  },
+  {
+   "id": "L-a04",
+   "genre": "memo",
+   "titre": "La ligne mixte",
+   "x": "Regardez la ligne **la plus proche de votre voiture** et oubliez l'autre. Traits de votre côté : vous pouvez passer. Trait plein de votre côté : vous restez."
+  },
+  {
+   "id": "L-a05",
+   "genre": "piege",
+   "titre": "Le stop désert",
+   "x": "« Personne n'arrive, la visibilité est parfaite… » L'énoncé cherche à vous faire passer sans arrêt. Au stop, les roues s'immobilisent **toujours**. Au cédez-le-passage, seulement si nécessaire."
+  },
+  {
+   "id": "L-a06",
+   "genre": "memo",
+   "titre": "L'agent de circulation",
+   "x": "Imaginez l'agent comme une porte. **De face ou de dos**, la porte est fermée : je m'arrête. **De profil**, elle est ouverte : je passe. **Bras levé**, tout le monde attend."
+  },
+  {
+   "id": "L-a07",
+   "genre": "methode",
+   "titre": "Résoudre une priorité",
+   "x": "Quatre questions, toujours dans cet ordre : **agent ou feu ? panneau ? priorité à droite ? est-ce que je tourne à gauche ?** Avec trois véhicules, cherchez d'abord celui qui n'a personne à céder, puis retirez-le de l'image."
+  },
+  {
+   "id": "L-a08",
+   "genre": "piege",
+   "titre": "Prioritaire, mais pas en tournant à gauche",
+   "x": "Un feu vert ou un losange jaune ne vous rend pas prioritaire sur celui d'en face, qui bénéficie du même signe. Dès que votre flèche part **à gauche**, cherchez un véhicule en face."
+  },
+  {
+   "id": "L-a09",
+   "genre": "chiffre",
+   "titre": "×3, au carré, ×6",
+   "x": "Prenez les dizaines de la vitesse. **× 3** : distance de réaction. **Au carré** : distance d'arrêt sur sol sec. **× 6** : distance de sécurité. À 90 km/h : 27 m, 81 m et 54 m."
+  },
+  {
+   "id": "L-a10",
+   "genre": "chiffre",
+   "titre": "La pluie retire 20, 10, 10",
+   "x": "130 devient **110**, 110 devient **100**, 90 devient **80**. À 80 et à 50, la limite ne change pas. Et si l'on ne voit pas à 50 m : **50 km/h partout**."
+  },
+  {
+   "id": "L-a11",
+   "genre": "piege",
+   "titre": "Interdiction de dépasser : qui ?",
+   "x": "Le panneau aux deux voitures laisse dépasser les **vélos et les deux-roues motorisés** sans side-car. Il interdit de dépasser un **tracteur**, même très lent. Vérifiez ensuite la ligne : elle peut être plus stricte."
+  },
+  {
+   "id": "L-a12",
+   "genre": "methode",
+   "titre": "Dépasser : quatre feux verts",
+   "x": "**Utile, autorisé, sans danger, possible.** Si une seule réponse est non, on reste derrière. En image, cherchez dans l'ordre : panneau, ligne, visibilité, véhicule en face, rétroviseur."
+  },
+  {
+   "id": "L-a13",
+   "genre": "memo",
+   "titre": "Stationnement alterné",
+   "x": "Le premier jour donne le côté. Le **1** est impair : du 1er au 15, côté des numéros impairs. Le **16** est pair : du 16 à la fin du mois, côté pair. On change de côté entre 20 h 30 et 21 h."
+  },
+  {
+   "id": "L-a14",
+   "genre": "piege",
+   "titre": "Arrêt ou stationnement ?",
+   "x": "Le moteur allumé et les feux de détresse ne comptent pas. Posez-vous une seule question : **le conducteur peut-il déplacer la voiture tout de suite ?** S'il s'est éloigné, c'est un stationnement."
+  }
+ ],
+ "cartes": [
+  {
+   "id": "L-c01",
+   "r": "À quelle distance d'un danger se trouve son panneau ?",
+   "v": "Environ 150 m hors agglomération, 50 m en agglomération, sauf panonceau."
+  },
+  {
+   "id": "L-c02",
+   "r": "Rond à fond bleu, sans bord rouge ?",
+   "v": "Une obligation."
+  },
+  {
+   "id": "L-c03",
+   "r": "Fond jaune sur un panneau de danger ou de direction ?",
+   "v": "Signalisation temporaire. Elle l'emporte sur la signalisation habituelle."
+  },
+  {
+   "id": "L-c04",
+   "r": "Où s'arrête l'effet d'un panneau de zone ?",
+   "v": "Au panneau de sortie de zone, pas à l'intersection."
+  },
+  {
+   "id": "L-c05",
+   "r": "Ligne mixte : laquelle regarder ?",
+   "v": "Celle qui est la plus proche de moi."
+  },
+  {
+   "id": "L-c06",
+   "r": "Quand franchir une ligne de dissuasion (traits rapprochés) ?",
+   "v": "Seulement pour dépasser un véhicule très lent, si la voie est libre."
+  },
+  {
+   "id": "L-c07",
+   "r": "Ligne continue et cycliste à dépasser ?",
+   "v": "Je peux la chevaucher si la visibilité est suffisante, sans la franchir entièrement."
+  },
+  {
+   "id": "L-c08",
+   "r": "Dans quel ordre obéir aux signaux ?",
+   "v": "Agent, feux, panneaux, puis priorité à droite."
+  },
+  {
+   "id": "L-c09",
+   "r": "Agent de profil ?",
+   "v": "Je peux passer."
+  },
+  {
+   "id": "L-c10",
+   "r": "Feu orange clignotant, sans panneau ?",
+   "v": "Prudence et priorité à droite."
+  },
+  {
+   "id": "L-c11",
+   "r": "Différence entre AB2 (flèche) et AB6 (losange jaune) ?",
+   "v": "Flèche : priorité à la prochaine intersection. Losange : priorité à toutes les intersections."
+  },
+  {
+   "id": "L-c12",
+   "r": "Je tourne à gauche, je cède à qui ?",
+   "v": "Aux véhicules d'en face qui vont tout droit ou tournent à droite, en plus des autres priorités."
+  },
+  {
+   "id": "L-c13",
+   "r": "Entrée d'un giratoire : je regarde où ?",
+   "v": "À gauche : les véhicules de l'anneau sont prioritaires."
+  },
+  {
+   "id": "L-c14",
+   "r": "Giratoire, tout droit : quand mettre le clignotant droit ?",
+   "v": "Juste après la sortie qui précède la mienne."
+  },
+  {
+   "id": "L-c15",
+   "r": "Vitesses maximales par temps sec ?",
+   "v": "Autoroute 130, chaussées séparées 110, deux voies dans mon sens 90, double sens 80, agglomération 50."
+  },
+  {
+   "id": "L-c16",
+   "r": "Vitesses maximales sous la pluie ?",
+   "v": "110, 100, 80, 80, 50."
+  },
+  {
+   "id": "L-c17",
+   "r": "Visibilité inférieure à 50 m ?",
+   "v": "50 km/h au maximum sur toutes les routes."
+  },
+  {
+   "id": "L-c18",
+   "r": "Zone 30 et zone de rencontre ?",
+   "v": "30 km/h ; 20 km/h avec priorité aux piétons sur la chaussée."
+  },
+  {
+   "id": "L-c19",
+   "r": "Distance d'arrêt sur sol sec ?",
+   "v": "Dizaines de la vitesse au carré. À 80 km/h : 64 m."
+  },
+  {
+   "id": "L-c20",
+   "r": "Distance de sécurité minimale ?",
+   "v": "2 secondes ; sur autoroute, au moins deux traits de la bande d'arrêt d'urgence."
+  },
+  {
+   "id": "L-c21",
+   "r": "Espace latéral pour dépasser un cycliste ?",
+   "v": "1 m en agglomération, 1,50 m hors agglomération."
+  },
+  {
+   "id": "L-c22",
+   "r": "Quand se rabattre après un dépassement ?",
+   "v": "Quand je vois le véhicule dépassé dans le rétroviseur intérieur."
+  },
+  {
+   "id": "L-c23",
+   "r": "Distance libre avant un passage piéton ?",
+   "v": "Au moins 5 m, sauf place matérialisée."
+  },
+  {
+   "id": "L-c24",
+   "r": "Feu rouge clignotant à un passage à niveau ?",
+   "v": "Arrêt absolu, même si les barrières sont levées."
+  }
+ ],
+ "questions": [
+  {
+   "id": "L-001",
+   "lecon": "L-01",
+   "diff": 1,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "A1c"
+    ]
+   },
+   "q": "Ce panneau annonce plusieurs virages. Le premier tourne :",
+   "r": [
+    [
+     "À gauche",
+     0
+    ],
+    [
+     "À droite",
+     1
+    ]
+   ],
+   "exp": "Le tracé se lit de bas en haut, comme la route devant moi : il part d'abord vers la droite. Le panneau inverse existe pour une succession dont le premier virage est à gauche."
+  },
+  {
+   "id": "L-002",
+   "lecon": "L-01",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "ville",
+    "voies": "simple",
+    "axe": "discontinue",
+    "panneaux": [
+     "A2b"
+    ]
+   },
+   "q": "En agglomération, sans panonceau, ce ralentisseur se trouve à environ :",
+   "r": [
+    [
+     "150 m du panneau",
+     0
+    ],
+    [
+     "200 m du panneau",
+     0
+    ],
+    [
+     "50 m du panneau",
+     1
+    ]
+   ],
+   "exp": "En ville, on roule moins vite : le panneau de danger est placé à environ 50 m. La distance de 150 m concerne les routes hors agglomération."
+  },
+  {
+   "id": "L-003",
+   "lecon": "L-01",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "campagne",
+    "voies": "simple",
+    "axe": "continue",
+    "panneaux": [
+     [
+      "A1b",
+      "M1:400 m"
+     ]
+    ]
+   },
+   "q": "Le virage annoncé :",
+   "r": [
+    [
+     "Commence à environ 400 m du panneau",
+     1
+    ],
+    [
+     "Commence tout de suite et dure 400 m",
+     0
+    ],
+    [
+     "Commence à environ 150 m du panneau",
+     0
+    ]
+   ],
+   "exp": "Un panonceau qui porte une distance seule indique où commence le danger. La règle des 150 m ne vaut que sans panonceau, et une longueur de section serait notée entre deux flèches."
+  },
+  {
+   "id": "L-004",
+   "lecon": "L-01",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "campagne",
+    "voies": "simple",
+    "axe": "discontinue",
+    "panneaux": [
+     [
+      "A15b",
+      "M2:2 km"
+     ]
+    ]
+   },
+   "q": "Je risque de rencontrer des animaux sauvages :",
+   "r": [
+    [
+     "À partir de 2 km d'ici",
+     0
+    ],
+    [
+     "Sur une section longue de 2 km",
+     1
+    ],
+    [
+     "Seulement si je quitte la route dans 2 km",
+     0
+    ]
+   ],
+   "exp": "Les deux flèches qui encadrent la distance indiquent une longueur. Je reste donc vigilant sur toute la section de 2 km, et pas seulement dans 2 km."
+  },
+  {
+   "id": "L-005",
+   "lecon": "L-01",
+   "diff": 1,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "B21b"
+    ]
+   },
+   "q": "À ce panneau :",
+   "r": [
+    [
+     "Je suis obligé d'aller tout droit",
+     1
+    ],
+    [
+     "On me conseille d'aller tout droit",
+     0
+    ],
+    [
+     "Il m'est interdit d'aller tout droit",
+     0
+    ]
+   ],
+   "exp": "Un panneau rond à fond bleu, sans bord rouge, donne une obligation. Un conseil ou une information serait donné par un panneau carré."
+  },
+  {
+   "id": "L-006",
+   "lecon": "L-01",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "B6b1"
+    ]
+   },
+   "q": "L'interdiction donnée par ce panneau s'applique :",
+   "r": [
+    [
+     "Jusqu'à la prochaine intersection seulement",
+     0
+    ],
+    [
+     "Du côté du panneau seulement",
+     0
+    ],
+    [
+     "Dans toutes les rues, jusqu'au panneau de sortie de zone",
+     1
+    ]
+   ],
+   "exp": "Le mot « zone » étend l'interdiction à toutes les rues du secteur, des deux côtés. Un panneau simple, lui, n'agirait que de son côté et jusqu'à la prochaine intersection."
+  },
+  {
+   "id": "L-007",
+   "lecon": "L-01",
+   "diff": 3,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "B31"
+    ]
+   },
+   "q": "Ce panneau met fin :",
+   "r": [
+    [
+     "À une interdiction de stationner",
+     0
+    ],
+    [
+     "À une limitation de vitesse signalée plus tôt",
+     1
+    ],
+    [
+     "À une interdiction de dépasser signalée plus tôt",
+     1
+    ],
+    [
+     "Aux limites générales de vitesse",
+     0
+    ]
+   ],
+   "exp": "Il termine les interdictions signalées auparavant pour les véhicules en mouvement, comme la vitesse ou le dépassement. Il ne touche ni au stationnement, ni aux limites générales, qui s'appliquent de nouveau."
+  },
+  {
+   "id": "L-008",
+   "lecon": "L-01",
+   "diff": 1,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "AK5"
+    ]
+   },
+   "q": "Le fond jaune de ce panneau signifie que le danger est :",
+   "r": [
+    [
+     "Plus grave que d'habitude",
+     0
+    ],
+    [
+     "Situé hors agglomération",
+     0
+    ],
+    [
+     "Temporaire",
+     1
+    ]
+   ],
+   "exp": "Le jaune est la couleur de la signalisation temporaire, ici pour des travaux. Il ne donne pas la gravité du danger, mais il l'emporte sur la signalisation habituelle."
+  },
+  {
+   "id": "L-009",
+   "lecon": "L-01",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "E43:D 12"
+    ]
+   },
+   "q": "Ce cartouche désigne une route :",
+   "r": [
+    [
+     "Départementale",
+     1
+    ],
+    [
+     "Nationale",
+     0
+    ],
+    [
+     "Européenne",
+     0
+    ],
+    [
+     "Communale",
+     0
+    ]
+   ],
+   "exp": "Le cartouche jaune avec la lettre D désigne une route départementale. Le rouge est réservé aux nationales et aux autoroutes, le vert aux itinéraires européens, le blanc aux voies communales."
+  },
+  {
+   "id": "L-010",
+   "lecon": "L-01",
+   "diff": 1,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "D21a:Lyon"
+    ]
+   },
+   "q": "Si je suis ce panneau, je vais emprunter :",
+   "r": [
+    [
+     "Une route touristique",
+     0
+    ],
+    [
+     "Une autoroute",
+     1
+    ],
+    [
+     "Une déviation",
+     0
+    ]
+   ],
+   "exp": "Une direction sur fond bleu passe par l'autoroute. Un site touristique est sur fond marron, une déviation sur fond jaune."
+  },
+  {
+   "id": "L-011",
+   "lecon": "L-01",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "A13b",
+     "C20a"
+    ]
+   },
+   "q": "Ces deux panneaux concernent les passages pour piétons :",
+   "r": [
+    [
+     "Le triangulaire annonce un passage plus loin",
+     1
+    ],
+    [
+     "Le carré interdit aux piétons de traverser",
+     0
+    ],
+    [
+     "Les deux se placent toujours au même endroit",
+     0
+    ],
+    [
+     "Le carré indique l'emplacement du passage",
+     1
+    ]
+   ],
+   "exp": "Le triangle prévient à l'avance, le carré se trouve à la hauteur du passage. Le carré donne une indication, il n'interdit rien aux piétons."
+  },
+  {
+   "id": "L-012",
+   "lecon": "L-01",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "campagne",
+    "voies": "simple",
+    "axe": "discontinue",
+    "panneaux": [
+     [
+      "B14:50",
+      "M4f"
+     ]
+    ],
+    "tableau": {
+     "vitesse": 76
+    }
+   },
+   "q": "Je conduis une voiture. Cette limitation me concerne :",
+   "r": [
+    [
+     "Oui",
+     0
+    ],
+    [
+     "Non",
+     1
+    ]
+   ],
+   "exp": "Le panonceau avec un camion réserve la limitation aux poids lourds. En voiture, la limite générale de la route reste valable : à 76 km/h, je suis en règle sur cette route à 80."
+  },
+  {
+   "id": "L-013",
+   "lecon": "L-02",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "campagne",
+    "voies": "simple",
+    "axe": "mixte-moi",
+    "vehicules": [
+     {
+      "t": "tracteur",
+      "ou": "devant",
+      "couleur": "vert"
+     }
+    ]
+   },
+   "q": "La visibilité est bonne et personne n'arrive en face. Je peux dépasser ce tracteur :",
+   "r": [
+    [
+     "Oui",
+     1
+    ],
+    [
+     "Non",
+     0
+    ]
+   ],
+   "exp": "L'axe est une ligne mixte et la partie discontinue est de mon côté : je peux la franchir. C'est toujours la ligne la plus proche de moi qui compte."
+  },
+  {
+   "id": "L-014",
+   "lecon": "L-02",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "campagne",
+    "voies": "simple",
+    "axe": "mixte-eux",
+    "vehicules": [
+     {
+      "t": "camion",
+      "ou": "devant",
+      "couleur": "blanc"
+     }
+    ]
+   },
+   "q": "La visibilité est bonne. Avec ce marquage :",
+   "g": [
+    "Pour moi :",
+    "Pour les usagers venant en face :"
+   ],
+   "r": [
+    [
+     "Je peux franchir l'axe pour dépasser",
+     0
+    ],
+    [
+     "Je ne peux pas franchir l'axe pour dépasser",
+     1
+    ],
+    [
+     "Ils le peuvent",
+     1
+    ],
+    [
+     "Ils ne le peuvent pas",
+     0
+    ]
+   ],
+   "exp": "La ligne continue est de mon côté : elle m'interdit de passer. Les usagers d'en face ont la ligne discontinue de leur côté et peuvent la franchir si la voie est libre."
+  },
+  {
+   "id": "L-015",
+   "lecon": "L-02",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "campagne",
+    "voies": "simple",
+    "axe": "dissuasion",
+    "vehicules": [
+     {
+      "t": "tracteur",
+      "ou": "devant",
+      "couleur": "rouge"
+     }
+    ]
+   },
+   "q": "Le tracteur roule à 25 km/h, la voie d'en face est libre et la visibilité est bonne. Ces traits rapprochés :",
+   "r": [
+    [
+     "M'interdisent tout dépassement",
+     0
+    ],
+    [
+     "Me permettent de dépasser ce tracteur",
+     1
+    ],
+    [
+     "Me permettent de dépasser une voiture roulant à 75 km/h",
+     0
+    ],
+    [
+     "Se franchissent seulement pour dépasser un véhicule très lent",
+     1
+    ]
+   ],
+   "exp": "La ligne de dissuasion a des traits longs et rapprochés. Elle ne se franchit que pour dépasser un véhicule très lent, pas une voiture qui roule à une allure normale."
+  },
+  {
+   "id": "L-016",
+   "lecon": "L-02",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "campagne",
+    "voies": "simple",
+    "axe": "continue",
+    "vehicules": [
+     {
+      "t": "velo",
+      "ou": "devant"
+     }
+    ]
+   },
+   "q": "Hors agglomération, je vois loin et personne n'arrive en face. Pour dépasser ce cycliste :",
+   "r": [
+    [
+     "Je peux chevaucher la ligne continue",
+     1
+    ],
+    [
+     "J'attends obligatoirement la fin de la ligne continue",
+     0
+    ],
+    [
+     "Je laisse au moins 1,50 m entre lui et moi",
+     1
+    ],
+    [
+     "Je peux me contenter de 1 m",
+     0
+    ]
+   ],
+   "exp": "Une exception permet de chevaucher la ligne continue pour dépasser un cycliste si la visibilité est suffisante. L'espace latéral est d'au moins 1,50 m hors agglomération ; 1 m suffit seulement en agglomération."
+  },
+  {
+   "id": "L-017",
+   "lecon": "L-02",
+   "diff": 2,
+   "visuel": null,
+   "q": "Une ligne jaune discontinue est peinte sur la bordure du trottoir.",
+   "g": [
+    "Je peux m'arrêter pour déposer un passager :",
+    "Je peux stationner :"
+   ],
+   "r": [
+    [
+     "Oui",
+     1
+    ],
+    [
+     "Non",
+     0
+    ],
+    [
+     "Oui",
+     0
+    ],
+    [
+     "Non",
+     1
+    ]
+   ],
+   "exp": "Le jaune discontinu interdit le stationnement, mais laisse la possibilité d'un court arrêt. Si la ligne était continue, l'arrêt serait lui aussi interdit."
+  },
+  {
+   "id": "L-018",
+   "lecon": "L-02",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "campagne",
+    "voies": "simple",
+    "axe": "continue",
+    "intersection": true,
+    "sol": "cedez",
+    "panneaux": [
+     "AB3a"
+    ]
+   },
+   "q": "À la ligne tracée en travers de ma voie :",
+   "r": [
+    [
+     "Je m'arrête dans tous les cas",
+     0
+    ],
+    [
+     "Je m'arrête seulement si un usager arrive",
+     1
+    ],
+    [
+     "Je passe en premier",
+     0
+    ]
+   ],
+   "exp": "Cette ligne discontinue accompagne le cédez-le-passage : je ralentis, je regarde des deux côtés et je m'arrête si c'est nécessaire. L'arrêt systématique est réservé au stop."
+  },
+  {
+   "id": "L-019",
+   "lecon": "L-02",
+   "diff": 2,
+   "visuel": null,
+   "q": "Sur l'axe de la chaussée, des flèches blanches courbées vers la droite se succèdent. Elles m'annoncent :",
+   "r": [
+    [
+     "Un virage serré à droite",
+     0
+    ],
+    [
+     "Une zone de stationnement à droite",
+     0
+    ],
+    [
+     "Le début prochain d'une ligne continue",
+     1
+    ]
+   ],
+   "exp": "Ce sont des flèches de rabattement : je reviens dans ma voie avant que la ligne devienne continue. Un virage serait annoncé par un panneau triangulaire."
+  },
+  {
+   "id": "L-020",
+   "lecon": "L-02",
+   "diff": 2,
+   "visuel": {
+    "v": "dessus",
+    "voies": "simple",
+    "axe": "discontinue",
+    "piste": true,
+    "vehicules": [
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 20,
+      "couleur": "bleu"
+     },
+     {
+      "id": "A",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 50,
+      "couleur": "rouge",
+      "cligno": "g",
+      "stop": true
+     },
+     {
+      "id": "B",
+      "t": "voiture",
+      "voie": "face",
+      "pos": 80,
+      "couleur": "gris"
+     }
+    ]
+   },
+   "q": "A est arrêté et attend pour tourner à gauche. Pour le contourner, je peux rouler sur la bande cyclable :",
+   "r": [
+    [
+     "Oui",
+     0
+    ],
+    [
+     "Non",
+     1
+    ]
+   ],
+   "exp": "La bande cyclable est réservée aux cyclistes : je ne l'emprunte pas, même un instant. Je patiente derrière A jusqu'à ce qu'il ait tourné."
+  },
+  {
+   "id": "L-021",
+   "lecon": "L-02",
+   "diff": 2,
+   "visuel": null,
+   "q": "À l'approche d'un feu, une flèche vers la gauche est peinte dans ma file, bordée d'une ligne continue. Je voulais aller tout droit :",
+   "r": [
+    [
+     "Je vais tout droit avec prudence",
+     0
+    ],
+    [
+     "Je franchis la ligne pour changer de file",
+     0
+    ],
+    [
+     "Je tourne à gauche et je corrige mon trajet plus loin",
+     1
+    ]
+   ],
+   "exp": "La flèche peinte dans une file impose la direction à suivre. Franchir la ligne continue ou aller tout droit surprendrait les autres : quelques minutes de détour valent mieux."
+  },
+  {
+   "id": "L-022",
+   "lecon": "L-02",
+   "diff": 1,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "AK5"
+    ]
+   },
+   "q": "Dans ce chantier, des lignes jaunes ont été tracées à côté des lignes blanches. Je suis :",
+   "r": [
+    [
+     "Les lignes jaunes",
+     1
+    ],
+    [
+     "Les lignes blanches",
+     0
+    ],
+    [
+     "Celles que je préfère, en roulant lentement",
+     0
+    ]
+   ],
+   "exp": "Le marquage jaune est temporaire et remplace le marquage blanc pendant les travaux. Suivre les lignes blanches pourrait me conduire dans la zone de chantier ou face à un autre véhicule."
+  },
+  {
+   "id": "L-023",
+   "lecon": "L-02",
+   "diff": 1,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "B27a"
+    ]
+   },
+   "q": "Je conduis ma voiture, sans autorisation particulière. Je peux rouler dans cette voie :",
+   "r": [
+    [
+     "Oui, s'il y a un embouteillage",
+     0
+    ],
+    [
+     "Oui, si nous sommes au moins trois à bord",
+     0
+    ],
+    [
+     "Non",
+     1
+    ]
+   ],
+   "exp": "Cette voie est réservée aux bus et aux usagers autorisés par la signalisation. Ni un bouchon ni le nombre de passagers ne m'en ouvrent l'accès ; pour le covoiturage, il existe un autre panneau, avec un losange."
+  },
+  {
+   "id": "L-024",
+   "lecon": "L-03",
+   "diff": 1,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "R11-orange"
+    ]
+   },
+   "q": "Ce feu s'allume alors que je roule à 45 km/h, encore à une cinquantaine de mètres de lui. La route est sèche et personne ne me suit :",
+   "r": [
+    [
+     "Je m'arrête",
+     1
+    ],
+    [
+     "J'accélère pour passer avant le rouge",
+     0
+    ],
+    [
+     "Je passe sans changer d'allure",
+     0
+    ]
+   ],
+   "exp": "L'orange fixe impose l'arrêt, sauf si je ne peux plus freiner sans danger. À 45 km/h, il faut environ 20 m pour s'arrêter sur sol sec : j'ai largement la place."
+  },
+  {
+   "id": "L-025",
+   "lecon": "L-03",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "ville",
+    "voies": "simple",
+    "axe": "continue",
+    "intersection": true,
+    "feu": "orange",
+    "retro": {
+     "t": "camion",
+     "dist": "proche"
+    }
+   },
+   "q": "Le feu passe à l'orange alors que j'arrive juste à sa hauteur, à 50 km/h :",
+   "r": [
+    [
+     "Je freine le plus fort possible",
+     0
+    ],
+    [
+     "Je passe",
+     1
+    ],
+    [
+     "Je m'arrête au milieu de l'intersection",
+     0
+    ]
+   ],
+   "exp": "Quand l'arrêt n'est plus possible sans danger, l'orange autorise à passer. Freiner brutalement, avec un camion si proche derrière moi, provoquerait un choc."
+  },
+  {
+   "id": "L-026",
+   "lecon": "L-03",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "ville",
+    "voies": "simple",
+    "axe": "continue",
+    "intersection": true,
+    "feu": "orange-clignotant",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "croise-droite",
+      "couleur": "rouge"
+     }
+    ]
+   },
+   "q": "Aucun panneau n'indique la priorité. À cette intersection :",
+   "r": [
+    [
+     "Je passe : la voiture rouge doit s'arrêter",
+     0
+    ],
+    [
+     "Je cède le passage à la voiture rouge",
+     1
+    ],
+    [
+     "Je m'arrête et j'attends que le feu passe au vert",
+     0
+    ]
+   ],
+   "exp": "Un feu orange clignotant invite à la prudence et ne règle plus la priorité. Sans panneau, la priorité à droite s'applique : je laisse passer la voiture rouge."
+  },
+  {
+   "id": "L-027",
+   "lecon": "L-03",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "ville",
+    "voies": "simple",
+    "axe": "continue",
+    "intersection": true,
+    "feu": "orange-clignotant",
+    "panneaux": [
+     "AB6"
+    ],
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "croise-droite",
+      "couleur": "gris"
+     }
+    ]
+   },
+   "q": "À cette intersection, je suis prioritaire :",
+   "r": [
+    [
+     "Oui",
+     1
+    ],
+    [
+     "Non",
+     0
+    ]
+   ],
+   "exp": "Quand le feu clignote à l'orange, le panneau de priorité reprend sa valeur : le losange jaune me rend prioritaire. Je ralentis tout de même et je vérifie que l'autre conducteur me laisse passer."
+  },
+  {
+   "id": "L-028",
+   "lecon": "L-03",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "ville",
+    "voies": "simple",
+    "axe": "continue",
+    "intersection": true,
+    "feu": "vert",
+    "agent": "face"
+   },
+   "q": "Dans cette situation :",
+   "r": [
+    [
+     "Je passe, le feu est vert",
+     0
+    ],
+    [
+     "Je m'arrête",
+     1
+    ]
+   ],
+   "exp": "L'agent est face à moi : c'est un ordre d'arrêt. Ses gestes l'emportent toujours sur les feux et sur les panneaux."
+  },
+  {
+   "id": "L-029",
+   "lecon": "L-03",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "ville",
+    "voies": "simple",
+    "axe": "continue",
+    "intersection": true,
+    "feu": "rouge",
+    "agent": "profil"
+   },
+   "q": "Dans cette situation :",
+   "r": [
+    [
+     "Je m'arrête et j'attends le vert",
+     0
+    ],
+    [
+     "Je m'arrête, puis je repars si personne ne vient",
+     0
+    ],
+    [
+     "Je passe, en restant attentif",
+     1
+    ]
+   ],
+   "exp": "Un agent vu de profil autorise le passage. Ses indications l'emportent sur le feu rouge : rester arrêté bloquerait la circulation qu'il organise."
+  },
+  {
+   "id": "L-030",
+   "lecon": "L-03",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "ville",
+    "voies": "simple",
+    "axe": "continue",
+    "intersection": true,
+    "agent": "bras-leve"
+   },
+   "q": "Par ce geste, l'agent demande :",
+   "r": [
+    [
+     "À tous les usagers de s'arrêter",
+     1
+    ],
+    [
+     "Aux seuls usagers venant de sa droite de s'arrêter",
+     0
+    ],
+    [
+     "Aux véhicules d'accélérer pour dégager",
+     0
+    ]
+   ],
+   "exp": "Le bras levé impose l'arrêt à tous, quel que soit le côté d'où l'on vient. Seuls passent ceux qui sont déjà trop près pour s'arrêter sans danger."
+  },
+  {
+   "id": "L-031",
+   "lecon": "L-03",
+   "diff": 1,
+   "visuel": {
+    "v": "croisement",
+    "forme": "croix",
+    "moi": {
+     "vers": "gauche"
+    },
+    "autres": [
+     {
+      "id": "A",
+      "de": "face",
+      "vers": "moi",
+      "couleur": "rouge"
+     }
+    ],
+    "feux": {
+     "moi": "vert",
+     "face": "vert",
+     "gauche": "rouge",
+     "droite": "rouge"
+    }
+   },
+   "q": "Je veux tourner à gauche :",
+   "r": [
+    [
+     "Je passe avant A, car mon feu est vert",
+     0
+    ],
+    [
+     "Je laisse passer A, puis je tourne",
+     1
+    ]
+   ],
+   "exp": "Le feu de A est vert lui aussi. En tournant à gauche, je coupe sa route : c'est à moi d'attendre, sans gêner, que la voie soit libre."
+  },
+  {
+   "id": "L-032",
+   "lecon": "L-03",
+   "diff": 2,
+   "visuel": {
+    "v": "croisement",
+    "forme": "croix",
+    "moi": {
+     "vers": "droite"
+    },
+    "feux": {
+     "moi": "vert",
+     "face": "vert",
+     "gauche": "rouge",
+     "droite": "rouge"
+    },
+    "passages": [
+     "droite"
+    ],
+    "pietons": [
+     "droite"
+    ]
+   },
+   "q": "Je tourne à droite :",
+   "r": [
+    [
+     "Le piéton doit s'arrêter : mon feu est vert",
+     0
+    ],
+    [
+     "Je klaxonne pour signaler ma présence, puis je passe",
+     0
+    ],
+    [
+     "Je laisse le piéton finir de traverser",
+     1
+    ]
+   ],
+   "exp": "Le feu vert m'autorise à entrer dans l'intersection, pas à couper la route des piétons de la rue où je tourne. Le piéton engagé est prioritaire."
+  },
+  {
+   "id": "L-033",
+   "lecon": "L-03",
+   "diff": 3,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     [
+      "R11-rouge",
+      "M12"
+     ]
+    ]
+   },
+   "q": "Je conduis une voiture et je veux tourner à droite. À ce feu rouge, le petit panonceau m'autorise à passer :",
+   "r": [
+    [
+     "Oui, en cédant le passage",
+     0
+    ],
+    [
+     "Non",
+     1
+    ]
+   ],
+   "exp": "Ce panonceau s'adresse uniquement aux cyclistes. Eux peuvent franchir la ligne dans la direction indiquée en cédant le passage ; en voiture, j'attends le feu vert."
+  },
+  {
+   "id": "L-034",
+   "lecon": "L-03",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "autoroute",
+    "voies": "triple",
+    "maVoie": "milieu",
+    "axe": "discontinue",
+    "portique": [
+     "R21-fleche",
+     "R21-croix",
+     "R21-fleche"
+    ]
+   },
+   "q": "Je circule dans la voie du milieu :",
+   "r": [
+    [
+     "Je quitte ma voie dès que possible",
+     1
+    ],
+    [
+     "Je continue dans ma voie en ralentissant",
+     0
+    ],
+    [
+     "Je m'arrête dans ma voie sous le signal",
+     0
+    ]
+   ],
+   "exp": "La croix rouge ferme la voie située en dessous, souvent à cause d'un accident ou de travaux. Je rejoins une voie surmontée d'une flèche verte, après avoir contrôlé et mis mon clignotant."
+  },
+  {
+   "id": "L-035",
+   "lecon": "L-04",
+   "diff": 1,
+   "visuel": {
+    "v": "croisement",
+    "forme": "croix",
+    "moi": {
+     "vers": "face"
+    },
+    "autres": [
+     {
+      "id": "A",
+      "de": "droite",
+      "vers": "gauche",
+      "couleur": "rouge"
+     }
+    ]
+   },
+   "q": "À cette intersection :",
+   "r": [
+    [
+     "Je passe avant A",
+     0
+    ],
+    [
+     "Je cède le passage à A",
+     1
+    ]
+   ],
+   "exp": "Aucun panneau, aucun feu, aucune ligne : la priorité à droite s'applique. A vient de ma droite, il passe avant moi."
+  },
+  {
+   "id": "L-036",
+   "lecon": "L-04",
+   "diff": 1,
+   "visuel": {
+    "v": "croisement",
+    "forme": "croix",
+    "moi": {
+     "vers": "face"
+    },
+    "autres": [
+     {
+      "id": "A",
+      "de": "gauche",
+      "vers": "droite",
+      "couleur": "jaune"
+     }
+    ]
+   },
+   "q": "À cette intersection :",
+   "r": [
+    [
+     "Je passe avant A",
+     1
+    ],
+    [
+     "Je cède le passage à A",
+     0
+    ]
+   ],
+   "exp": "Sans signalisation, chacun cède à sa droite. Pour A, je viens de la droite : il doit me laisser passer. Je vérifie toutefois qu'il ralentit."
+  },
+  {
+   "id": "L-037",
+   "lecon": "L-04",
+   "diff": 2,
+   "visuel": {
+    "v": "croisement",
+    "forme": "T-droite",
+    "moi": {
+     "vers": "face"
+    },
+    "autres": [
+     {
+      "id": "A",
+      "de": "droite",
+      "vers": "moi",
+      "couleur": "rouge"
+     }
+    ]
+   },
+   "q": "La route de A se termine ici. À cette intersection :",
+   "r": [
+    [
+     "Je passe avant A, car je continue tout droit",
+     0
+    ],
+    [
+     "Je passe avant A, car sa route s'arrête ici",
+     0
+    ],
+    [
+     "Je cède le passage à A",
+     1
+    ]
+   ],
+   "exp": "Même dans une intersection en T, la priorité à droite s'applique si rien ne l'annule. Ni le fait d'aller tout droit ni la longueur des routes ne donnent la priorité."
+  },
+  {
+   "id": "L-038",
+   "lecon": "L-04",
+   "diff": 3,
+   "visuel": {
+    "v": "croisement",
+    "forme": "croix",
+    "moi": {
+     "vers": "face"
+    },
+    "autres": [
+     {
+      "id": "A",
+      "de": "droite",
+      "vers": "gauche",
+      "couleur": "rouge"
+     },
+     {
+      "id": "B",
+      "de": "face",
+      "vers": "moi",
+      "couleur": "jaune"
+     }
+    ]
+   },
+   "q": "Dans quel ordre passons-nous ?",
+   "r": [
+    [
+     "A, puis B et moi",
+     0
+    ],
+    [
+     "B, puis A, puis moi",
+     1
+    ],
+    [
+     "Moi, puis A, puis B",
+     0
+    ]
+   ],
+   "exp": "B n'a personne à sa droite : il passe le premier. A devait lui céder ; il passe ensuite. Moi, je cède à A, qui vient de ma droite : je passe le dernier."
+  },
+  {
+   "id": "L-039",
+   "lecon": "L-04",
+   "diff": 1,
+   "visuel": {
+    "v": "croisement",
+    "forme": "croix",
+    "moi": {
+     "vers": "face"
+    },
+    "autres": [
+     {
+      "id": "A",
+      "de": "droite",
+      "vers": "face",
+      "couleur": "rouge"
+     }
+    ],
+    "signes": {
+     "moi": "AB6",
+     "face": "AB6",
+     "droite": "AB4",
+     "gauche": "AB4"
+    }
+   },
+   "q": "À cette intersection :",
+   "r": [
+    [
+     "A doit me laisser passer",
+     1
+    ],
+    [
+     "Je cède le passage à A, car A vient de ma droite",
+     0
+    ]
+   ],
+   "exp": "Le losange jaune me rend prioritaire et A a un stop. La priorité à droite ne joue que lorsqu'aucun signe ne règle l'intersection."
+  },
+  {
+   "id": "L-040",
+   "lecon": "L-04",
+   "diff": 3,
+   "visuel": {
+    "v": "croisement",
+    "forme": "croix",
+    "moi": {
+     "vers": "gauche"
+    },
+    "autres": [
+     {
+      "id": "A",
+      "de": "face",
+      "vers": "moi",
+      "couleur": "rouge"
+     },
+     {
+      "id": "B",
+      "de": "droite",
+      "vers": "gauche",
+      "couleur": "jaune"
+     }
+    ],
+    "signes": {
+     "moi": "AB6",
+     "face": "AB6",
+     "droite": "AB3a",
+     "gauche": "AB3a"
+    }
+   },
+   "q": "Je tourne à gauche :",
+   "r": [
+    [
+     "Je cède le passage à A",
+     1
+    ],
+    [
+     "Je cède le passage à B",
+     0
+    ],
+    [
+     "A me cède le passage",
+     0
+    ],
+    [
+     "B me cède le passage",
+     1
+    ]
+   ],
+   "exp": "B a un cédez-le-passage : il attend. A est, comme moi, sur la route prioritaire et va tout droit : en tournant à gauche, je le laisse passer."
+  },
+  {
+   "id": "L-041",
+   "lecon": "L-04",
+   "diff": 2,
+   "visuel": {
+    "v": "croisement",
+    "forme": "croix",
+    "moi": {
+     "vers": "droite"
+    },
+    "autres": [
+     {
+      "id": "A",
+      "de": "gauche",
+      "vers": "droite",
+      "couleur": "rouge"
+     },
+     {
+      "id": "B",
+      "de": "droite",
+      "vers": "gauche",
+      "couleur": "jaune"
+     }
+    ],
+    "signes": {
+     "moi": "AB3a",
+     "face": "AB3a",
+     "gauche": "AB6",
+     "droite": "AB6"
+    }
+   },
+   "q": "Je tourne à droite. La voiture qui m'oblige à attendre est :",
+   "r": [
+    [
+     "La rouge (A)",
+     1
+    ],
+    [
+     "La jaune (B)",
+     0
+    ],
+    [
+     "Aucune des deux",
+     0
+    ]
+   ],
+   "exp": "Je dois céder aux véhicules de la route prioritaire. A arrive dans la voie que je veux prendre : je le laisse passer. B roule dans l'autre voie, nos trajectoires ne se coupent pas."
+  },
+  {
+   "id": "L-042",
+   "lecon": "L-04",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "campagne",
+    "voies": "simple",
+    "axe": "continue",
+    "intersection": true,
+    "sol": "stop",
+    "panneaux": [
+     "AB4"
+    ]
+   },
+   "q": "La visibilité est parfaite.",
+   "g": [
+    "Je m'arrête :",
+    "Je place l'avant de ma voiture :"
+   ],
+   "r": [
+    [
+     "Seulement si un véhicule arrive",
+     0
+    ],
+    [
+     "Dans tous les cas",
+     1
+    ],
+    [
+     "Avant la ligne",
+     1
+    ],
+    [
+     "Après la ligne, pour mieux voir",
+     0
+    ]
+   ],
+   "exp": "Le stop impose l'immobilisation complète du véhicule, même si la route est vide. L'arrêt se fait avant la ligne ; si je vois mal, j'avance ensuite très lentement."
+  },
+  {
+   "id": "L-043",
+   "lecon": "L-04",
+   "diff": 3,
+   "visuel": {
+    "v": "croisement",
+    "forme": "croix",
+    "moi": {
+     "vers": "face"
+    },
+    "autres": [
+     {
+      "id": "A",
+      "de": "face",
+      "vers": "droite",
+      "couleur": "rouge"
+     }
+    ],
+    "signes": {
+     "moi": "AB4",
+     "face": "AB4",
+     "gauche": "AB6",
+     "droite": "AB6"
+    }
+   },
+   "q": "A s'est arrêté à son stop juste avant que j'arrive au mien. Personne n'arrive sur la route prioritaire :",
+   "r": [
+    [
+     "A passe en premier, car il est arrivé avant moi",
+     0
+    ],
+    [
+     "Après mon arrêt, je passe avant A",
+     1
+    ],
+    [
+     "Nous passons ensemble",
+     0
+    ]
+   ],
+   "exp": "Nous avons tous les deux un stop : aucun n'est prioritaire sur l'autre par la signalisation. A tourne à gauche et coupe ma route, il me laisse passer. L'ordre d'arrivée ne compte pas en France."
+  },
+  {
+   "id": "L-044",
+   "lecon": "L-04",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "campagne",
+    "voies": "simple",
+    "axe": "discontinue",
+    "panneaux": [
+     "AB2"
+    ]
+   },
+   "q": "Ce panneau me donne la priorité :",
+   "r": [
+    [
+     "À toutes les intersections, jusqu'à la prochaine ville",
+     0
+    ],
+    [
+     "Uniquement sur les véhicules venant de gauche",
+     0
+    ],
+    [
+     "À la prochaine intersection seulement",
+     1
+    ]
+   ],
+   "exp": "La flèche verticale dans le triangle vaut pour une seule intersection, face aux usagers de droite comme de gauche. Pour toute la route, on trouverait un losange jaune."
+  },
+  {
+   "id": "L-045",
+   "lecon": "L-04",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "AB7"
+    ]
+   },
+   "q": "Je viens de passer ce panneau. Aux prochaines intersections sans signalisation :",
+   "r": [
+    [
+     "Je reste prioritaire",
+     0
+    ],
+    [
+     "Je cède le passage à droite",
+     1
+    ],
+    [
+     "Je cède le passage à droite et à gauche",
+     0
+    ]
+   ],
+   "exp": "Le losange barré marque la fin de la route prioritaire : je retrouve la règle générale, la priorité à droite. Céder des deux côtés correspondrait à un cédez-le-passage ou à un stop."
+  },
+  {
+   "id": "L-046",
+   "lecon": "L-04",
+   "diff": 3,
+   "visuel": {
+    "v": "croisement",
+    "forme": "T-face",
+    "moi": {
+     "vers": "gauche"
+    },
+    "autres": [
+     {
+      "id": "A",
+      "de": "gauche",
+      "vers": "droite",
+      "couleur": "rouge"
+     },
+     {
+      "id": "B",
+      "de": "droite",
+      "vers": "gauche",
+      "couleur": "jaune"
+     }
+    ]
+   },
+   "q": "Dans quel ordre passons-nous ?",
+   "r": [
+    [
+     "A, puis B, puis moi",
+     0
+    ],
+    [
+     "Moi, puis A, puis B",
+     0
+    ],
+    [
+     "B, puis moi, puis A",
+     1
+    ]
+   ],
+   "exp": "Aucune signalisation : priorité à droite. B vient de ma droite et n'a personne à sa droite, je le laisse passer. Je suis à la droite de A : il attend que j'aie tourné."
+  },
+  {
+   "id": "L-047",
+   "lecon": "L-04",
+   "diff": 2,
+   "visuel": {
+    "v": "croisement",
+    "forme": "croix",
+    "moi": {
+     "vers": "gauche"
+    },
+    "autres": [
+     {
+      "id": "A",
+      "de": "droite",
+      "vers": "gauche",
+      "t": "velo"
+     }
+    ]
+   },
+   "q": "Je dois céder le passage au cycliste :",
+   "r": [
+    [
+     "Oui",
+     1
+    ],
+    [
+     "Non",
+     0
+    ]
+   ],
+   "exp": "La priorité à droite s'applique à tous les véhicules, et le vélo en est un. Il arrive de ma droite sans qu'aucun signe ne règle l'intersection : il passe avant moi."
+  },
+  {
+   "id": "L-048",
+   "lecon": "L-04",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "ville",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "bus",
+      "ou": "gare-droite",
+      "feux": "cligno-g",
+      "couleur": "blanc"
+     }
+    ]
+   },
+   "q": "En agglomération, ce bus veut quitter son arrêt :",
+   "r": [
+    [
+     "J'accélère pour passer avant lui",
+     0
+    ],
+    [
+     "Je ralentis et, si besoin, je m'arrête pour le laisser repartir",
+     1
+    ],
+    [
+     "Je garde mon allure, il doit attendre",
+     0
+    ]
+   ],
+   "exp": "En agglomération, on facilite le départ des bus qui signalent qu'ils quittent leur arrêt. Accélérer m'exposerait à un choc, d'autant que des piétons peuvent surgir devant ou derrière le bus."
+  },
+  {
+   "id": "L-049",
+   "lecon": "L-04",
+   "diff": 2,
+   "visuel": null,
+   "q": "Je sors du parking d'un magasin en traversant un trottoir pour rejoindre la rue. Je cède le passage :",
+   "r": [
+    [
+     "Aux piétons du trottoir",
+     1
+    ],
+    [
+     "Aux véhicules venant de gauche",
+     1
+    ],
+    [
+     "Aux véhicules venant de droite",
+     1
+    ],
+    [
+     "À personne, si j'ai mis mon clignotant",
+     0
+    ]
+   ],
+   "exp": "En sortant d'un parking, d'un garage ou d'un chemin privé, je cède à tous les usagers, des deux côtés. Le clignotant prévient les autres, il ne donne jamais la priorité."
+  },
+  {
+   "id": "L-050",
+   "lecon": "L-05",
+   "diff": 1,
+   "visuel": {
+    "v": "croisement",
+    "forme": "giratoire",
+    "signes": {
+     "moi": "AB3a",
+     "droite": "AB3a",
+     "face": "AB3a",
+     "gauche": "AB3a"
+    },
+    "moi": {
+     "vers": "face"
+    },
+    "autres": [
+     {
+      "id": "A",
+      "de": "anneau",
+      "vers": "droite",
+      "couleur": "rouge"
+     }
+    ]
+   },
+   "q": "J'arrive à l'entrée de ce carrefour :",
+   "r": [
+    [
+     "Je m'engage, car je viens de la droite de A",
+     0
+    ],
+    [
+     "Je laisse passer A",
+     1
+    ]
+   ],
+   "exp": "Le cédez-le-passage à l'entrée annule la priorité à droite. Les véhicules déjà sur l'anneau, comme A, sont prioritaires : je regarde donc à gauche avant d'entrer."
+  },
+  {
+   "id": "L-051",
+   "lecon": "L-05",
+   "diff": 1,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "AB25"
+    ]
+   },
+   "q": "Ce panneau annonce un carrefour où :",
+   "r": [
+    [
+     "Les véhicules qui entrent sont prioritaires",
+     0
+    ],
+    [
+     "Je dois obligatoirement faire demi-tour",
+     0
+    ],
+    [
+     "Les véhicules déjà sur l'anneau sont prioritaires",
+     1
+    ]
+   ],
+   "exp": "C'est l'annonce d'un carrefour à sens giratoire. À l'entrée, un cédez-le-passage m'oblige à laisser passer ceux qui tournent déjà."
+  },
+  {
+   "id": "L-052",
+   "lecon": "L-05",
+   "diff": 2,
+   "visuel": {
+    "v": "croisement",
+    "forme": "giratoire",
+    "signes": {
+     "moi": "AB3a",
+     "droite": "AB3a",
+     "face": "AB3a",
+     "gauche": "AB3a"
+    },
+    "moi": {
+     "vers": "droite"
+    }
+   },
+   "q": "Je prends la première sortie. À l'approche du giratoire :",
+   "g": [
+    "Signalisation :",
+    "S'il y a deux files, je me place :"
+   ],
+   "r": [
+    [
+     "Je mets le clignotant droit",
+     1
+    ],
+    [
+     "Je ne mets pas de clignotant",
+     0
+    ],
+    [
+     "Dans la file de gauche",
+     0
+    ],
+    [
+     "Dans la file de droite",
+     1
+    ]
+   ],
+   "exp": "La première sortie est à droite : je l'annonce dès l'approche et je reste à droite jusqu'à la sortie. La file de gauche sert à ceux qui vont plus loin sur l'anneau."
+  },
+  {
+   "id": "L-053",
+   "lecon": "L-05",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "AB25"
+    ]
+   },
+   "q": "Le giratoire annoncé a deux voies de circulation. Pour prendre la sortie de gauche :",
+   "r": [
+    [
+     "Je peux me placer sur la file de gauche à l'approche",
+     1
+    ],
+    [
+     "Je mets le clignotant gauche à l'approche",
+     1
+    ],
+    [
+     "Je sors directement depuis la voie intérieure, sans contrôle",
+     0
+    ],
+    [
+     "Je mets le clignotant droit avant ma sortie",
+     1
+    ]
+   ],
+   "exp": "La file et le clignotant gauches annoncent que je reste longtemps sur l'anneau. Avant de sortir, je contrôle, je mets le clignotant droit et je rejoins l'extérieur ; couper directement mettrait en danger un véhicule à ma droite."
+  },
+  {
+   "id": "L-054",
+   "lecon": "L-05",
+   "diff": 2,
+   "visuel": {
+    "v": "croisement",
+    "forme": "giratoire",
+    "signes": {
+     "moi": "AB3a",
+     "droite": "AB3a",
+     "face": "AB3a",
+     "gauche": "AB3a"
+    },
+    "moi": {
+     "vers": "face"
+    }
+   },
+   "q": "Je continue tout droit, à la deuxième sortie. Je mets le clignotant droit :",
+   "r": [
+    [
+     "Dès l'approche du giratoire",
+     0
+    ],
+    [
+     "Juste après être passé devant la première sortie",
+     1
+    ],
+    [
+     "Jamais, puisque je vais tout droit",
+     0
+    ]
+   ],
+   "exp": "Mis trop tôt, le clignotant laisserait croire que je prends la première sortie. Après l'avoir dépassée, il annonce clairement la mienne et aide ceux qui attendent pour entrer."
+  },
+  {
+   "id": "L-055",
+   "lecon": "L-05",
+   "diff": 3,
+   "visuel": null,
+   "q": "Je circule sur une grande place ronde. Il n'y a ni panneau de giratoire, ni cédez-le-passage aux entrées, ni feux. Un véhicule entre sur la place à ma droite :",
+   "r": [
+    [
+     "Il doit attendre : je suis déjà sur l'anneau",
+     0
+    ],
+    [
+     "Je lui cède le passage",
+     1
+    ],
+    [
+     "Le plus rapide passe en premier",
+     0
+    ]
+   ],
+   "exp": "Sans signalisation, même une place ronde suit la règle générale : priorité à droite. La priorité à l'anneau n'existe que si elle est signalée, avec un cédez-le-passage à chaque entrée."
+  },
+  {
+   "id": "L-056",
+   "lecon": "L-05",
+   "diff": 2,
+   "visuel": {
+    "v": "croisement",
+    "forme": "giratoire",
+    "signes": {
+     "moi": "AB3a",
+     "droite": "AB3a",
+     "face": "AB3a",
+     "gauche": "AB3a"
+    },
+    "moi": {
+     "vers": "face"
+    },
+    "passages": [
+     "face"
+    ],
+    "pietons": [
+     "face"
+    ]
+   },
+   "q": "Je sors du giratoire en face :",
+   "r": [
+    [
+     "Je laisse traverser le piéton",
+     1
+    ],
+    [
+     "Je passe : on ne s'arrête pas à la sortie d'un giratoire",
+     0
+    ],
+    [
+     "Je contourne le piéton par la gauche",
+     0
+    ]
+   ],
+   "exp": "Un passage piéton suit souvent la sortie d'un giratoire. Le piéton engagé est prioritaire : je sors à allure réduite pour pouvoir m'arrêter."
+  },
+  {
+   "id": "L-057",
+   "lecon": "L-05",
+   "diff": 2,
+   "visuel": null,
+   "q": "Sur l'anneau, un long poids lourd roule devant moi et occupe une partie des deux voies :",
+   "r": [
+    [
+     "Je profite de l'espace libre à sa droite",
+     0
+    ],
+    [
+     "Je reste derrière lui",
+     1
+    ],
+    [
+     "Je lui laisse la largeur dont il a besoin",
+     1
+    ],
+    [
+     "Je klaxonne pour qu'il se range",
+     0
+    ]
+   ],
+   "exp": "En tournant, l'arrière d'un long véhicule coupe la courbe : il lui faut toute la largeur. À côté de lui, je serais dans son angle mort et je risquerais d'être coincé."
+  },
+  {
+   "id": "L-058",
+   "lecon": "L-06",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "campagne",
+    "voies": "simple",
+    "axe": "discontinue"
+   },
+   "q": "J'ai mon permis depuis cinq ans. Aucun panneau n'indique de vitesse. Sur cette route, je peux rouler au maximum à :",
+   "r": [
+    [
+     "70 km/h",
+     0
+    ],
+    [
+     "80 km/h",
+     1
+    ],
+    [
+     "90 km/h",
+     0
+    ],
+    [
+     "110 km/h",
+     0
+    ]
+   ],
+   "exp": "Hors agglomération, sur une route à double sens sans séparateur central, la limite est de 80 km/h. Sur ce type de route, on ne roule à 90 que là où un panneau l'indique."
+  },
+  {
+   "id": "L-059",
+   "lecon": "L-06",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "temps": "pluie",
+    "lieu": "campagne",
+    "voies": "double",
+    "axe": "discontinue"
+   },
+   "q": "J'ai mon permis depuis dix ans. Un terre-plein central sépare les deux sens. Ma vitesse maximale est :",
+   "r": [
+    [
+     "110 km/h",
+     0
+    ],
+    [
+     "90 km/h",
+     0
+    ],
+    [
+     "100 km/h",
+     1
+    ]
+   ],
+   "exp": "Sur une route à deux chaussées séparées, la limite est de 110 km/h par temps sec et de 100 km/h sous la pluie."
+  },
+  {
+   "id": "L-060",
+   "lecon": "L-06",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "temps": "brouillard",
+    "lieu": "autoroute",
+    "voies": "double",
+    "axe": "discontinue"
+   },
+   "q": "Sur cette autoroute, je vois à 40 m devant moi. Ma vitesse maximale est :",
+   "r": [
+    [
+     "50 km/h",
+     1
+    ],
+    [
+     "80 km/h",
+     0
+    ],
+    [
+     "110 km/h",
+     0
+    ]
+   ],
+   "exp": "Dès que la visibilité est inférieure à 50 m, la vitesse est limitée à 50 km/h sur toutes les routes, autoroute comprise. À 110 km/h, il faudrait plus de 120 m pour s'arrêter."
+  },
+  {
+   "id": "L-061",
+   "lecon": "L-06",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "autoroute",
+    "voies": "triple",
+    "axe": "discontinue"
+   },
+   "q": "J'ai mon permis depuis un an, en période probatoire. Sur cette autoroute, par temps sec et sans panneau de limitation, je roule au maximum à :",
+   "r": [
+    [
+     "100 km/h",
+     0
+    ],
+    [
+     "110 km/h",
+     1
+    ],
+    [
+     "130 km/h",
+     0
+    ]
+   ],
+   "exp": "En période probatoire, la limite est de 110 km/h là où les autres conducteurs peuvent rouler à 130 km/h. Les 100 km/h concernent les routes à deux chaussées séparées, limitées à 110 km/h pour les autres."
+  },
+  {
+   "id": "L-062",
+   "lecon": "L-06",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "campagne",
+    "voies": "trois",
+    "axe": "continue"
+   },
+   "q": "J'ai mon permis depuis dix ans. Dans mon sens, la route a deux voies ; aucun séparateur ne me protège du sens inverse. Sur cette section, ma vitesse maximale est :",
+   "r": [
+    [
+     "80 km/h",
+     0
+    ],
+    [
+     "110 km/h",
+     0
+    ],
+    [
+     "90 km/h",
+     1
+    ]
+   ],
+   "exp": "Quand deux voies sont affectées au même sens, sans séparateur central, la limite est de 90 km/h par temps sec. Elle est de 80 km/h dans la voie d'en face, et le 110 exige un terre-plein."
+  },
+  {
+   "id": "L-063",
+   "lecon": "L-06",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "campagne",
+    "voies": "simple",
+    "axe": "continue",
+    "panneaux": [
+     "EB10:Beaulieu"
+    ]
+   },
+   "q": "À partir de ce panneau, sauf indication contraire :",
+   "r": [
+    [
+     "Je roule à 50 km/h au maximum",
+     1
+    ],
+    [
+     "Je roule à 30 km/h au maximum",
+     0
+    ],
+    [
+     "Je ne klaxonne qu'en cas de danger immédiat",
+     1
+    ],
+    [
+     "Je suis prioritaire sur les rues venant de droite",
+     0
+    ]
+   ],
+   "exp": "Ce panneau marque l'entrée en agglomération : la limite passe à 50 km/h et le klaxon est réservé au danger immédiat. Il ne donne aucune priorité, je surveille donc les rues à ma droite."
+  },
+  {
+   "id": "L-064",
+   "lecon": "L-06",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "B52"
+    ]
+   },
+   "q": "Dans cette zone :",
+   "g": [
+    "Je roule au maximum à :",
+    "Les piétons :"
+   ],
+   "r": [
+    [
+     "20 km/h",
+     1
+    ],
+    [
+     "30 km/h",
+     0
+    ],
+    [
+     "Doivent rester sur le trottoir",
+     0
+    ],
+    [
+     "Sont prioritaires et peuvent marcher sur la chaussée",
+     1
+    ]
+   ],
+   "exp": "C'est une zone de rencontre : 20 km/h au maximum et priorité aux piétons, même au milieu de la rue. La limite de 30 km/h est celle de la zone 30, où les piétons utilisent les trottoirs."
+  },
+  {
+   "id": "L-065",
+   "lecon": "L-06",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "B51"
+    ]
+   },
+   "q": "Je suis toujours en agglomération. Après ce panneau, sauf indication contraire, je peux rouler au maximum à :",
+   "r": [
+    [
+     "30 km/h",
+     0
+    ],
+    [
+     "70 km/h",
+     0
+    ],
+    [
+     "50 km/h",
+     1
+    ]
+   ],
+   "exp": "Je quitte la zone 30 et je retrouve la limite générale en agglomération, soit 50 km/h. Rouler à 70 km/h n'est possible que sur les sections où un panneau l'indique."
+  },
+  {
+   "id": "L-066",
+   "lecon": "L-06",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "C4a:50"
+    ]
+   },
+   "q": "Ce panneau :",
+   "r": [
+    [
+     "M'interdit de dépasser 50 km/h",
+     0
+    ],
+    [
+     "Me conseille de rouler à 50 km/h",
+     1
+    ],
+    [
+     "M'oblige à rouler au moins à 50 km/h",
+     0
+    ]
+   ],
+   "exp": "Un panneau carré donne une indication : c'est une vitesse conseillée. L'interdiction serait ronde à bord rouge, et la vitesse minimale obligatoire serait ronde à fond bleu."
+  },
+  {
+   "id": "L-067",
+   "lecon": "L-06",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "autoroute",
+    "voies": "triple",
+    "maVoie": "gauche",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "droite",
+      "couleur": "gris"
+     }
+    ]
+   },
+   "q": "La circulation est fluide et il fait beau. Dans la voie où je suis, je dois rouler au moins à :",
+   "r": [
+    [
+     "60 km/h",
+     0
+    ],
+    [
+     "110 km/h",
+     0
+    ],
+    [
+     "80 km/h",
+     1
+    ]
+   ],
+   "exp": "La voie la plus à gauche d'une autoroute sert à dépasser : on y roule à 80 km/h au minimum quand les conditions sont bonnes. En dessous, je gênerais fortement ceux qui arrivent derrière."
+  },
+  {
+   "id": "L-068",
+   "lecon": "L-06",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "temps": "pluie",
+    "lieu": "campagne",
+    "voies": "simple",
+    "axe": "continue",
+    "virage": "droite",
+    "panneaux": [
+     "A1a"
+    ],
+    "tableau": {
+     "vitesse": 80
+    }
+   },
+   "q": "Cette route est limitée à 80 km/h. Ici :",
+   "r": [
+    [
+     "Je garde 80 km/h : c'est autorisé",
+     0
+    ],
+    [
+     "Je ralentis avant le virage",
+     1
+    ],
+    [
+     "Je freine au milieu du virage",
+     0
+    ]
+   ],
+   "exp": "La limite est un maximum valable dans de bonnes conditions. Sur chaussée mouillée, je réduis mon allure avant le virage : freiner dans la courbe pourrait faire glisser la voiture."
+  },
+  {
+   "id": "L-069",
+   "lecon": "L-07",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "campagne",
+    "voies": "double",
+    "axe": "discontinue",
+    "tableau": {
+     "vitesse": 90
+    }
+   },
+   "q": "Pendant ma seconde de réaction, je parcours environ :",
+   "r": [
+    [
+     "9 m",
+     0
+    ],
+    [
+     "54 m",
+     0
+    ],
+    [
+     "27 m",
+     1
+    ],
+    [
+     "81 m",
+     0
+    ]
+   ],
+   "exp": "Je multiplie les dizaines de la vitesse par 3 : 9 × 3 = 27 m. Les 81 m correspondent à la distance d'arrêt sur sol sec, et 54 m à la distance de sécurité."
+  },
+  {
+   "id": "L-070",
+   "lecon": "L-07",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "ville",
+    "voies": "simple",
+    "axe": "discontinue",
+    "tableau": {
+     "vitesse": 50
+    }
+   },
+   "q": "À 50 km/h, sur sol sec, il me faut pour m'arrêter environ :",
+   "r": [
+    [
+     "15 m",
+     0
+    ],
+    [
+     "25 m",
+     1
+    ],
+    [
+     "50 m",
+     0
+    ]
+   ],
+   "exp": "Les dizaines de la vitesse au carré : 5 × 5 = 25 m. Les 15 m ne représentent que la distance parcourue pendant la réaction."
+  },
+  {
+   "id": "L-071",
+   "lecon": "L-07",
+   "diff": 2,
+   "visuel": null,
+   "q": "Je passe de 40 km/h à 80 km/h. Ma distance de freinage est multipliée par :",
+   "r": [
+    [
+     "2",
+     0
+    ],
+    [
+     "4",
+     1
+    ],
+    [
+     "8",
+     0
+    ]
+   ],
+   "exp": "La distance de freinage augmente avec le carré de la vitesse : vitesse doublée, freinage multiplié par quatre. Seule la distance de réaction est simplement doublée."
+  },
+  {
+   "id": "L-072",
+   "lecon": "L-07",
+   "diff": 2,
+   "visuel": {
+    "v": "dessus",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 20,
+      "couleur": "bleu"
+     },
+     {
+      "id": "A",
+      "t": "camionnette",
+      "voie": 1,
+      "pos": 60,
+      "couleur": "blanc"
+     }
+    ],
+    "distances": [
+     {
+      "de": "Moi",
+      "a": "A",
+      "x": "1 seconde"
+     }
+    ]
+   },
+   "q": "Je suis A à 80 km/h. Cet intervalle est suffisant :",
+   "r": [
+    [
+     "Oui",
+     0
+    ],
+    [
+     "Non",
+     1
+    ]
+   ],
+   "exp": "Il faut au moins 2 secondes entre deux véhicules, soit environ 48 m à 80 km/h. Une seconde, c'est à peine le temps de réagir : je serais déjà sur A avant de commencer à freiner."
+  },
+  {
+   "id": "L-073",
+   "lecon": "L-07",
+   "diff": 2,
+   "visuel": {
+    "v": "dessus",
+    "voies": "double",
+    "axe": "discontinue",
+    "bau": true,
+    "vehicules": [
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 12,
+      "couleur": "bleu"
+     },
+     {
+      "id": "A",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 85,
+      "couleur": "rouge"
+     }
+    ]
+   },
+   "q": "Sur autoroute, les traits de la bande d'arrêt d'urgence m'aident à garder mes distances. Entre A et moi, je laisse au moins :",
+   "r": [
+    [
+     "1 trait",
+     0
+    ],
+    [
+     "2 traits",
+     1
+    ],
+    [
+     "6 traits",
+     0
+    ]
+   ],
+   "exp": "Deux traits représentent un peu plus de deux secondes à 130 km/h. Avec un seul trait, je n'aurais pas le temps de réagir en cas de freinage brusque."
+  },
+  {
+   "id": "L-074",
+   "lecon": "L-07",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "autoroute",
+    "voies": "double",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant-loin",
+      "couleur": "gris"
+     }
+    ],
+    "tableau": {
+     "vitesse": 130
+    }
+   },
+   "q": "À cette vitesse, un intervalle de 2 secondes représente environ :",
+   "r": [
+    [
+     "75 m",
+     1
+    ],
+    [
+     "40 m",
+     0
+    ],
+    [
+     "170 m",
+     0
+    ]
+   ],
+   "exp": "À 130 km/h, on parcourt environ 36 m par seconde, soit un peu plus de 70 m en 2 secondes. Les 40 m correspondent à la réaction seule, et 170 m à la distance d'arrêt sur sol sec."
+  },
+  {
+   "id": "L-075",
+   "lecon": "L-07",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "temps": "pluie",
+    "lieu": "campagne",
+    "voies": "simple",
+    "axe": "discontinue"
+   },
+   "q": "À vitesse égale, la pluie allonge :",
+   "r": [
+    [
+     "Ma distance de réaction",
+     0
+    ],
+    [
+     "Ma distance de freinage",
+     1
+    ],
+    [
+     "Ma distance d'arrêt",
+     1
+    ]
+   ],
+   "exp": "L'eau réduit l'adhérence : le freinage double environ, et la distance d'arrêt s'allonge donc aussi. Mon temps de réaction, lui, dépend de mon attention et de mon état, pas de la chaussée."
+  },
+  {
+   "id": "L-076",
+   "lecon": "L-07",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "ville",
+    "voies": "simple",
+    "axe": "aucune",
+    "vehicules": [
+     {
+      "t": "camionnette",
+      "ou": "devant",
+      "feux": "detresse",
+      "couleur": "blanc"
+     },
+     {
+      "t": "voiture",
+      "ou": "face",
+      "couleur": "rouge"
+     }
+    ]
+   },
+   "q": "La camionnette est arrêtée sur ma voie et il n'y a pas la place de se croiser :",
+   "r": [
+    [
+     "Je passe : la voiture rouge doit ralentir",
+     0
+    ],
+    [
+     "Je klaxonne pour annoncer que je passe",
+     0
+    ],
+    [
+     "Je laisse passer la voiture rouge",
+     1
+    ]
+   ],
+   "exp": "L'obstacle est de mon côté : pour le contourner, je dois prendre la voie d'en face. C'est donc à moi d'attendre qu'elle soit libre."
+  },
+  {
+   "id": "L-077",
+   "lecon": "L-07",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "montagne",
+    "voies": "etroite",
+    "axe": "aucune",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "face",
+      "couleur": "jaune"
+     }
+    ]
+   },
+   "q": "Je descends cette route en voiture et la voiture jaune monte. Le croisement est impossible et aucun refuge n'est à proximité :",
+   "r": [
+    [
+     "Je m'arrête le premier et je recule si nécessaire",
+     1
+    ],
+    [
+     "La voiture jaune doit reculer, car je descends",
+     0
+    ],
+    [
+     "La voiture la plus récente passe en premier",
+     0
+    ]
+   ],
+   "exp": "Entre deux véhicules semblables, celui qui descend s'arrête le premier et recule s'il le faut, car repartir en montée est plus difficile."
+  },
+  {
+   "id": "L-078",
+   "lecon": "L-07",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "B15",
+     "C18"
+    ]
+   },
+   "q": "Ces deux panneaux règlent le passage dans une rue rétrécie.",
+   "g": [
+    "Devant le panneau rond :",
+    "Devant le panneau carré :"
+   ],
+   "r": [
+    [
+     "Je cède le passage à ceux qui viennent en face",
+     1
+    ],
+    [
+     "Je passe avant ceux qui viennent en face",
+     0
+    ],
+    [
+     "Je cède le passage à ceux qui viennent en face",
+     0
+    ],
+    [
+     "Je passe avant ceux qui viennent en face",
+     1
+    ]
+   ],
+   "exp": "Le rond à bord rouge interdit de s'engager si quelqu'un arrive en face ; ma flèche y est rouge. Le carré bleu informe que j'ai la priorité, et je m'engage après avoir vérifié qu'on me laisse passer."
+  },
+  {
+   "id": "L-079",
+   "lecon": "L-08",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "campagne",
+    "voies": "simple",
+    "axe": "discontinue",
+    "panneaux": [
+     "B3"
+    ],
+    "vehicules": [
+     {
+      "t": "moto",
+      "ou": "devant",
+      "couleur": "rouge"
+     }
+    ]
+   },
+   "q": "La visibilité est bonne et personne n'arrive en face. Je peux dépasser cette moto :",
+   "r": [
+    [
+     "Oui",
+     1
+    ],
+    [
+     "Non",
+     0
+    ]
+   ],
+   "exp": "Ce panneau interdit de dépasser les véhicules à moteur, sauf les deux-roues sans side-car. La ligne est discontinue et la voie est libre : le dépassement est possible, en laissant un large espace."
+  },
+  {
+   "id": "L-080",
+   "lecon": "L-08",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "campagne",
+    "voies": "simple",
+    "axe": "discontinue",
+    "panneaux": [
+     "B3"
+    ],
+    "vehicules": [
+     {
+      "t": "tracteur",
+      "ou": "devant",
+      "couleur": "vert"
+     }
+    ]
+   },
+   "q": "Le tracteur roule à 30 km/h et la voie d'en face est libre. Je peux le dépasser :",
+   "r": [
+    [
+     "Oui",
+     0
+    ],
+    [
+     "Non",
+     1
+    ]
+   ],
+   "exp": "Un tracteur est un véhicule à moteur à quatre roues : le panneau m'interdit de le dépasser, même s'il est lent et même si la ligne est discontinue. J'attends la fin de l'interdiction."
+  },
+  {
+   "id": "L-081",
+   "lecon": "L-08",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "campagne",
+    "voies": "simple",
+    "axe": "discontinue",
+    "virage": "droite",
+    "vehicules": [
+     {
+      "t": "camion",
+      "ou": "devant",
+      "couleur": "blanc"
+     }
+    ]
+   },
+   "q": "Le camion et le virage me cachent la route. Je peux dépasser :",
+   "r": [
+    [
+     "Oui, la ligne est discontinue",
+     0
+    ],
+    [
+     "Oui, en accélérant fort",
+     0
+    ],
+    [
+     "Non",
+     1
+    ]
+   ],
+   "exp": "Une ligne discontinue autorise à franchir l'axe, mais elle ne garantit pas la visibilité. Sans voir assez loin, je ne peux pas savoir si quelqu'un arrive en face : je reste derrière, à bonne distance."
+  },
+  {
+   "id": "L-082",
+   "lecon": "L-08",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "campagne",
+    "voies": "simple",
+    "axe": "discontinue",
+    "panneaux": [
+     "AB1"
+    ],
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant",
+      "couleur": "gris"
+     }
+    ]
+   },
+   "q": "Avant l'intersection annoncée, je peux dépasser cette voiture :",
+   "r": [
+    [
+     "Oui",
+     0
+    ],
+    [
+     "Non",
+     1
+    ]
+   ],
+   "exp": "Le panneau annonce une intersection à priorité à droite : je n'y suis pas prioritaire, le dépassement est donc interdit à son approche. Un véhicule pourrait surgir de droite, ou la voiture grise tourner."
+  },
+  {
+   "id": "L-083",
+   "lecon": "L-08",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "campagne",
+    "voies": "simple",
+    "axe": "discontinue",
+    "panneaux": [
+     "AB2"
+    ],
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant",
+      "couleur": "bleu"
+     }
+    ]
+   },
+   "q": "Je vois loin, la voie d'en face est libre et la voiture bleue roule lentement. Avant l'intersection annoncée, je peux la dépasser :",
+   "r": [
+    [
+     "Oui",
+     1
+    ],
+    [
+     "Non",
+     0
+    ]
+   ],
+   "exp": "La flèche verticale m'indique que je suis prioritaire à la prochaine intersection : le dépassement n'y est pas interdit. Je vérifie quand même que la voiture bleue ne s'apprête pas à tourner."
+  },
+  {
+   "id": "L-084",
+   "lecon": "L-08",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "angle-mort"
+   },
+   "q": "Je veux dépasser. Avant de déboîter, le bon enchaînement est :",
+   "r": [
+    [
+     "Clignotant, puis je déboîte aussitôt",
+     0
+    ],
+    [
+     "Rétroviseurs, clignotant, angle mort",
+     1
+    ],
+    [
+     "Angle mort, puis je déboîte sans clignotant",
+     0
+    ]
+   ],
+   "exp": "Je contrôle d'abord les rétroviseurs, je préviens avec le clignotant, puis je tourne brièvement la tête vers l'angle mort. Un deux-roues peut s'y trouver sans apparaître dans aucun rétroviseur."
+  },
+  {
+   "id": "L-085",
+   "lecon": "L-08",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "campagne",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "camion",
+      "ou": "devant",
+      "couleur": "gris"
+     }
+    ],
+    "retro": {
+     "t": "voiture",
+     "dist": "proche"
+    }
+   },
+   "q": "Je voudrais dépasser ce camion, mais la voiture qui me suit commence déjà à déboîter pour me dépasser :",
+   "r": [
+    [
+     "Je déboîte vite, avant elle",
+     0
+    ],
+    [
+     "Je mets mon clignotant : elle devra ralentir",
+     0
+    ],
+    [
+     "Je renonce et je la laisse passer",
+     1
+    ]
+   ],
+   "exp": "On ne commence pas un dépassement quand un autre est sur le point de nous dépasser. Je garde ma place et une allure régulière ; le clignotant ne me donnerait aucune priorité."
+  },
+  {
+   "id": "L-086",
+   "lecon": "L-08",
+   "diff": 1,
+   "visuel": {
+    "v": "dessus",
+    "voies": "double",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": 2,
+      "pos": 55,
+      "couleur": "bleu"
+     },
+     {
+      "id": "A",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 42,
+      "couleur": "rouge"
+     }
+    ]
+   },
+   "q": "Je viens de dépasser A. Je peux me rabattre :",
+   "r": [
+    [
+     "Dès que l'avant de A disparaît de ma vitre",
+     0
+    ],
+    [
+     "Quand je vois A dans mon rétroviseur intérieur",
+     1
+    ],
+    [
+     "Quand le conducteur de A klaxonne",
+     0
+    ]
+   ],
+   "exp": "Si je vois A dans le rétroviseur intérieur, il est assez loin derrière pour que je ne lui coupe pas la route. Avant cela, je me rabattrais juste devant son capot."
+  },
+  {
+   "id": "L-087",
+   "lecon": "L-08",
+   "diff": 2,
+   "visuel": {
+    "v": "dessus",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 55,
+      "couleur": "bleu"
+     },
+     {
+      "id": "A",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 20,
+      "couleur": "rouge",
+      "cligno": "g"
+     }
+    ]
+   },
+   "q": "A commence à me dépasser :",
+   "r": [
+    [
+     "Je serre à droite",
+     1
+    ],
+    [
+     "J'accélère pour raccourcir la manœuvre",
+     0
+    ],
+    [
+     "Je n'accélère pas",
+     1
+    ],
+    [
+     "Je me décale à gauche pour l'en empêcher",
+     0
+    ]
+   ],
+   "exp": "Je laisse le plus d'espace possible et je garde une allure régulière. Accélérer quand on est dépassé est interdit, car cela allonge le temps passé par A sur la voie de gauche."
+  },
+  {
+   "id": "L-088",
+   "lecon": "L-08",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "ville",
+    "voies": "unique",
+    "maVoie": "gauche",
+    "axe": "discontinue",
+    "passage": true,
+    "vehicules": [
+     {
+      "t": "camionnette",
+      "ou": "droite",
+      "feux": "stop",
+      "couleur": "blanc"
+     }
+    ]
+   },
+   "q": "La camionnette s'est arrêtée devant le passage piéton :",
+   "r": [
+    [
+     "Je m'arrête aussi",
+     1
+    ],
+    [
+     "Je passe : ma voie est libre",
+     0
+    ],
+    [
+     "J'accélère pour dégager le passage",
+     0
+    ]
+   ],
+   "exp": "Si elle s'arrête là, c'est sans doute pour laisser traverser quelqu'un qu'elle me cache. Dépasser à l'approche d'un passage où un piéton traverse est interdit et très dangereux."
+  },
+  {
+   "id": "L-089",
+   "lecon": "L-08",
+   "diff": 3,
+   "visuel": {
+    "v": "dessus",
+    "voies": "unique",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": 2,
+      "pos": 15,
+      "couleur": "bleu"
+     },
+     {
+      "id": "A",
+      "t": "voiture",
+      "voie": 2,
+      "pos": 55,
+      "couleur": "rouge",
+      "cligno": "g",
+      "stop": true
+     }
+    ]
+   },
+   "q": "Dans cette rue à sens unique, A s'apprête à tourner à gauche et la voie de droite est libre :",
+   "r": [
+    [
+     "Je le dépasse par la gauche",
+     0
+    ],
+    [
+     "J'attends : dépasser à droite est toujours interdit",
+     0
+    ],
+    [
+     "Je peux le dépasser par la droite",
+     1
+    ]
+   ],
+   "exp": "A signale qu'il tourne à gauche : c'est l'un des cas où l'on peut dépasser par la droite, après avoir contrôlé et à allure modérée. Par la gauche, je risquerais de le heurter au moment où il tourne."
+  },
+  {
+   "id": "L-090",
+   "lecon": "L-08",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "campagne",
+    "voies": "trois",
+    "maVoie": "droite",
+    "axe": "continue",
+    "vehicules": [
+     {
+      "t": "camion",
+      "ou": "devant",
+      "couleur": "blanc"
+     }
+    ],
+    "retro": "vide"
+   },
+   "q": "La voie à ma gauche est libre. Je peux dépasser ce camion :",
+   "r": [
+    [
+     "Oui, sans franchir la ligne continue",
+     1
+    ],
+    [
+     "Oui, en franchissant la ligne continue si besoin",
+     0
+    ],
+    [
+     "Non, la ligne continue interdit tout dépassement",
+     0
+    ]
+   ],
+   "exp": "Deux voies sont affectées à mon sens : je dépasse en utilisant celle de gauche. La ligne continue me sépare du sens inverse et je ne la franchis pas."
+  },
+  {
+   "id": "L-091",
+   "lecon": "L-09",
+   "diff": 2,
+   "visuel": null,
+   "q": "Je laisse ma voiture en double file, moteur allumé, le temps d'aller chercher un colis dans un magasin :",
+   "r": [
+    [
+     "C'est un simple arrêt, il est toléré",
+     0
+    ],
+    [
+     "C'est un stationnement, et il est interdit ici",
+     1
+    ],
+    [
+     "C'est autorisé avec les feux de détresse",
+     0
+    ]
+   ],
+   "exp": "En m'éloignant, je ne peux plus déplacer la voiture aussitôt : c'est un stationnement, même bref et moteur allumé. La double file est interdite et les feux de détresse n'y changent rien."
+  },
+  {
+   "id": "L-092",
+   "lecon": "L-09",
+   "diff": 1,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "B6d"
+    ]
+   },
+   "q": "Du côté de ce panneau :",
+   "g": [
+    "Je peux m'arrêter pour déposer un passager :",
+    "Je peux stationner :"
+   ],
+   "r": [
+    [
+     "Oui",
+     0
+    ],
+    [
+     "Non",
+     1
+    ],
+    [
+     "Oui",
+     0
+    ],
+    [
+     "Non",
+     1
+    ]
+   ],
+   "exp": "Les deux barres croisées interdisent à la fois l'arrêt et le stationnement. Avec une seule barre, l'arrêt resterait possible."
+  },
+  {
+   "id": "L-093",
+   "lecon": "L-09",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "B6a1"
+    ]
+   },
+   "q": "L'interdiction donnée par ce panneau s'applique :",
+   "r": [
+    [
+     "Des deux côtés de la rue",
+     0
+    ],
+    [
+     "À partir du panneau",
+     1
+    ],
+    [
+     "Jusqu'à la prochaine intersection",
+     1
+    ],
+    [
+     "Aussi au simple arrêt",
+     0
+    ]
+   ],
+   "exp": "Sans autre indication, elle commence au panneau, du côté où il est placé, et se termine à la prochaine intersection. Une seule barre : l'arrêt pour déposer quelqu'un reste possible."
+  },
+  {
+   "id": "L-094",
+   "lecon": "L-09",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "B6a2"
+    ]
+   },
+   "q": "Nous sommes le 10 du mois. Je peux stationner du côté où se trouve ce panneau :",
+   "r": [
+    [
+     "Oui",
+     0
+    ],
+    [
+     "Non",
+     1
+    ]
+   ],
+   "exp": "Ce panneau interdit le stationnement de son côté du 1er au 15 du mois. Le 10, je me gare donc sur l'autre côté de la rue."
+  },
+  {
+   "id": "L-095",
+   "lecon": "L-09",
+   "diff": 1,
+   "visuel": {
+    "v": "dessus",
+    "voies": "simple",
+    "axe": "discontinue",
+    "trottoir": true,
+    "passage": 70,
+    "vehicules": [
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 30,
+      "couleur": "bleu"
+     }
+    ]
+   },
+   "q": "Il n'y a pas de place matérialisée. Si je m'arrête avant ce passage piéton, je laisse libres au moins :",
+   "r": [
+    [
+     "1 m",
+     0
+    ],
+    [
+     "3 m",
+     0
+    ],
+    [
+     "5 m",
+     1
+    ]
+   ],
+   "exp": "Une voiture trop proche cache les piétons, surtout les enfants, aux conducteurs qui arrivent. Il faut laisser au moins 5 m avant le passage, sauf sur une place matérialisée."
+  },
+  {
+   "id": "L-096",
+   "lecon": "L-09",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "ville",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "gare-droite",
+      "couleur": "gris"
+     }
+    ]
+   },
+   "q": "Dans cette rue en agglomération, sans panneau particulier, je peux stationner le long du trottoir de gauche :",
+   "r": [
+    [
+     "Oui, si une place y est libre",
+     0
+    ],
+    [
+     "Non",
+     1
+    ]
+   ],
+   "exp": "Dans une rue à double sens, on stationne à droite dans le sens de la marche. À gauche, il faudrait rouler à contresens pour se garer, puis pour repartir."
+  },
+  {
+   "id": "L-097",
+   "lecon": "L-09",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "C1b"
+    ]
+   },
+   "q": "À partir de ce panneau :",
+   "r": [
+    [
+     "Le stationnement est payant",
+     0
+    ],
+    [
+     "Le stationnement est gratuit",
+     1
+    ],
+    [
+     "Je place un disque visible derrière le pare-brise",
+     1
+    ],
+    [
+     "La durée est illimitée",
+     0
+    ]
+   ],
+   "exp": "Le disque dessiné sur le panneau annonce un stationnement gratuit mais limité dans le temps. J'indique mon heure d'arrivée ; un stationnement payant serait signalé autrement."
+  },
+  {
+   "id": "L-098",
+   "lecon": "L-09",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "campagne",
+    "voies": "simple",
+    "axe": "discontinue"
+   },
+   "q": "Je dois m'arrêter quelques minutes pour consulter ma carte. Je m'arrête de préférence :",
+   "r": [
+    [
+     "Sur la chaussée, le plus à droite possible",
+     0
+    ],
+    [
+     "Sur la chaussée, avec les feux de détresse",
+     0
+    ],
+    [
+     "Hors de la chaussée, sur l'accotement s'il le permet",
+     1
+    ]
+   ],
+   "exp": "Hors agglomération, l'arrêt et le stationnement se font hors de la chaussée dès que c'est possible. Même avec les feux de détresse, une voiture arrêtée sur la chaussée peut être percutée."
+  },
+  {
+   "id": "L-099",
+   "lecon": "L-09",
+   "diff": 2,
+   "visuel": null,
+   "q": "Je pars en vacances et je laisse ma voiture sur la même place de rue, autorisée et gratuite, pendant deux semaines :",
+   "r": [
+    [
+     "C'est permis, puisque la place est gratuite",
+     0
+    ],
+    [
+     "C'est un stationnement abusif",
+     1
+    ],
+    [
+     "C'est permis si un voisin a les clés",
+     0
+    ]
+   ],
+   "exp": "Plus de 7 jours au même endroit sur la voie publique, c'est un stationnement abusif. La voiture peut être verbalisée et mise en fourrière, même sur une place gratuite."
+  },
+  {
+   "id": "L-100",
+   "lecon": "L-09",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "ville",
+    "voies": "simple",
+    "axe": "continue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "gare-droite",
+      "couleur": "gris"
+     }
+    ],
+    "pietons": [
+     {
+      "qui": "poussette",
+      "ou": "trottoir"
+     }
+    ]
+   },
+   "q": "Pour ne pas gêner les voitures, je peux me garer à cheval sur le trottoir :",
+   "r": [
+    [
+     "Oui, si je laisse un passage pour les piétons",
+     0
+    ],
+    [
+     "Oui, pour quelques minutes",
+     0
+    ],
+    [
+     "Non",
+     1
+    ]
+   ],
+   "exp": "Sans emplacement matérialisé, se garer sur un trottoir est interdit et considéré comme très gênant. Une poussette ou un fauteuil roulant devrait descendre sur la chaussée."
+  },
+  {
+   "id": "L-101",
+   "lecon": "L-10",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "C207"
+    ]
+   },
+   "q": "Je suis sur la voie d'accélération :",
+   "r": [
+    [
+     "Les autres doivent freiner pour me laisser entrer",
+     0
+    ],
+    [
+     "J'accélère pour atteindre l'allure de la circulation",
+     1
+    ],
+    [
+     "Je cède le passage aux véhicules déjà sur l'autoroute",
+     1
+    ],
+    [
+     "Je m'arrête toujours au bout de la voie",
+     0
+    ]
+   ],
+   "exp": "La voie d'accélération sert à prendre de la vitesse pour s'insérer sans gêner. Les véhicules de l'autoroute sont prioritaires, mais s'arrêter systématiquement au bout serait dangereux."
+  },
+  {
+   "id": "L-102",
+   "lecon": "L-10",
+   "diff": 1,
+   "visuel": {
+    "v": "dessus",
+    "voies": "triple",
+    "axe": "discontinue",
+    "bau": true,
+    "vehicules": [
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": 2,
+      "pos": 35,
+      "couleur": "bleu"
+     }
+    ]
+   },
+   "q": "Je ne dépasse personne et aucun véhicule n'est à proximité :",
+   "r": [
+    [
+     "Je reste dans cette voie",
+     0
+    ],
+    [
+     "Je reviens dans la voie de droite",
+     1
+    ],
+    [
+     "Je passe dans la voie de gauche",
+     0
+    ]
+   ],
+   "exp": "On circule sur la voie de droite ; les autres servent à dépasser. Rester au milieu sans raison oblige les autres à changer deux fois de voie."
+  },
+  {
+   "id": "L-103",
+   "lecon": "L-10",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "temps": "nuit",
+    "lieu": "autoroute",
+    "voies": "double",
+    "axe": "discontinue",
+    "retro": "vide"
+   },
+   "q": "Je viens de manquer ma sortie :",
+   "r": [
+    [
+     "Je continue jusqu'à la sortie suivante",
+     1
+    ],
+    [
+     "Je recule sur la bande d'arrêt d'urgence",
+     0
+    ],
+    [
+     "Je m'arrête sur la bande d'arrêt d'urgence pour chercher un itinéraire",
+     0
+    ]
+   ],
+   "exp": "La marche arrière et l'arrêt sans urgence sont interdits sur autoroute, même si personne n'est en vue. Quelques kilomètres de plus ne sont rien face au risque d'être percuté."
+  },
+  {
+   "id": "L-104",
+   "lecon": "L-10",
+   "diff": 2,
+   "visuel": {
+    "v": "dessus",
+    "voies": "double",
+    "axe": "discontinue",
+    "bau": true,
+    "vehicules": [
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 30,
+      "couleur": "bleu"
+     }
+    ]
+   },
+   "q": "Je peux m'arrêter sur la bande d'arrêt d'urgence :",
+   "r": [
+    [
+     "En cas de panne",
+     1
+    ],
+    [
+     "Pour répondre au téléphone",
+     0
+    ],
+    [
+     "En cas de malaise",
+     1
+    ],
+    [
+     "Pour me reposer un quart d'heure",
+     0
+    ]
+   ],
+   "exp": "Elle est réservée aux secours et aux arrêts imposés par une urgence, comme une panne ou un malaise. Pour téléphoner ou se reposer, on rejoint une aire."
+  },
+  {
+   "id": "L-105",
+   "lecon": "L-10",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "C111"
+    ]
+   },
+   "q": "En passant ce panneau :",
+   "r": [
+    [
+     "J'allume les feux de croisement, même si l'intérieur est éclairé",
+     1
+    ],
+    [
+     "Je peux faire demi-tour si la voie est libre",
+     0
+    ],
+    [
+     "Je ne m'arrête pas, sauf en cas d'urgence",
+     1
+    ],
+    [
+     "Je klaxonne pour signaler mon entrée",
+     0
+    ]
+   ],
+   "exp": "C'est l'entrée d'un tunnel : feux de croisement allumés, arrêt et demi-tour interdits. Le klaxon n'est utile qu'en cas de danger."
+  },
+  {
+   "id": "L-106",
+   "lecon": "L-10",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "tunnel",
+    "voies": "double",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant",
+      "feux": "detresse",
+      "couleur": "gris"
+     }
+    ]
+   },
+   "q": "De la fumée épaisse apparaît plus loin et la circulation est arrêtée :",
+   "r": [
+    [
+     "Je coupe le moteur et je laisse la clé dans la voiture",
+     1
+    ],
+    [
+     "Je fais demi-tour pour ressortir",
+     0
+    ],
+    [
+     "J'attends dans la voiture, vitres fermées",
+     0
+    ],
+    [
+     "Je rejoins à pied l'issue de secours avec mes passagers",
+     1
+    ]
+   ],
+   "exp": "La fumée envahit un tunnel en quelques minutes : il faut gagner vite un abri ou une issue de secours. La clé laissée permet aux secours de déplacer la voiture ; un demi-tour bloquerait tout le monde."
+  },
+  {
+   "id": "L-107",
+   "lecon": "L-10",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "temps": "jour",
+    "lieu": "campagne",
+    "voies": "simple",
+    "axe": "continue",
+    "feu": "rouge-clignotant",
+    "panneaux": [
+     "G1"
+    ]
+   },
+   "q": "À ce passage à niveau, aucun train n'est encore en vue :",
+   "r": [
+    [
+     "Je passe rapidement",
+     0
+    ],
+    [
+     "Je m'arrête",
+     1
+    ],
+    [
+     "Je ralentis et je passe en regardant des deux côtés",
+     0
+    ]
+   ],
+   "exp": "Le feu rouge clignotant impose l'arrêt absolu : un train va passer. À grande vitesse, il arrive bien avant que l'on ait le temps de dégager."
+  },
+  {
+   "id": "L-108",
+   "lecon": "L-10",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "A7"
+    ]
+   },
+   "q": "J'arrive au passage à niveau annoncé. Le feu du passage à niveau est éteint, mais la file est arrêtée juste après les voies :",
+   "r": [
+    [
+     "J'avance sur les voies en laissant de l'espace",
+     0
+    ],
+    [
+     "Je m'arrête avant les voies",
+     1
+    ],
+    [
+     "Je suis la voiture de devant de très près",
+     0
+    ]
+   ],
+   "exp": "Je ne m'engage que si j'ai la place de dégager complètement de l'autre côté. S'arrêter sur les voies, même un instant, expose à une collision avec un train."
+  },
+  {
+   "id": "L-109",
+   "lecon": "L-10",
+   "diff": 3,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "G1"
+    ]
+   },
+   "q": "Ma voiture tombe en panne au milieu du passage à niveau et refuse de redémarrer :",
+   "r": [
+    [
+     "Je fais sortir tout le monde et nous nous éloignons",
+     1
+    ],
+    [
+     "Je reste au volant et j'insiste sur le démarreur",
+     0
+    ],
+    [
+     "J'attends dans la voiture qu'un autre conducteur me pousse",
+     0
+    ],
+    [
+     "J'alerte avec le téléphone du passage à niveau",
+     1
+    ]
+   ],
+   "exp": "Les vies passent avant la voiture : on évacue d'abord. Le téléphone du passage à niveau relie directement au gestionnaire des voies, qui peut faire arrêter les trains."
+  },
+  {
+   "id": "L-110",
+   "lecon": "L-10",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "J10"
+    ]
+   },
+   "q": "Hors agglomération, cette balise à trois barres est située à environ :",
+   "r": [
+    [
+     "50 m du passage à niveau",
+     0
+    ],
+    [
+     "100 m du passage à niveau",
+     0
+    ],
+    [
+     "150 m du passage à niveau",
+     1
+    ]
+   ],
+   "exp": "Chaque barre compte pour environ 50 m : trois barres à 150 m, deux à 100 m, une à 50 m. Je ralentis dès la première balise."
+  }
+ ]
+}

@@ -1,0 +1,1521 @@
+{
+ "theme": "P",
+ "lecons": [
+  {
+   "id": "P-01",
+   "titre": "Vérifier avant de partir",
+   "min": 6,
+   "intro": "Une minute autour de la voiture évite des pannes et des accidents. Voici ce qu'il faut regarder avant de s'asseoir au volant.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Faire le tour du véhicule"
+    },
+    {
+     "t": "p",
+     "x": "Depuis le siège du conducteur, une grande partie de ce qui entoure la voiture est **invisible** : le sol juste derrière, le bas des portières, l'avant du capot. Le tour à pied se fait donc **avant** de monter."
+    },
+    {
+     "t": "ol",
+     "x": [
+      "**Autour et dessous** : un enfant, un animal, un vélo couché, une flaque suspecte.",
+      "**Les pneus** : aucun ne semble à plat, pas de coupure ni de bosse sur le flanc.",
+      "**Les feux et les plaques** : entiers, propres, lisibles.",
+      "**Les vitres et les rétroviseurs** : dégagés, sans givre, buée ni saleté.",
+      "**Le chargement** : coffre fermé, objets attachés, rien qui dépasse sans signalisation."
+     ]
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "dessus",
+      "voies": "simple",
+      "trottoir": true,
+      "parking": "bataille",
+      "vehicules": [
+       {
+        "id": "Moi",
+        "t": "voiture",
+        "voie": "place",
+        "pos": 50,
+        "couleur": "bleu"
+       },
+       {
+        "id": "A",
+        "t": "camionnette",
+        "voie": "place",
+        "pos": 70,
+        "couleur": "blanc"
+       }
+      ]
+     },
+     "legende": "Entre deux véhicules garés, un enfant peut se trouver tout près sans être vu : on regarde avant de monter."
+    },
+    {
+     "t": "attention",
+     "x": "Une caméra ou un radar de recul aide, mais ne voit pas tout : un capteur sale ou un objet très bas peut lui échapper. Le tour à pied reste la meilleure vérification avant une marche arrière."
+    },
+    {
+     "t": "h",
+     "x": "Que dit la flaque sous la voiture ?"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Aspect",
+      "Origine probable",
+      "Réaction"
+     ],
+     "lignes": [
+      [
+       "Eau claire",
+       "Condensation de la climatisation",
+       "Rien à faire"
+      ],
+      [
+       "Sombre et gras",
+       "Huile du moteur",
+       "Contrôler le niveau, faire réparer"
+      ],
+      [
+       "Coloré, un peu sucré à l'odeur",
+       "Liquide de refroidissement",
+       "Ne pas partir sans contrôle"
+      ],
+      [
+       "Fluide, près d'une roue",
+       "Liquide de frein possible",
+       "Ne pas rouler, dépannage"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Voir et être vu"
+    },
+    {
+     "t": "p",
+     "x": "Givre, neige ou buée : on dégage **tout** le pare-brise, les vitres latérales, la lunette arrière, les rétroviseurs et les feux. Un simple hublot gratté devant le conducteur cache les piétons et les véhicules qui arrivent de côté. On retire aussi la neige du toit : au premier freinage, elle glisse sur le pare-brise."
+    },
+    {
+     "t": "astuce",
+     "x": "Jamais d'eau chaude sur un pare-brise gelé : la différence de température peut le fendre."
+    },
+    {
+     "t": "h",
+     "x": "Les équipements à bord"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Équipement",
+      "Où le ranger ?",
+      "Pourquoi ?"
+     ],
+     "lignes": [
+      [
+       "Gilet haute visibilité",
+       "Dans l'habitacle",
+       "On l'enfile **avant** de sortir"
+      ],
+      [
+       "Triangle",
+       "À bord, facile d'accès",
+       "Signaler un véhicule immobilisé"
+      ],
+      [
+       "Permis et certificat d'immatriculation",
+       "Avec le conducteur",
+       "À présenter en cas de contrôle"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Avant un long trajet, ajoutez : pression des pneus **à froid**, adaptée au chargement, niveaux, carburant ou charge, itinéraire, pauses prévues au moins toutes les deux heures. Et vérifiez le conducteur : reposé, sans alcool, téléphone rangé."
+    }
+   ],
+   "retenir": [
+    "Le tour du véhicule se fait à pied, avant de monter.",
+    "Toutes les vitres, les feux et les plaques doivent être propres et dégagés.",
+    "Le gilet est dans l'habitacle, le triangle à bord.",
+    "Une flaque grasse ou colorée se contrôle avant de démarrer.",
+    "Pression des pneus à froid avant chaque long trajet."
+   ]
+  },
+  {
+   "id": "P-02",
+   "titre": "S'installer au poste de conduite",
+   "min": 5,
+   "intro": "Une bonne position permet de freiner fort, de tourner vite et de tout voir. Chaque réglage dépend du précédent : l'ordre compte.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Le bon ordre"
+    },
+    {
+     "t": "ol",
+     "x": [
+      "**Siège** : avancée, puis hauteur.",
+      "**Dossier** : presque droit.",
+      "**Appui-tête** : à hauteur du sommet de la tête.",
+      "**Volant** : hauteur et profondeur.",
+      "**Rétroviseurs** : intérieur, puis extérieurs.",
+      "**Ceinture** : bouclée et bien à plat."
+     ]
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "poste-conduite"
+     },
+     "legende": "Siège, dossier, volant et rétroviseurs forment un tout : on part toujours du siège."
+    },
+    {
+     "t": "astuce",
+     "x": "Si vous modifiez le siège, contrôlez à nouveau tous les rétroviseurs : vos yeux ont changé de place."
+    },
+    {
+     "t": "h",
+     "x": "Le siège, le dossier, le volant"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Réglage",
+      "Bon repère",
+      "Si c'est mal fait"
+     ],
+     "lignes": [
+      [
+       "Distance",
+       "Pédale enfoncée à fond, jambe encore un peu fléchie",
+       "Freinage d'urgence trop faible"
+      ],
+      [
+       "Dossier",
+       "Poignets posés en haut du volant, épaules collées au dossier",
+       "Bras tendus, gestes lents"
+      ],
+      [
+       "Hauteur",
+       "Route bien visible au-dessus du volant, tête loin du toit",
+       "Angles cachés"
+      ],
+      [
+       "Volant",
+       "Mains à 9 h 15, coudes fléchis",
+       "Direction imprécise"
+      ]
+     ]
+    },
+    {
+     "t": "chiffre",
+     "n": "25",
+     "u": "cm",
+     "x": "C'est la distance minimale à garder entre le centre du volant et la poitrine : l'airbag a besoin de place pour se gonfler."
+    },
+    {
+     "t": "h",
+     "x": "L'appui-tête"
+    },
+    {
+     "t": "p",
+     "x": "Il se place **derrière la tête, pas derrière la nuque** : son sommet arrive à la hauteur du sommet du crâne, le plus près possible de la tête. En cas de choc par l'arrière, il empêche la tête de partir brutalement vers l'arrière."
+    },
+    {
+     "t": "h",
+     "x": "Les rétroviseurs et l'angle mort"
+    },
+    {
+     "t": "p",
+     "x": "**Intérieur** : il cadre toute la lunette arrière. **Extérieurs** : une fine bande de la carrosserie, la route derrière, l'horizon vers le milieu du miroir. Le réglage se fait à l'arrêt, assis en position de conduite."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "dessus",
+      "voies": "double",
+      "axe": "discontinue",
+      "vehicules": [
+       {
+        "id": "Moi",
+        "t": "voiture",
+        "voie": 1,
+        "pos": 60,
+        "couleur": "bleu"
+       },
+       {
+        "id": "A",
+        "t": "moto",
+        "voie": 2,
+        "pos": 47,
+        "couleur": "rouge"
+       }
+      ],
+      "angles": "Moi"
+     },
+     "legende": "Même bien réglés, les rétroviseurs laissent des zones invisibles, les angles morts : un coup d'œil direct est indispensable."
+    },
+    {
+     "t": "h",
+     "x": "La ceinture"
+    },
+    {
+     "t": "p",
+     "x": "La sangle haute passe au milieu de l'épaule et de la poitrine, jamais sous le bras ni sur le cou. La sangle basse repose sur les **hanches**, pas sur le ventre. Elle est à plat, tendue, sans gros manteau dessous. Enceinte, on la porte aussi : la sangle basse passe **sous** le ventre."
+    },
+    {
+     "t": "attention",
+     "x": "Rien ne doit traîner au sol côté conducteur : une bouteille ou un tapis mal fixé peut bloquer la pédale de frein. Des chaussures qui tiennent bien au pied évitent la même mauvaise surprise."
+    }
+   ],
+   "retenir": [
+    "Ordre : siège, dossier, appui-tête, volant, rétroviseurs, ceinture.",
+    "Pédale enfoncée à fond, la jambe reste légèrement fléchie.",
+    "Le sommet de l'appui-tête arrive au niveau du sommet de la tête.",
+    "Tous les réglages se font à l'arrêt.",
+    "L'angle mort se contrôle en tournant la tête."
+   ]
+  },
+  {
+   "id": "P-03",
+   "titre": "Installer les passagers et les enfants",
+   "min": 5,
+   "intro": "Le conducteur ne pense pas qu'à lui : il vérifie que chacun est attaché, et il répond des plus jeunes.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Une personne, une place, une ceinture"
+    },
+    {
+     "t": "p",
+     "x": "La ceinture est obligatoire **à l'avant comme à l'arrière**, dès que le siège en est équipé. Une ceinture ne protège qu'une seule personne : on n'attache jamais deux enfants ensemble, ni un enfant sur les genoux d'un adulte."
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Passager non attaché",
+      "Qui est sanctionné ?"
+     ],
+     "lignes": [
+      [
+       "Moins de 18 ans",
+       "Le **conducteur**"
+      ],
+      [
+       "18 ans ou plus",
+       "Le **passager** lui-même"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Moins de 10 ans : à l'arrière et bien équipé"
+    },
+    {
+     "t": "p",
+     "x": "Un enfant de moins de 10 ans voyage **à l'arrière**, dans un dispositif homologué adapté à sa taille et à son poids : siège dos à la route pour un bébé, siège à harnais, puis rehausseur."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "siege-enfant"
+     },
+     "legende": "Le dispositif change avec la taille de l'enfant, pas avec la longueur du trajet."
+    },
+    {
+     "t": "h",
+     "x": "Quand peut-il voyager à l'avant ?"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Il est installé **dos à la route**, airbag passager désactivé.",
+      "La voiture n'a pas de sièges à l'arrière.",
+      "Les sièges arrière n'ont pas de ceinture ou sont momentanément inutilisables.",
+      "Toutes les places arrière sont déjà occupées par des enfants de moins de 10 ans."
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "Siège dos à la route à l'avant : l'airbag frontal passager doit être **désactivé**. En se gonflant, il projetterait le siège avec une violence extrême. On pense à le réactiver pour un adulte."
+    },
+    {
+     "t": "h",
+     "x": "Monter et descendre sans danger"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Voiture complètement arrêtée, montée et descente **côté trottoir**.",
+      "Le conducteur descend le premier et ouvre aux plus jeunes.",
+      "Sécurité enfant enclenchée sur les portières arrière, commande des vitres verrouillée."
+     ]
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "dessus",
+      "voies": "simple",
+      "trottoir": true,
+      "parking": "creneau",
+      "vehicules": [
+       {
+        "id": "Moi",
+        "t": "voiture",
+        "voie": "place",
+        "pos": 50,
+        "couleur": "bleu"
+       },
+       {
+        "id": "A",
+        "t": "voiture",
+        "voie": 1,
+        "pos": 25,
+        "couleur": "rouge"
+       }
+      ]
+     },
+     "legende": "Côté chaussée, les véhicules frôlent les portières : les enfants descendent côté trottoir."
+    },
+    {
+     "t": "attention",
+     "x": "Ne laissez jamais un enfant ou un animal seul dans la voiture, même quelques minutes, même vitres entrouvertes : la température y grimpe très vite."
+    },
+    {
+     "t": "p",
+     "x": "Un animal voyage attaché, en caisse de transport ou derrière une grille. Un passager avant attentif peut, lui, rendre service : régler le guidage, répondre au téléphone, surveiller les enfants."
+    }
+   ],
+   "retenir": [
+    "Ceinture obligatoire à toutes les places équipées.",
+    "Passager mineur non attaché : le conducteur est responsable.",
+    "Moins de 10 ans : à l'arrière, dispositif adapté, sauf exceptions.",
+    "Dos à la route à l'avant : airbag désactivé.",
+    "Montée et descente côté trottoir.",
+    "Jamais d'enfant ni d'animal seul dans la voiture."
+   ]
+  },
+  {
+   "id": "P-04",
+   "titre": "S'arrêter, quitter et sécuriser le véhicule",
+   "min": 4,
+   "intro": "Un véhicule immobile peut encore blesser : par une portière ouverte trop vite, ou parce qu'il se met à rouler tout seul.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Arrêt ou stationnement ?"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "",
+      "Arrêt",
+      "Stationnement"
+     ],
+     "lignes": [
+      [
+       "Durée",
+       "Bref",
+       "Plus long"
+      ],
+      [
+       "But",
+       "Faire monter ou descendre, charger ou décharger",
+       "Laisser le véhicule"
+      ],
+      [
+       "Conducteur",
+       "Au volant ou tout près, prêt à repartir",
+       "Peut s'éloigner"
+      ]
+     ]
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "B6a1",
+      "B6d"
+     ],
+     "legende": "À gauche, l'arrêt bref reste permis. À droite, même l'arrêt est interdit."
+    },
+    {
+     "t": "h",
+     "x": "Immobiliser pour de bon"
+    },
+    {
+     "t": "ol",
+     "x": [
+      "Serrer le **frein de parking**.",
+      "Engager un rapport (boîte manuelle) ou la position **P** (boîte automatique).",
+      "Couper le moteur, puis les feux si l'éclairage n'est plus nécessaire.",
+      "Dans une pente, braquer les roues."
+     ]
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Pente",
+      "Roues avant",
+      "Boîte manuelle"
+     ],
+     "lignes": [
+      [
+       "Descente, trottoir à droite",
+       "Vers le trottoir",
+       "Marche arrière"
+      ],
+      [
+       "Montée, trottoir à droite",
+       "Vers la chaussée",
+       "Première"
+      ],
+      [
+       "Sans trottoir",
+       "Vers l'extérieur de la route",
+       "Selon la pente"
+      ]
+     ]
+    },
+    {
+     "t": "astuce",
+     "x": "L'idée est toujours la même : si le frein lâche, le pneu vient buter contre la bordure, ou la voiture part hors de la chaussée."
+    },
+    {
+     "t": "h",
+     "x": "Ouvrir la portière"
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "dessus",
+      "voies": "simple",
+      "trottoir": true,
+      "parking": "creneau",
+      "vehicules": [
+       {
+        "id": "Moi",
+        "t": "voiture",
+        "voie": "place",
+        "pos": 60,
+        "couleur": "bleu"
+       },
+       {
+        "id": "A",
+        "t": "velo",
+        "voie": 1,
+        "pos": 30,
+        "couleur": "rouge"
+       }
+      ]
+     },
+     "legende": "Une portière ouverte devant un cycliste ne lui laisse aucune chance de freiner."
+    },
+    {
+     "t": "p",
+     "x": "Rétroviseur intérieur, rétroviseur extérieur, coup d'œil direct, puis ouverture progressive. En ouvrant avec la **main opposée à la portière**, le buste pivote et le regard part naturellement vers l'arrière. Les passagers font de même, y compris côté piste cyclable."
+    },
+    {
+     "t": "h",
+     "x": "Avant de s'éloigner"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Moteur arrêté : le laisser tourner en stationnement est interdit et pollue.",
+      "Clé en poche, vitres fermées, portes verrouillées, objets de valeur hors de vue.",
+      "De nuit, sur une chaussée sans éclairage public, laisser les **feux de position**."
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "En panne : feux de détresse, gilet enfilé **avant** de sortir, sortie du côté opposé à la circulation, passagers à l'abri derrière la glissière. Sur autoroute, on ne pose pas le triangle : on appelle depuis une borne orange ou au 112."
+    }
+   ],
+   "retenir": [
+    "À l'arrêt, le conducteur reste prêt à repartir ; en stationnement, il peut s'éloigner.",
+    "Frein de parking, rapport engagé, moteur coupé.",
+    "Descente : roues vers le trottoir. Montée : roues vers la chaussée.",
+    "Avant d'ouvrir : rétroviseurs, coup d'œil direct, main opposée.",
+    "Panne : gilet avant de sortir, puis tout le monde à l'abri."
+   ]
+  }
+ ],
+ "astuces": [
+  {
+   "id": "P-a01",
+   "genre": "memo",
+   "titre": "Papa Part Faire Vos Courses",
+   "x": "Le tour du véhicule en cinq mots : **P**ourtour, **P**neus, **F**eux, **V**itres, **C**hargement. Cinq regards, une minute."
+  },
+  {
+   "id": "P-a02",
+   "genre": "methode",
+   "titre": "Du siège vers les miroirs",
+   "x": "Réglez d'abord ce qui porte votre corps (siège, dossier, appui-tête), puis ce que vous tenez (volant), puis ce que vous regardez (rétroviseurs), et terminez par la ceinture."
+  },
+  {
+   "id": "P-a03",
+   "genre": "piege",
+   "titre": "Le gilet dans le coffre",
+   "x": "À l'examen comme sur la route : le gilet doit être accessible **depuis l'habitacle**. Rangé dans le coffre, il oblige à sortir sans protection."
+  },
+  {
+   "id": "P-a04",
+   "genre": "methode",
+   "titre": "La main qui fait tourner la tête",
+   "x": "Conducteur : portière à gauche, ouvrez avec la main **droite**. Passager à droite : ouvrez avec la main **gauche**. Le buste pivote et vous voyez arriver le cycliste."
+  },
+  {
+   "id": "P-a05",
+   "genre": "chiffre",
+   "titre": "10 et 18",
+   "x": "**10 ans** : en dessous, on voyage à l'arrière dans un dispositif adapté (sauf exceptions). **18 ans** : en dessous, c'est le conducteur qui répond de la ceinture."
+  },
+  {
+   "id": "P-a06",
+   "genre": "memo",
+   "titre": "Descente, trottoir",
+   "x": "En **descente**, roues avant vers le **trottoir**. En **montée**, c'est l'inverse, vers la chaussée. Dans les deux cas, la bordure sert de cale."
+  },
+  {
+   "id": "P-a07",
+   "genre": "piege",
+   "titre": "Arrêt interdit ou stationnement interdit ?",
+   "x": "Une barre rouge : le stationnement est interdit, l'arrêt bref reste possible. Deux barres en croix : même l'arrêt est interdit."
+  }
+ ],
+ "cartes": [
+  {
+   "id": "P-c01",
+   "r": "Dans quel ordre règle-t-on le poste de conduite ?",
+   "v": "Siège, dossier, appui-tête, volant, rétroviseurs, ceinture"
+  },
+  {
+   "id": "P-c02",
+   "r": "Où se range le gilet haute visibilité ?",
+   "v": "Dans l'habitacle, à portée de main"
+  },
+  {
+   "id": "P-c03",
+   "r": "À quelle hauteur place-t-on l'appui-tête ?",
+   "v": "Son sommet au niveau du sommet de la tête"
+  },
+  {
+   "id": "P-c04",
+   "r": "Jusqu'à quel âge un enfant voyage-t-il en principe à l'arrière ?",
+   "v": "Jusqu'à 10 ans"
+  },
+  {
+   "id": "P-c05",
+   "r": "Siège-bébé dos à la route à l'avant : à quelle condition ?",
+   "v": "Airbag frontal passager désactivé"
+  },
+  {
+   "id": "P-c06",
+   "r": "Passager de 15 ans non attaché : qui est verbalisé ?",
+   "v": "Le conducteur"
+  },
+  {
+   "id": "P-c07",
+   "r": "En descente avec trottoir à droite, où braquer les roues ?",
+   "v": "Vers le trottoir"
+  },
+  {
+   "id": "P-c08",
+   "r": "Quelle main pour ouvrir sa portière ?",
+   "v": "La main opposée à la portière"
+  }
+ ],
+ "questions": [
+  {
+   "id": "P-001",
+   "lecon": "P-01",
+   "diff": 1,
+   "visuel": {
+    "v": "dessus",
+    "voies": "simple",
+    "trottoir": true,
+    "parking": "bataille",
+    "vehicules": [
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": "place",
+      "pos": 50,
+      "couleur": "bleu"
+     },
+     {
+      "id": "A",
+      "t": "camionnette",
+      "voie": "place",
+      "pos": 70,
+      "couleur": "blanc"
+     }
+    ]
+   },
+   "q": "Avant de sortir de cette place, faire le tour de ma voiture à pied :",
+   "r": [
+    [
+     "n'est utile que sans caméra de recul",
+     0
+    ],
+    [
+     "permet de repérer un enfant ou un objet invisible depuis mon siège",
+     1
+    ],
+    [
+     "est inutile si mes rétroviseurs sont bien réglés",
+     0
+    ]
+   ],
+   "exp": "Le sol tout autour de la voiture est en grande partie invisible depuis le siège. Ni la caméra ni les rétroviseurs ne montrent tout : le tour à pied reste la vérification la plus sûre."
+  },
+  {
+   "id": "P-002",
+   "lecon": "P-01",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "triangle-gilet"
+   },
+   "q": "Le gilet de haute visibilité doit se trouver :",
+   "r": [
+    [
+     "Dans le coffre, avec le triangle",
+     0
+    ],
+    [
+     "Dans l'habitacle, à portée de main",
+     1
+    ],
+    [
+     "Où je veux, pourvu qu'il soit dans la voiture",
+     0
+    ]
+   ],
+   "exp": "Il faut pouvoir l'enfiler avant de sortir. Dans le coffre, on irait le chercher sans être visible, au moment le plus dangereux."
+  },
+  {
+   "id": "P-003",
+   "lecon": "P-01",
+   "diff": 2,
+   "visuel": {
+    "v": "voyant",
+    "codes": [
+     "degivrage-av",
+     "degivrage-ar"
+    ]
+   },
+   "q": "Ce matin, ma voiture est couverte de givre. Avant de démarrer, je dégage :",
+   "r": [
+    [
+     "Toutes les vitres et les rétroviseurs",
+     1
+    ],
+    [
+     "Une ouverture devant le conducteur, la ventilation fera le reste",
+     0
+    ],
+    [
+     "Les feux",
+     1
+    ],
+    [
+     "Le pare-brise à l'eau bouillante, pour gagner du temps",
+     0
+    ]
+   ],
+   "exp": "Il faut voir de tous les côtés et être vu : vitres, rétroviseurs et feux sont dégagés avant de partir. L'eau bouillante peut fendre le pare-brise."
+  },
+  {
+   "id": "P-004",
+   "lecon": "P-01",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "jauge-huile"
+   },
+   "q": "Je découvre une tache sombre et grasse sous le moteur de ma voiture garée :",
+   "r": [
+    [
+     "Je pars, c'est l'eau de la climatisation",
+     0
+    ],
+    [
+     "Je contrôle le niveau d'huile avant de démarrer et je fais chercher la fuite",
+     1
+    ],
+    [
+     "Je pars et je surveille le voyant d'huile",
+     0
+    ]
+   ],
+   "exp": "L'eau de climatisation est claire. Une tache grasse fait penser à une fuite d'huile : quand le voyant s'allume, le moteur est déjà en danger."
+  },
+  {
+   "id": "P-005",
+   "lecon": "P-01",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "pneu-pression"
+   },
+   "q": "Je pars demain pour 600 km, voiture chargée. Je règle la pression des pneus :",
+   "r": [
+    [
+     "Pneus froids, à la valeur prévue pour un véhicule chargé",
+     1
+    ],
+    [
+     "Après une heure de route, quand ils sont chauds",
+     0
+    ],
+    [
+     "Un peu en dessous de la valeur conseillée, pour le confort",
+     0
+    ]
+   ],
+   "exp": "La pression se mesure à froid et tient compte du chargement. Un pneu chaud donne une mesure faussée, et un pneu sous-gonflé chauffe et peut éclater."
+  },
+  {
+   "id": "P-006",
+   "lecon": "P-01",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "balai-feux-arriere"
+   },
+   "q": "La boue a recouvert l'arrière de ma voiture. Avant de partir, je nettoie :",
+   "r": [
+    [
+     "Les feux",
+     1
+    ],
+    [
+     "La lunette arrière",
+     1
+    ],
+    [
+     "La plaque d'immatriculation",
+     1
+    ],
+    [
+     "Seulement la lunette, le reste est esthétique",
+     0
+    ]
+   ],
+   "exp": "Je dois voir derrière moi, être vu et rester identifiable : la plaque doit être lisible en permanence."
+  },
+  {
+   "id": "P-007",
+   "lecon": "P-01",
+   "diff": 2,
+   "visuel": null,
+   "q": "J'emprunte la voiture d'un proche pour la première fois. Avant de partir :",
+   "r": [
+    [
+     "Je repère les commandes de feux, d'essuie-glaces et de désembuage",
+     1
+    ],
+    [
+     "Je découvre les commandes en roulant, au fur et à mesure",
+     0
+    ],
+    [
+     "Je règle le siège et les rétroviseurs",
+     1
+    ]
+   ],
+   "exp": "Chercher une commande en roulant détourne le regard de la route. Et les réglages du propriétaire ne conviennent pas à ma taille."
+  },
+  {
+   "id": "P-008",
+   "lecon": "P-02",
+   "diff": 1,
+   "visuel": null,
+   "q": "Je m'installe au volant. Je règle en premier :",
+   "r": [
+    [
+     "Les rétroviseurs",
+     0
+    ],
+    [
+     "Le siège",
+     1
+    ],
+    [
+     "La ceinture",
+     0
+    ]
+   ],
+   "exp": "La position du siège détermine la place des yeux, des bras et du bassin. Tous les autres réglages en dépendent."
+  },
+  {
+   "id": "P-009",
+   "lecon": "P-02",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "poste-conduite"
+   },
+   "q": "Ma voiture a une boîte manuelle. La distance de mon siège est bonne si, embrayage enfoncé à fond :",
+   "r": [
+    [
+     "Ma jambe est complètement tendue",
+     0
+    ],
+    [
+     "Mon genou touche le tableau de bord",
+     0
+    ],
+    [
+     "Ma jambe reste légèrement fléchie",
+     1
+    ]
+   ],
+   "exp": "Légèrement fléchie, la jambe garde de la force jusqu'au fond de la pédale. Tendue, elle manque de puissance ; trop pliée, elle se cogne et gêne les gestes."
+  },
+  {
+   "id": "P-010",
+   "lecon": "P-02",
+   "diff": 2,
+   "visuel": null,
+   "q": "Un appui-tête est bien réglé quand son sommet arrive :",
+   "r": [
+    [
+     "Au niveau de la nuque",
+     0
+    ],
+    [
+     "Au niveau du sommet de la tête",
+     1
+    ],
+    [
+     "Au niveau des épaules",
+     0
+    ]
+   ],
+   "exp": "Il doit retenir la tête. Trop bas, il sert de pivot sous la nuque et peut aggraver les lésions lors d'un choc par l'arrière."
+  },
+  {
+   "id": "P-011",
+   "lecon": "P-02",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "retroviseurs"
+   },
+   "q": "Dans un rétroviseur extérieur bien réglé, je vois surtout :",
+   "r": [
+    [
+     "La route derrière moi, avec une fine bande de ma carrosserie",
+     1
+    ],
+    [
+     "Le flanc de ma voiture, sur la moitié du miroir",
+     0
+    ],
+    [
+     "Le sol, à côté de ma roue arrière",
+     0
+    ]
+   ],
+   "exp": "Une fine bande de carrosserie sert de repère, le reste du miroir montre la route. Voir trop de sa propre voiture agrandit l'angle mort."
+  },
+  {
+   "id": "P-012",
+   "lecon": "P-02",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "retroviseurs"
+   },
+   "q": "Le rétroviseur intérieur.",
+   "g": [
+    "Il doit cadrer :",
+    "Je le règle :"
+   ],
+   "r": [
+    [
+     "Les passagers assis à l'arrière",
+     0
+    ],
+    [
+     "Toute la lunette arrière",
+     1
+    ],
+    [
+     "Avant de partir, assis en position de conduite",
+     1
+    ],
+    [
+     "En roulant, dès que la route est droite",
+     0
+    ]
+   ],
+   "exp": "Il montre la circulation derrière, donc toute la lunette. Le réglage se fait à l'arrêt, une fois le siège en place : en roulant, il occupe une main et le regard."
+  },
+  {
+   "id": "P-013",
+   "lecon": "P-02",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "lieu": "autoroute",
+    "temps": "jour",
+    "voies": "double",
+    "axe": "discontinue",
+    "retro": "vide",
+    "tableau": {
+     "vitesse": 100,
+     "cligno": "g"
+    }
+   },
+   "q": "Mes rétroviseurs sont bien réglés et je n'y vois personne. Avant de changer de voie :",
+   "r": [
+    [
+     "Je peux me déporter, clignotant allumé",
+     0
+    ],
+    [
+     "Je tourne la tête pour contrôler l'angle mort",
+     1
+    ],
+    [
+     "Je klaxonne pour prévenir, puis je me déporte",
+     0
+    ]
+   ],
+   "exp": "Les rétroviseurs ne montrent pas tout : une moto peut se trouver juste à côté de moi sans y apparaître. Seul un coup d'œil direct permet de la voir. Le clignotant avertit, il ne donne aucune priorité."
+  },
+  {
+   "id": "P-014",
+   "lecon": "P-02",
+   "diff": 1,
+   "visuel": {
+    "v": "voyant",
+    "codes": [
+     "ceinture"
+    ]
+   },
+   "q": "Ma ceinture est bien placée si :",
+   "r": [
+    [
+     "La sangle haute passe sur l'épaule",
+     1
+    ],
+    [
+     "La sangle haute passe sous le bras",
+     0
+    ],
+    [
+     "La sangle basse repose sur les hanches",
+     1
+    ],
+    [
+     "Elle reste un peu lâche, pour bouger librement",
+     0
+    ]
+   ],
+   "exp": "L'épaule et le bassin sont des appuis solides. Sous le bras, la sangle écrase les côtes ; trop lâche, elle retient le corps trop tard."
+  },
+  {
+   "id": "P-015",
+   "lecon": "P-02",
+   "diff": 2,
+   "visuel": null,
+   "q": "Une bouteille a roulé sur le sol, devant mon siège. Avant de démarrer, je la retire surtout parce qu'elle peut :",
+   "r": [
+    [
+     "Fuir et mouiller le tapis",
+     0
+    ],
+    [
+     "Faire du bruit et me distraire",
+     0
+    ],
+    [
+     "Se coincer sous la pédale de frein",
+     1
+    ]
+   ],
+   "exp": "Bloquée sous la pédale, une bouteille empêche de freiner. Le sol côté conducteur doit toujours rester libre."
+  },
+  {
+   "id": "P-016",
+   "lecon": "P-03",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "ceinture"
+   },
+   "q": "À l'arrière, mon passager de 16 ans n'est pas attaché. En cas de contrôle, l'amende est pour :",
+   "r": [
+    [
+     "Lui",
+     0
+    ],
+    [
+     "Moi, le conducteur",
+     1
+    ],
+    [
+     "Personne, à l'arrière la ceinture est facultative",
+     0
+    ]
+   ],
+   "exp": "Le conducteur est responsable des passagers de moins de 18 ans. La ceinture est obligatoire à toutes les places qui en sont équipées."
+  },
+  {
+   "id": "P-017",
+   "lecon": "P-03",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "tableau": {
+     "vitesse": 40,
+     "voyants": [
+      "ceinture"
+     ]
+    }
+   },
+   "q": "Je roule en ville. Mon passager arrière, adulte, détache sa ceinture :",
+   "r": [
+    [
+     "En cas de contrôle, c'est lui qui est verbalisé",
+     1
+    ],
+    [
+     "En ville, il en a le droit",
+     0
+    ],
+    [
+     "En cas de choc, il met aussi en danger la personne assise devant lui",
+     1
+    ]
+   ],
+   "exp": "Un passager majeur répond de sa propre ceinture. Non attaché, il est projeté vers l'avant et peut écraser l'occupant du siège avant, même à vitesse de ville."
+  },
+  {
+   "id": "P-018",
+   "lecon": "P-03",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "siege-enfant"
+   },
+   "q": "Je transporte un enfant de 7 ans, qui mesure 1,20 m. Les places arrière sont libres. Je l'installe :",
+   "r": [
+    [
+     "À l'avant, sur un rehausseur",
+     0
+    ],
+    [
+     "À l'arrière, avec la ceinture seule",
+     0
+    ],
+    [
+     "À l'arrière, dans un dispositif adapté à sa taille",
+     1
+    ]
+   ],
+   "exp": "Avant 10 ans, l'enfant voyage à l'arrière dans un dispositif homologué adapté. À 1,20 m, la ceinture seule passerait sur le cou et sur le ventre."
+  },
+  {
+   "id": "P-019",
+   "lecon": "P-03",
+   "diff": 3,
+   "visuel": {
+    "v": "voyant",
+    "codes": [
+     "airbag"
+    ]
+   },
+   "q": "Je veux installer un bébé dos à la route sur le siège passager avant.",
+   "g": [
+    "Cette installation est :",
+    "L'airbag frontal du passager doit être :"
+   ],
+   "r": [
+    [
+     "Autorisée",
+     1
+    ],
+    [
+     "Interdite",
+     0
+    ],
+    [
+     "Activé",
+     0
+    ],
+    [
+     "Désactivé",
+     1
+    ]
+   ],
+   "exp": "C'est l'un des cas où un enfant de moins de 10 ans peut voyager à l'avant. L'airbag doit être désactivé : en se gonflant, il projetterait violemment le siège."
+  },
+  {
+   "id": "P-020",
+   "lecon": "P-03",
+   "diff": 3,
+   "visuel": null,
+   "q": "Dans un dispositif adapté, un enfant de 8 ans peut voyager à l'avant si :",
+   "r": [
+    [
+     "Les places arrière sont toutes occupées par des enfants de moins de 10 ans",
+     1
+    ],
+    [
+     "Le trajet fait moins de 5 km",
+     0
+    ],
+    [
+     "La voiture n'a pas de sièges arrière",
+     1
+    ],
+    [
+     "Je roule uniquement en agglomération",
+     0
+    ]
+   ],
+   "exp": "Les exceptions dépendent des places disponibles, jamais de la distance ni du lieu : beaucoup d'accidents arrivent près de la maison, à faible vitesse."
+  },
+  {
+   "id": "P-021",
+   "lecon": "P-03",
+   "diff": 1,
+   "visuel": {
+    "v": "dessus",
+    "voies": "simple",
+    "trottoir": true,
+    "parking": "creneau",
+    "vehicules": [
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": "place",
+      "pos": 50,
+      "couleur": "bleu"
+     },
+     {
+      "id": "A",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 25,
+      "couleur": "rouge"
+     }
+    ]
+   },
+   "q": "Je suis garé devant l'école. Je fais descendre les enfants :",
+   "r": [
+    [
+     "Côté chaussée, après avoir allumé mes feux de détresse",
+     0
+    ],
+    [
+     "Chacun par la portière la plus proche",
+     0
+    ],
+    [
+     "Côté trottoir",
+     1
+    ]
+   ],
+   "exp": "Côté chaussée, les véhicules passent tout près des portières. Les feux de détresse ne protègent pas un enfant qui descend sur la route."
+  },
+  {
+   "id": "P-022",
+   "lecon": "P-03",
+   "diff": 2,
+   "visuel": null,
+   "q": "Il fait 25 °C. Mon enfant dort à l'arrière et je dois faire une course de cinq minutes :",
+   "r": [
+    [
+     "Je le laisse, vitres entrouvertes",
+     0
+    ],
+    [
+     "Je l'emmène avec moi",
+     1
+    ],
+    [
+     "Je le laisse si la voiture est à l'ombre",
+     0
+    ]
+   ],
+   "exp": "La température monte très vite dans une voiture fermée, même vitres entrouvertes, et l'ombre ne suffit pas. On ne laisse jamais un enfant seul, même quelques minutes."
+  },
+  {
+   "id": "P-023",
+   "lecon": "P-04",
+   "diff": 1,
+   "visuel": {
+    "v": "dessus",
+    "voies": "simple",
+    "trottoir": true,
+    "parking": "creneau",
+    "vehicules": [
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": "place",
+      "pos": 60,
+      "couleur": "bleu"
+     },
+     {
+      "id": "A",
+      "t": "velo",
+      "voie": 1,
+      "pos": 30,
+      "couleur": "rouge"
+     }
+    ]
+   },
+   "q": "Je suis au volant et je veux sortir côté chaussée. Le cycliste A approche :",
+   "r": [
+    [
+     "J'entrouvre la portière pour lui montrer que je sors",
+     0
+    ],
+    [
+     "J'attends qu'il soit passé pour ouvrir",
+     1
+    ],
+    [
+     "J'ouvre vite, pour être sorti avant son arrivée",
+     0
+    ]
+   ],
+   "exp": "C'est à celui qui ouvre de ne mettre personne en danger. Même entrouverte, une portière oblige le cycliste à s'écarter brusquement vers la circulation."
+  },
+  {
+   "id": "P-024",
+   "lecon": "P-04",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "portiere"
+   },
+   "q": "Assis à la place du conducteur, à gauche, j'ouvre ma portière de préférence :",
+   "r": [
+    [
+     "De la main droite",
+     1
+    ],
+    [
+     "De la main gauche",
+     0
+    ],
+    [
+     "Avec le coude, pour garder les deux mains libres",
+     0
+    ]
+   ],
+   "exp": "La main opposée à la portière fait pivoter le buste : le regard se tourne vers l'arrière, là où arrivent les cyclistes et les motos."
+  },
+  {
+   "id": "P-025",
+   "lecon": "P-04",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "B6a1"
+    ]
+   },
+   "q": "À hauteur de ce panneau, je fais monter un passager en restant au volant, puis je repars aussitôt :",
+   "r": [
+    [
+     "C'est interdit",
+     0
+    ],
+    [
+     "C'est autorisé",
+     1
+    ],
+    [
+     "C'est autorisé seulement la nuit",
+     0
+    ]
+   ],
+   "exp": "Une seule barre : le stationnement est interdit, pas l'arrêt. Un arrêt bref, conducteur au volant, reste permis. Avec deux barres en croix, il serait interdit lui aussi."
+  },
+  {
+   "id": "P-026",
+   "lecon": "P-04",
+   "diff": 3,
+   "visuel": {
+    "v": "dessus",
+    "voies": "simple",
+    "trottoir": true,
+    "parking": "creneau",
+    "vehicules": [
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": "place",
+      "pos": 55,
+      "couleur": "bleu"
+     }
+    ]
+   },
+   "q": "Je me gare en descente, avec un trottoir à ma droite. Avant de partir à pied, avec une boîte manuelle :",
+   "r": [
+    [
+     "J'engage la marche arrière",
+     1
+    ],
+    [
+     "Je braque les roues vers la chaussée",
+     0
+    ],
+    [
+     "Je braque les roues vers le trottoir",
+     1
+    ],
+    [
+     "Je laisse au point mort, le frein de parking suffit",
+     0
+    ]
+   ],
+   "exp": "Si le frein lâche, les roues viennent buter contre la bordure et la marche arrière s'oppose au mouvement. Roues vers la chaussée, la voiture partirait dans la circulation."
+  },
+  {
+   "id": "P-027",
+   "lecon": "P-04",
+   "diff": 3,
+   "visuel": {
+    "v": "dessus",
+    "voies": "simple",
+    "trottoir": true,
+    "parking": "creneau",
+    "vehicules": [
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": "place",
+      "pos": 55,
+      "couleur": "bleu"
+     }
+    ]
+   },
+   "q": "Je me gare dans une montée, avec un trottoir à ma droite. Je braque les roues avant :",
+   "r": [
+    [
+     "Vers le trottoir",
+     0
+    ],
+    [
+     "Vers la chaussée",
+     1
+    ],
+    [
+     "Droit devant",
+     0
+    ]
+   ],
+   "exp": "Si la voiture recule, l'arrière des pneus avant vient se caler contre la bordure. C'est l'inverse de la descente."
+  },
+  {
+   "id": "P-028",
+   "lecon": "P-04",
+   "diff": 1,
+   "visuel": {
+    "v": "voyant",
+    "codes": [
+     "frein"
+    ]
+   },
+   "q": "Je me gare sur une place à plat, avec une boîte manuelle. Avant de sortir, je dois :",
+   "r": [
+    [
+     "Serrer le frein de parking et arrêter le moteur",
+     1
+    ],
+    [
+     "Laisser le moteur au ralenti si je reviens vite",
+     0
+    ],
+    [
+     "Laisser la clé, pour qu'on puisse déplacer la voiture",
+     0
+    ]
+   ],
+   "exp": "Le véhicule doit être immobilisé, moteur arrêté. Laisser tourner le moteur en stationnement est interdit, et laisser la clé facilite le vol."
+  },
+  {
+   "id": "P-029",
+   "lecon": "P-04",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "nuit",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "gare-droite",
+      "couleur": "gris"
+     }
+    ]
+   },
+   "q": "La nuit, hors agglomération, je dois laisser ma voiture un moment au bord de la chaussée, sans éclairage public :",
+   "r": [
+    [
+     "J'éteins tout, pour économiser la batterie",
+     0
+    ],
+    [
+     "Je laisse les feux de route, pour être vu de loin",
+     0
+    ],
+    [
+     "Je laisse les feux de position",
+     1
+    ]
+   ],
+   "exp": "Sans éclairage public, le véhicule doit rester visible sans éblouir : c'est le rôle des feux de position. Les feux de route aveugleraient ceux qui arrivent en face."
+  },
+  {
+   "id": "P-030",
+   "lecon": "P-04",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "borne-appel"
+   },
+   "q": "Ma voiture tombe en panne et je m'arrête sur la bande d'arrêt d'urgence. Pour quitter la voiture :",
+   "r": [
+    [
+     "J'enfile mon gilet une fois dehors",
+     0
+    ],
+    [
+     "Tout le monde sort du côté opposé à la circulation",
+     1
+    ],
+    [
+     "Nous nous mettons à l'abri derrière la glissière",
+     1
+    ],
+    [
+     "Les passagers attendent assis à l'arrière",
+     0
+    ]
+   ],
+   "exp": "Le gilet s'enfile avant de sortir. On sort côté droit, et tout le monde attend derrière la glissière : une voiture arrêtée peut être percutée à tout moment."
+  }
+ ]
+}

@@ -1,0 +1,1596 @@
+{
+ "theme": "E",
+ "lecons": [
+  {
+   "id": "E-01",
+   "titre": "Conduire en consommant moins",
+   "min": 4,
+   "intro": "Conduite économique et conduite sûre, c'est la même chose : regarder loin, anticiper, éviter les à-coups.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Anticiper, la règle numéro un"
+    },
+    {
+     "t": "p",
+     "x": "Chaque coup de frein transforme en chaleur du carburant déjà payé. En regardant loin, on lève le pied plus tôt : la voiture ralentit seule, et l'on repart souvent sans s'être arrêté."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "ville",
+      "temps": "jour",
+      "voies": "simple",
+      "axe": "discontinue",
+      "feu": "rouge",
+      "intersection": true,
+      "vehicules": [
+       {
+        "t": "voiture",
+        "ou": "devant-loin",
+        "feux": "stop",
+        "couleur": "gris"
+       }
+      ],
+      "tableau": {
+       "vitesse": 40
+      }
+     },
+     "legende": "Le feu est rouge : inutile d'accélérer. On lâche l'accélérateur tôt, vitesse engagée."
+    },
+    {
+     "t": "h",
+     "x": "Les bons gestes"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Moment",
+      "Geste économique",
+      "À éviter"
+     ],
+     "lignes": [
+      [
+       "Démarrage",
+       "Partir tout de suite, en douceur",
+       "Laisser chauffer à l'arrêt"
+      ],
+      [
+       "Accélération",
+       "Passer vite le rapport supérieur",
+       "Monter haut dans les tours"
+      ],
+      [
+       "Allure",
+       "Vitesse stable",
+       "Accélérer puis freiner"
+      ],
+      [
+       "Descente",
+       "Frein moteur, rapport engagé",
+       "Point mort"
+      ],
+      [
+       "Attente longue",
+       "Couper le moteur",
+       "Laisser tourner au ralenti"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Le bon régime"
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "compte-tours"
+     },
+     "legende": "Le compte-tours aide à changer de rapport au bon moment."
+    },
+    {
+     "t": "p",
+     "x": "Sans effort particulier, on passe le rapport supérieur vers **2 000 tr/min** avec un diesel et **2 500 tr/min** avec un moteur à essence. Trop bas, le moteur broute et s'abîme : on rétrograde dans une côte ou pour dépasser."
+    },
+    {
+     "t": "astuce",
+     "x": "En descente, pied levé et rapport engagé, un moteur à injection ne consomme presque rien. Au point mort, il doit brûler du carburant pour tourner, et vous perdez le frein moteur."
+    },
+    {
+     "t": "h",
+     "x": "Lever le pied"
+    },
+    {
+     "t": "chiffre",
+     "n": "4",
+     "u": "min",
+     "x": "C'est tout ce que l'on perd sur 100 km d'autoroute en roulant à 120 au lieu de 130 km/h, alors que la consommation baisse nettement."
+    },
+    {
+     "t": "p",
+     "x": "L'air résiste de plus en plus fort quand la vitesse augmente : c'est sur autoroute que ralentir rapporte le plus. En ville, une conduite nerveuse consomme bien davantage pour gagner quelques secondes, perdues au feu suivant."
+    },
+    {
+     "t": "attention",
+     "x": "Économiser ne veut pas dire gêner : on ne roule pas anormalement lentement, on ne colle pas un camion pour profiter de son abri, on ne coupe jamais le moteur en roulant."
+    }
+   ],
+   "retenir": [
+    "Regarder loin et lever le pied tôt.",
+    "Passer les rapports vers 2 000 tr/min (diesel) ou 2 500 tr/min (essence).",
+    "Frein moteur plutôt que point mort.",
+    "Pas de préchauffage à l'arrêt : partir en douceur.",
+    "Couper le moteur lors d'un arrêt prolongé."
+   ]
+  },
+  {
+   "id": "E-02",
+   "titre": "Pollution, ZFE, Crit'Air et bruit",
+   "min": 5,
+   "intro": "Ce qui sort de l'échappement, mais aussi des freins, des pneus et du moteur bruyant, a un effet sur la santé et sur le climat.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Que rejette une voiture ?"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Rejet",
+      "Effet principal"
+     ],
+     "lignes": [
+      [
+       "CO2",
+       "Réchauffe le climat"
+      ],
+      [
+       "Oxydes d'azote (NOx)",
+       "Irritent les poumons, favorisent l'ozone"
+      ],
+      [
+       "Particules fines",
+       "Pénètrent dans l'organisme"
+      ],
+      [
+       "Monoxyde de carbone (CO)",
+       "Gaz toxique, mortel dans un lieu fermé"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Freins et pneus produisent eux aussi des particules, même sur une voiture électrique. Et à froid, sur de très courts trajets, un moteur thermique pollue davantage : ses filtres et son catalyseur ne sont efficaces qu'une fois chauds."
+    },
+    {
+     "t": "attention",
+     "x": "Ne faites jamais tourner un moteur thermique dans un garage fermé : le monoxyde de carbone est inodore et peut tuer."
+    },
+    {
+     "t": "h",
+     "x": "La vignette Crit'Air"
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "critair"
+     },
+     "legende": "Elle se colle à l'intérieur, en bas à droite du pare-brise, visible de l'extérieur."
+    },
+    {
+     "t": "p",
+     "x": "Elle classe les véhicules selon leurs **émissions polluantes**. Elle est verte pour l'électrique et l'hydrogène, puis va de 1 (les moins polluants) à 5. Les plus anciens ne sont pas classés. Elle reste valable tant qu'elle est lisible : elle ne se renouvelle pas chaque année."
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Vignette",
+      "Voiture essence",
+      "Voiture diesel"
+     ],
+     "lignes": [
+      [
+       "1",
+       "Euro 5 et 6 (dès 2011)",
+       "-"
+      ],
+      [
+       "2",
+       "Euro 4 (2006 à 2010)",
+       "Euro 5 et 6 (dès 2011)"
+      ],
+      [
+       "3",
+       "Euro 2 et 3 (1997 à 2005)",
+       "Euro 4 (2006 à 2010)"
+      ],
+      [
+       "4",
+       "-",
+       "Euro 3 (2001 à 2005)"
+      ],
+      [
+       "5",
+       "-",
+       "Euro 2 (1997 à 2000)"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "ZFE et pics de pollution"
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "B56"
+     ],
+     "legende": "Entrée d'une zone à faibles émissions (ZFE) : des panonceaux précisent les véhicules concernés et les horaires."
+    },
+    {
+     "t": "p",
+     "x": "Dans une ZFE, l'accès dépend de la vignette. Les règles sont **locales** : on se renseigne avant de partir. Lors d'un **épisode de pollution**, le préfet peut abaisser les vitesses autorisées, souvent de 20 km/h, et réserver la circulation aux véhicules les moins polluants."
+    },
+    {
+     "t": "h",
+     "x": "Le bruit est aussi une pollution"
+    },
+    {
+     "t": "p",
+     "x": "En agglomération, l'avertisseur sonore ne s'utilise qu'en cas de **danger immédiat**. Hors agglomération, il sert à prévenir, mais de nuit on préfère les appels de phares. Un échappement percé ou modifié, une radio très forte, un moteur qui tourne en stationnement : tout cela est interdit ou sanctionnable."
+    }
+   ],
+   "retenir": [
+    "CO2 : climat. NOx et particules : santé.",
+    "Crit'Air classe selon les émissions polluantes, sans date d'expiration.",
+    "ZFE : règles locales, à vérifier avant de partir.",
+    "Pic de pollution : vitesses abaissées, circulation parfois limitée.",
+    "En ville, avertisseur sonore en cas de danger immédiat seulement."
+   ]
+  },
+  {
+   "id": "E-03",
+   "titre": "Thermique, hybride ou électrique : choisir et utiliser",
+   "min": 4,
+   "intro": "La voiture la moins polluante est celle qui correspond à vos trajets réels, bien utilisée et pas plus grosse que nécessaire.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Comparer selon l'usage"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Motorisation",
+      "À l'aise pour",
+      "Point faible"
+     ],
+     "lignes": [
+      [
+       "Essence ou diesel",
+       "Longs trajets",
+       "Rejets, surtout en ville"
+      ],
+      [
+       "Hybride",
+       "Ville, arrêts fréquents",
+       "Peu d'intérêt sur autoroute"
+      ],
+      [
+       "Hybride rechargeable",
+       "Trajets courts, rechargée souvent",
+       "Lourde et gourmande si on ne la branche pas"
+      ],
+      [
+       "Électrique",
+       "Trajets quotidiens",
+       "Longs trajets à préparer"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Le poids compte autant que l'énergie : une voiture compacte consomme moins, use moins de pneus et tient moins de place. Un très long trajet par an peut se faire en train ou en voiture de location."
+    },
+    {
+     "t": "h",
+     "x": "Recharger"
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "borne-recharge"
+     },
+     "legende": "À la maison, au travail ou en chemin : la recharge se prévoit comme un plein."
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Point de recharge",
+      "Vitesse",
+      "Usage"
+     ],
+     "lignes": [
+      [
+       "Prise domestique",
+       "Très lente",
+       "Une nuit, installation électrique vérifiée"
+      ],
+      [
+       "Borne murale",
+       "Moyenne",
+       "Domicile, travail"
+      ],
+      [
+       "Borne rapide",
+       "Rapide",
+       "En voyage"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Sur borne rapide, on s'arrête vers **80 %** : au-delà, la charge ralentit beaucoup.",
+      "La place de recharge n'est pas un stationnement : on la **libère** une fois la charge terminée.",
+      "On n'utilise ni rallonge ordinaire ni câble abîmé."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Préserver l'autonomie"
+    },
+    {
+     "t": "p",
+     "x": "Le **froid**, le chauffage et la **vitesse** réduisent l'autonomie. On peut chauffer l'habitacle avant le départ, voiture encore branchée. Quand on lève le pied, le moteur devient générateur : c'est le **freinage récupératif**, qui recharge un peu la batterie et ménage les freins."
+    },
+    {
+     "t": "h",
+     "x": "Le silence, un piège"
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "ville",
+      "temps": "jour",
+      "voies": "simple",
+      "axe": "discontinue",
+      "pietons": [
+       {
+        "qui": "aveugle",
+        "ou": "attend-droite"
+       }
+      ],
+      "tableau": {
+       "vitesse": 15
+      }
+     },
+     "legende": "À faible vitesse, une voiture électrique s'entend mal : on redouble d'attention pour les piétons."
+    },
+    {
+     "t": "attention",
+     "x": "Les modèles récents émettent un son artificiel à basse vitesse, mais il peut passer inaperçu. Autre piège : l'accélération immédiate. On dose la pédale avec douceur."
+    }
+   ],
+   "retenir": [
+    "Choisir selon ses trajets réels, sans surdimensionner.",
+    "Une hybride rechargeable n'a d'intérêt que si on la recharge souvent.",
+    "Froid, chauffage et vitesse réduisent l'autonomie.",
+    "Place de recharge : à libérer dès que la charge est terminée.",
+    "À basse vitesse, les piétons entendent mal une voiture électrique."
+   ]
+  },
+  {
+   "id": "E-04",
+   "titre": "Entretien, équipements et consommation",
+   "min": 4,
+   "intro": "Sans changer de voiture ni de trajet, quelques vérifications suffisent à faire baisser la consommation.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Les pneus"
+    },
+    {
+     "t": "chiffre",
+     "n": "+2,4",
+     "u": "%",
+     "x": "de carburant environ avec des pneus sous-gonflés de 0,5 bar, selon l'agence publique de la transition écologique (ADEME)."
+    },
+    {
+     "t": "p",
+     "x": "Un pneu mou s'écrase, chauffe et résiste à l'avancement. Contrôle **une fois par mois**, à froid : c'est le geste le moins cher et le plus rentable."
+    },
+    {
+     "t": "h",
+     "x": "Le poids et la prise au vent"
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "coffre-toit"
+     },
+     "legende": "Même vide, un coffre de toit freine la voiture : on le démonte dès le retour."
+    },
+    {
+     "t": "p",
+     "x": "Un coffre de toit ou des barres laissées en place peuvent augmenter la consommation de 10 à 20 %. Tout ce qui traîne dans le coffre se paie aussi à chaque accélération, surtout en ville."
+    },
+    {
+     "t": "h",
+     "x": "La climatisation"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Par forte chaleur, on **aère** d'abord quelques instants, puis on ferme les vitres.",
+      "Écart limité à **4 ou 5 °C** avec l'extérieur : 28 °C à l'intérieur s'il en fait 32 dehors.",
+      "À faible allure, ouvrir les vitres suffit souvent. À vitesse élevée, elles freinent la voiture.",
+      "Se garer à l'ombre et poser un pare-soleil évite de refroidir une étuve."
+     ]
+    },
+    {
+     "t": "astuce",
+     "x": "La climatisation sèche l'air : en hiver, elle est très efficace contre la buée. On l'utilise alors le temps nécessaire."
+    },
+    {
+     "t": "h",
+     "x": "Un moteur en bonne santé"
+    },
+    {
+     "t": "p",
+     "x": "Filtre à air encrassé, huile usée, bougies fatiguées, freins qui frottent : un moteur ou une voiture mal entretenus consomment et polluent plus. Un voyant orange de moteur allumé signale souvent un défaut d'**antipollution**."
+    },
+    {
+     "t": "attention",
+     "x": "Huile usagée, batterie et vieux pneus ne vont ni à l'égout ni à la poubelle : on les rapporte à la déchetterie ou chez un professionnel. La voiture se lave dans une station équipée, pas dans la rue, où les eaux sales rejoignent la nature."
+    }
+   ],
+   "retenir": [
+    "Pneus sous-gonflés : consommation et usure en hausse.",
+    "Coffre et barres de toit : à démonter après usage.",
+    "Climatisation : 4 à 5 °C d'écart au maximum.",
+    "Entretien régulier : moins de carburant, moins de pollution.",
+    "Huile usagée : déchetterie ou professionnel."
+   ]
+  },
+  {
+   "id": "E-05",
+   "titre": "Se déplacer autrement et préparer son trajet",
+   "min": 4,
+   "intro": "Le trajet le plus propre est parfois celui que l'on fait sans sa voiture, ou à plusieurs dans la même.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Le bon mode pour la bonne distance"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Trajet",
+      "Solution à envisager"
+     ],
+     "lignes": [
+      [
+       "Moins de 3 km",
+       "Marche, vélo"
+      ],
+      [
+       "En ville",
+       "Transports en commun, vélo, trottinette"
+      ],
+      [
+       "Domicile - travail",
+       "Covoiturage, train, parc relais"
+      ],
+      [
+       "Longue distance",
+       "Train, car, covoiturage"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Les tout petits trajets en voiture sont les plus polluants au kilomètre : le moteur n'a pas le temps de chauffer. À vélo, on met souvent moins de temps, stationnement compris."
+    },
+    {
+     "t": "h",
+     "x": "Partager la voiture"
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "covoiturage"
+     },
+     "legende": "Deux personnes dans une voiture au lieu de deux voitures : moitié moins de véhicules sur la route."
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "COVOIT"
+     ],
+     "legende": "Voie réservée, notamment au covoiturage : losange blanc sur fond bleu."
+    },
+    {
+     "t": "p",
+     "x": "Quand ce signal est actif, la voie est réservée aux véhicules transportant **au moins deux personnes**, conducteur compris, ainsi qu'aux autres catégories indiquées par la signalisation, comme les transports en commun et les taxis. Un panonceau peut exiger davantage d'occupants."
+    },
+    {
+     "t": "h",
+     "x": "Combiner"
+    },
+    {
+     "t": "p",
+     "x": "Un **parc relais** (P+R) permet de laisser sa voiture à l'entrée de la ville pour continuer en tramway, en bus ou en métro. L'**autopartage** permet d'utiliser une voiture seulement quand on en a besoin."
+    },
+    {
+     "t": "h",
+     "x": "Préparer son trajet"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Éviter les heures de pointe : moins de bouchons, moins de carburant, moins de stress.",
+      "Consulter l'état du trafic et la météo, régler le guidage **avant** de partir.",
+      "Prévoir pauses, carburant ou recharges, et vérifier les ZFE traversées.",
+      "Regrouper plusieurs courses en un seul trajet."
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "Rien ne se jette par la fenêtre, même un trognon de pomme. Un mégot peut déclencher un incendie, un emballage peut surprendre un motard. On garde ses déchets dans un sac jusqu'à une poubelle."
+    }
+   ],
+   "retenir": [
+    "Petits trajets : marche ou vélo.",
+    "Voie au losange blanc : au moins deux personnes, conducteur compris.",
+    "Parc relais : voiture, puis transports en commun.",
+    "Trajet préparé : moins de bouchons, moins de pollution.",
+    "Aucun déchet par la fenêtre, surtout pas un mégot."
+   ]
+  }
+ ],
+ "astuces": [
+  {
+   "id": "E-a01",
+   "genre": "methode",
+   "titre": "Le jeu du pied levé",
+   "x": "Au volant, cherchez le prochain ralentissement (feu, giratoire, bouchon) et levez le pied le plus tôt possible. Moins vous touchez au frein, mieux vous avez anticipé."
+  },
+  {
+   "id": "E-a02",
+   "genre": "chiffre",
+   "titre": "2 000 et 2 500",
+   "x": "Rapport supérieur vers **2 000 tr/min** en diesel, **2 500 tr/min** en essence. Le diesel tourne plus lentement : c'est le plus petit nombre."
+  },
+  {
+   "id": "E-a03",
+   "genre": "piege",
+   "titre": "Le point mort en descente",
+   "x": "Beaucoup pensent économiser. C'est faux et dangereux : le moteur consomme pour tourner et vous perdez le frein moteur."
+  },
+  {
+   "id": "E-a04",
+   "genre": "memo",
+   "titre": "CO2, C comme climat",
+   "x": "Le **CO2** agit sur le **climat**. Les **NOx** et les **particules** agissent sur la **santé**. La vignette Crit'Air classe selon les polluants nocifs pour la santé, pas selon le CO2 ni la consommation."
+  },
+  {
+   "id": "E-a05",
+   "genre": "piege",
+   "titre": "La voiture électrique n'a pas besoin de vignette ?",
+   "x": "Si : elle porte une vignette Crit'Air **verte**. C'est elle qui prouve son droit d'accès."
+  },
+  {
+   "id": "E-a06",
+   "genre": "chiffre",
+   "titre": "La clim en deux chiffres",
+   "x": "**4 ou 5 °C** d'écart avec l'extérieur, pas plus. S'il fait 32 °C dehors, réglez vers 27 ou 28 °C."
+  },
+  {
+   "id": "E-a07",
+   "genre": "memo",
+   "titre": "Losange, au moins deux",
+   "x": "Losange blanc : pensez à deux personnes côte à côte. Le conducteur **compte** dans le total."
+  },
+  {
+   "id": "E-a08",
+   "genre": "methode",
+   "titre": "Répondre aux questions d'éco-conduite",
+   "x": "Hésitation ? Choisissez la réponse la plus **souple** et la plus **anticipée**, à condition qu'elle reste sûre et ne gêne personne."
+  }
+ ],
+ "cartes": [
+  {
+   "id": "E-c01",
+   "r": "À quel régime passer le rapport supérieur en essence ?",
+   "v": "Vers 2 500 tr/min"
+  },
+  {
+   "id": "E-c02",
+   "r": "À quel régime passer le rapport supérieur en diesel ?",
+   "v": "Vers 2 000 tr/min"
+  },
+  {
+   "id": "E-c03",
+   "r": "Faut-il faire chauffer le moteur à l'arrêt ?",
+   "v": "Non, on part aussitôt en conduite douce"
+  },
+  {
+   "id": "E-c04",
+   "r": "Que classe la vignette Crit'Air ?",
+   "v": "Les véhicules selon leurs émissions polluantes"
+  },
+  {
+   "id": "E-c05",
+   "r": "Où coller la vignette Crit'Air ?",
+   "v": "À l'intérieur du pare-brise, en bas à droite"
+  },
+  {
+   "id": "E-c06",
+   "r": "Que peut décider le préfet lors d'un pic de pollution ?",
+   "v": "Abaisser les vitesses et limiter la circulation"
+  },
+  {
+   "id": "E-c07",
+   "r": "Qu'est-ce qui réduit l'autonomie d'une voiture électrique ?",
+   "v": "Le froid, le chauffage, la vitesse élevée"
+  },
+  {
+   "id": "E-c08",
+   "r": "Écart conseillé entre la climatisation et l'extérieur ?",
+   "v": "4 à 5 °C au maximum"
+  },
+  {
+   "id": "E-c09",
+   "r": "Voie au losange blanc : combien de personnes au minimum ?",
+   "v": "Deux, conducteur compris (plus si un panonceau l'indique)"
+  },
+  {
+   "id": "E-c10",
+   "r": "Que faire de l'huile de vidange usagée ?",
+   "v": "L'apporter en déchetterie ou à un professionnel"
+  }
+ ],
+ "questions": [
+  {
+   "id": "E-001",
+   "lecon": "E-01",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "eco-conduite"
+   },
+   "q": "Pour conduire de façon économique, je cherche d'abord à :",
+   "r": [
+    [
+     "Rouler le plus lentement possible",
+     0
+    ],
+    [
+     "Anticiper pour garder une allure régulière",
+     1
+    ],
+    [
+     "Couper le moteur dans les descentes",
+     0
+    ]
+   ],
+   "exp": "Ce sont les freinages et les relances qui coûtent cher. Rouler anormalement lentement gêne, et couper le moteur en roulant fait perdre des assistances : c'est dangereux."
+  },
+  {
+   "id": "E-002",
+   "lecon": "E-01",
+   "diff": 2,
+   "visuel": null,
+   "q": "Ma voiture à essence a une boîte manuelle. Sur le plat, sans besoin d'accélérer fort, je passe le rapport supérieur vers :",
+   "r": [
+    [
+     "2 500 tr/min",
+     1
+    ],
+    [
+     "4 000 tr/min",
+     0
+    ],
+    [
+     "5 500 tr/min",
+     0
+    ]
+   ],
+   "exp": "Vers 2 500 tr/min en essence et 2 000 tr/min en diesel, la voiture garde assez de force et consomme moins. Monter plus haut dans les tours gaspille du carburant."
+  },
+  {
+   "id": "E-003",
+   "lecon": "E-01",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "feu": "rouge",
+    "intersection": true,
+    "tableau": {
+     "vitesse": 50
+    }
+   },
+   "q": "J'approche de cette intersection. Pour consommer moins :",
+   "r": [
+    [
+     "Je passe au point mort dès maintenant",
+     0
+    ],
+    [
+     "Je garde l'allure et je freine au dernier moment",
+     0
+    ],
+    [
+     "Je lâche l'accélérateur tôt, un rapport engagé",
+     1
+    ]
+   ],
+   "exp": "Pied levé et rapport engagé, le moteur ne consomme presque rien et ralentit la voiture. Au point mort, il continue de consommer et je perds le frein moteur."
+  },
+  {
+   "id": "E-004",
+   "lecon": "E-01",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "lieu": "montagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "continue",
+    "panneaux": [
+     "A16"
+    ],
+    "tableau": {
+     "vitesse": 50
+    }
+   },
+   "q": "Dans cette descente, je lève le pied avec un rapport engagé. Mon moteur à injection consomme :",
+   "r": [
+    [
+     "Presque rien",
+     1
+    ],
+    [
+     "Autant qu'au ralenti, à l'arrêt",
+     0
+    ],
+    [
+     "Plus qu'au point mort",
+     0
+    ]
+   ],
+   "exp": "L'injection se coupe quand les roues entraînent le moteur. Au point mort, au contraire, il faut du carburant pour le maintenir au ralenti. Et le frein moteur ménage les freins."
+  },
+  {
+   "id": "E-005",
+   "lecon": "E-01",
+   "diff": 1,
+   "visuel": null,
+   "q": "Un matin d'hiver, ma voiture thermique démarre, vitres déjà dégagées :",
+   "r": [
+    [
+     "Je laisse chauffer le moteur cinq minutes avant de partir",
+     0
+    ],
+    [
+     "Je pars en accélérant fort, pour le chauffer plus vite",
+     0
+    ],
+    [
+     "Je pars aussitôt, sans pousser le moteur",
+     1
+    ]
+   ],
+   "exp": "Un moteur chauffe mieux en roulant doucement. À l'arrêt, il pollue pour rien ; accélérer fort à froid l'use, car l'huile circule encore mal."
+  },
+  {
+   "id": "E-006",
+   "lecon": "E-01",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "feu": "rouge-clignotant",
+    "panneaux": [
+     "G1"
+    ],
+    "tableau": {
+     "vitesse": 0
+    }
+   },
+   "q": "Je suis arrêté à ce passage à niveau et l'attente se prolonge :",
+   "r": [
+    [
+     "Je laisse tourner, car redémarrer consomme davantage",
+     0
+    ],
+    [
+     "Je coupe le moteur",
+     1
+    ],
+    [
+     "J'accélère de temps en temps, pour ne pas caler",
+     0
+    ]
+   ],
+   "exp": "Lors d'un arrêt prolongé, couper puis redémarrer consomme moins que laisser tourner au ralenti. C'est aussi moins de bruit et de gaz pour ceux qui attendent."
+  },
+  {
+   "id": "E-007",
+   "lecon": "E-01",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "autoroute",
+    "temps": "jour",
+    "voies": "double",
+    "axe": "discontinue",
+    "tableau": {
+     "vitesse": 120
+    }
+   },
+   "q": "Sur 100 km d'autoroute, je roule à 120 km/h au lieu de 130.",
+   "g": [
+    "Je perds environ :",
+    "Ma consommation :"
+   ],
+   "r": [
+    [
+     "15 minutes",
+     0
+    ],
+    [
+     "4 minutes",
+     1
+    ],
+    [
+     "Diminue nettement",
+     1
+    ],
+    [
+     "Ne change pas",
+     0
+    ]
+   ],
+   "exp": "100 km prennent environ 46 minutes à 130 km/h et 50 minutes à 120. La résistance de l'air augmente très vite avec la vitesse : ralentir un peu économise beaucoup."
+  },
+  {
+   "id": "E-008",
+   "lecon": "E-01",
+   "diff": 2,
+   "visuel": null,
+   "q": "Avec une conduite souple :",
+   "r": [
+    [
+     "J'use moins les freins et les pneus",
+     1
+    ],
+    [
+     "Je double la durée de mes trajets en ville",
+     0
+    ],
+    [
+     "Je réduis le risque d'accident",
+     1
+    ],
+    [
+     "Je rejette moins de polluants",
+     1
+    ]
+   ],
+   "exp": "Moins d'à-coups, c'est moins d'usure, moins de rejets et plus de temps pour réagir. En ville, une conduite nerveuse ne fait gagner que très peu de temps."
+  },
+  {
+   "id": "E-009",
+   "lecon": "E-02",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "critair"
+   },
+   "q": "Cette vignette classe les véhicules selon :",
+   "r": [
+    [
+     "Leur puissance",
+     0
+    ],
+    [
+     "Leurs émissions polluantes",
+     1
+    ],
+    [
+     "Leur consommation de carburant",
+     0
+    ]
+   ],
+   "exp": "La vignette Crit'Air dépend de l'énergie utilisée, de l'âge du véhicule et de sa norme antipollution. La puissance et la consommation n'entrent pas en compte."
+  },
+  {
+   "id": "E-010",
+   "lecon": "E-02",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "B56"
+    ]
+   },
+   "q": "À partir de ce panneau :",
+   "r": [
+    [
+     "Ma vitesse est limitée à 30 km/h",
+     0
+    ],
+    [
+     "Seules les voitures électriques peuvent circuler",
+     0
+    ],
+    [
+     "Je dois vérifier que ma vignette Crit'Air m'autorise à circuler",
+     1
+    ]
+   ],
+   "exp": "C'est l'entrée d'une zone à faibles émissions : l'accès dépend de la vignette et de règles locales. Beaucoup de voitures thermiques y circulent encore."
+  },
+  {
+   "id": "E-011",
+   "lecon": "E-02",
+   "diff": 2,
+   "visuel": null,
+   "q": "Sur une voiture, la vignette Crit'Air se colle :",
+   "r": [
+    [
+     "À l'intérieur du pare-brise, en bas à droite",
+     1
+    ],
+    [
+     "Sur la lunette arrière",
+     0
+    ],
+    [
+     "À côté de la plaque arrière",
+     0
+    ]
+   ],
+   "exp": "Elle doit être lisible de l'extérieur sans gêner la vue du conducteur. Un document rangé dans la boîte à gants ne la remplace pas."
+  },
+  {
+   "id": "E-012",
+   "lecon": "E-02",
+   "diff": 3,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "B56"
+    ]
+   },
+   "q": "Ma voiture roule uniquement à l'électricité. Pour circuler dans une ZFE qui exige la vignette Crit'Air :",
+   "r": [
+    [
+     "Je n'ai pas besoin de vignette",
+     0
+    ],
+    [
+     "Il me faut une vignette verte",
+     1
+    ],
+    [
+     "Il me faut une vignette de classe 1",
+     0
+    ]
+   ],
+   "exp": "Les véhicules électriques et à hydrogène ont leur propre vignette, verte. La classe 1, violette, concerne notamment le gaz, l'hybride rechargeable et les essences récentes."
+  },
+  {
+   "id": "E-013",
+   "lecon": "E-02",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "autoroute",
+    "temps": "jour",
+    "voies": "triple",
+    "axe": "discontinue",
+    "portique": [
+     "B14:110",
+     "B14:110",
+     "B14:110"
+    ],
+    "tableau": {
+     "vitesse": 110
+    }
+   },
+   "q": "Lors d'un épisode de pollution de l'air, le préfet peut :",
+   "r": [
+    [
+     "Abaisser la vitesse autorisée sur certaines routes",
+     1
+    ],
+    [
+     "Limiter la circulation à certaines vignettes Crit'Air",
+     1
+    ],
+    [
+     "Autoriser la circulation sur la bande d'arrêt d'urgence",
+     0
+    ]
+   ],
+   "exp": "La baisse, souvent de 20 km/h, et la circulation différenciée réduisent les rejets. La bande d'arrêt d'urgence reste réservée aux urgences, pollution ou non."
+  },
+  {
+   "id": "E-014",
+   "lecon": "E-02",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "feu": "vert",
+    "intersection": true,
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant",
+      "couleur": "rouge"
+     }
+    ],
+    "tableau": {
+     "vitesse": 0
+    }
+   },
+   "q": "La voiture devant moi ne démarre pas. Je peux klaxonner :",
+   "r": [
+    [
+     "Oui, brièvement",
+     0
+    ],
+    [
+     "Non",
+     1
+    ]
+   ],
+   "exp": "En agglomération, l'avertisseur sonore est réservé au danger immédiat. Un conducteur distrait n'en est pas un : je patiente, ou je fais un bref appel de phares."
+  },
+  {
+   "id": "E-015",
+   "lecon": "E-02",
+   "diff": 2,
+   "visuel": null,
+   "q": "Je veux remplacer mon échappement par un modèle non homologué, plus bruyant :",
+   "r": [
+    [
+     "C'est autorisé hors agglomération",
+     0
+    ],
+    [
+     "C'est autorisé entre 8 h et 20 h",
+     0
+    ],
+    [
+     "C'est interdit",
+     1
+    ]
+   ],
+   "exp": "Le bruit est une pollution. Un dispositif d'échappement doit être homologué et en bon état, à toute heure et sur toutes les routes."
+  },
+  {
+   "id": "E-016",
+   "lecon": "E-02",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "climatisation"
+   },
+   "q": "Je suis garé et j'attends un ami. Il fait chaud. Laisser tourner le moteur pour garder la climatisation :",
+   "r": [
+    [
+     "C'est interdit",
+     1
+    ],
+    [
+     "C'est autorisé si je reste au volant",
+     0
+    ],
+    [
+     "C'est autorisé pendant un quart d'heure",
+     0
+    ]
+   ],
+   "exp": "En stationnement, le moteur doit être arrêté, même conducteur à bord : il pollue et fait du bruit pour rien. Je me gare à l'ombre et j'ouvre les vitres."
+  },
+  {
+   "id": "E-017",
+   "lecon": "E-03",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "pietons": [
+     {
+      "qui": "adulte",
+      "ou": "attend-droite"
+     }
+    ],
+    "tableau": {
+     "vitesse": 15
+    }
+   },
+   "q": "Je conduis une voiture électrique dans une rue animée. Je redouble d'attention car :",
+   "r": [
+    [
+     "Les piétons m'entendent moins bien arriver",
+     1
+    ],
+    [
+     "Mes freins sont moins puissants",
+     0
+    ],
+    [
+     "Je n'ai plus la priorité sur les autres véhicules",
+     0
+    ]
+   ],
+   "exp": "À faible vitesse, le moteur électrique est presque silencieux, et le son artificiel peut se perdre dans le bruit de la rue. Le freinage et les priorités ne changent pas."
+  },
+  {
+   "id": "E-018",
+   "lecon": "E-03",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "borne-recharge"
+   },
+   "q": "L'autonomie d'une voiture électrique diminue :",
+   "r": [
+    [
+     "Par grand froid",
+     1
+    ],
+    [
+     "Quand je roule vite sur autoroute",
+     1
+    ],
+    [
+     "Quand je roule calmement en ville",
+     0
+    ]
+   ],
+   "exp": "Le froid réduit les performances de la batterie et oblige à chauffer l'habitacle. La vitesse demande beaucoup d'énergie. En ville, le freinage récupératif aide au contraire à en économiser."
+  },
+  {
+   "id": "E-019",
+   "lecon": "E-03",
+   "diff": 2,
+   "visuel": null,
+   "q": "Dans une voiture électrique, lorsque je lève le pied de l'accélérateur :",
+   "r": [
+    [
+     "Les freins s'usent davantage",
+     0
+    ],
+    [
+     "La voiture passe au point mort",
+     0
+    ],
+    [
+     "Le moteur ralentit la voiture et recharge un peu la batterie",
+     1
+    ]
+   ],
+   "exp": "C'est le freinage récupératif : le moteur fonctionne en générateur. Les freins servent moins, mais la pédale de frein reste indispensable en urgence."
+  },
+  {
+   "id": "E-020",
+   "lecon": "E-03",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "borne-recharge"
+   },
+   "q": "Ma voiture est complètement rechargée sur une borne publique :",
+   "r": [
+    [
+     "Je la laisse jusqu'au soir, la place m'est réservée",
+     0
+    ],
+    [
+     "Je la déplace pour libérer la place",
+     1
+    ],
+    [
+     "Je la laisse, câble branché, pour garder la charge",
+     0
+    ]
+   ],
+   "exp": "La place sert à recharger, pas à stationner. L'occuper sans charger prive les autres d'énergie et peut être sanctionné comme un stationnement gênant."
+  },
+  {
+   "id": "E-021",
+   "lecon": "E-03",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "borne-recharge"
+   },
+   "q": "Une voiture hybride rechargeable est vraiment économique si :",
+   "r": [
+    [
+     "Je la recharge souvent et je fais surtout de courts trajets",
+     1
+    ],
+    [
+     "Je roule surtout sur autoroute",
+     0
+    ],
+    [
+     "Je ne la branche jamais, elle se recharge seule",
+     0
+    ]
+   ],
+   "exp": "Batterie vide, elle traîne le poids de ses deux motorisations et consomme beaucoup. Rechargée chaque jour, elle peut faire les petits trajets sans carburant."
+  },
+  {
+   "id": "E-022",
+   "lecon": "E-03",
+   "diff": 3,
+   "visuel": {
+    "v": "icone",
+    "code": "borne-recharge"
+   },
+   "q": "En voyage, sur une borne rapide, je repars vers 80 % de charge parce que :",
+   "r": [
+    [
+     "Il est interdit de charger davantage",
+     0
+    ],
+    [
+     "La batterie ne peut pas contenir plus",
+     0
+    ],
+    [
+     "Au-delà, la charge devient beaucoup plus lente",
+     1
+    ]
+   ],
+   "exp": "La voiture réduit la puissance en fin de charge pour protéger la batterie. Il est souvent plus rapide de faire deux recharges courtes, et la borne est libérée plus tôt."
+  },
+  {
+   "id": "E-023",
+   "lecon": "E-03",
+   "diff": 2,
+   "visuel": null,
+   "q": "Je cherche une voiture peu polluante pour des trajets quotidiens courts, en ville. Je privilégie :",
+   "r": [
+    [
+     "Un modèle compact et léger",
+     1
+    ],
+    [
+     "Un grand modèle diesel",
+     0
+    ],
+    [
+     "Une motorisation électrique",
+     1
+    ],
+    [
+     "Un modèle puissant, pour moins le faire forcer",
+     0
+    ]
+   ],
+   "exp": "Légère et électrique, la voiture convient bien aux arrêts fréquents. Un gros diesel s'encrasse sur les petits trajets, et la puissance inutile se paie en poids et en consommation."
+  },
+  {
+   "id": "E-024",
+   "lecon": "E-04",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "coffre-toit"
+   },
+   "q": "De retour de vacances, je laisse mon coffre de toit vide sur la voiture :",
+   "r": [
+    [
+     "Sans conséquence, puisqu'il est vide",
+     0
+    ],
+    [
+     "Je consomme plus, à cause de la prise au vent",
+     1
+    ],
+    [
+     "Je consomme plus, mais seulement en ville",
+     0
+    ]
+   ],
+   "exp": "Même vide, il freine la voiture dans l'air : jusqu'à 10 à 20 % de consommation en plus. L'effet augmente avec la vitesse, donc surtout sur route et autoroute."
+  },
+  {
+   "id": "E-025",
+   "lecon": "E-04",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "climatisation"
+   },
+   "q": "Il fait 32 °C dehors. Pour le confort et la consommation, je règle la climatisation sur environ :",
+   "r": [
+    [
+     "18 °C",
+     0
+    ],
+    [
+     "22 °C",
+     0
+    ],
+    [
+     "27 °C",
+     1
+    ]
+   ],
+   "exp": "On limite l'écart à 4 ou 5 °C. Un froid trop marqué consomme beaucoup et provoque un choc thermique quand on descend de voiture."
+  },
+  {
+   "id": "E-026",
+   "lecon": "E-04",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "pneu-pression"
+   },
+   "q": "Pour éviter de consommer trop, je contrôle la pression de mes pneus :",
+   "r": [
+    [
+     "Une fois par mois",
+     1
+    ],
+    [
+     "Une fois par an, au moment de la révision",
+     0
+    ],
+    [
+     "Seulement quand un pneu paraît plat",
+     0
+    ]
+   ],
+   "exp": "Un pneu perd de l'air peu à peu, sans que cela se voie. Une fois par mois et avant un long trajet, toujours à froid."
+  },
+  {
+   "id": "E-027",
+   "lecon": "E-04",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "jauge-huile"
+   },
+   "q": "J'ai fait moi-même la vidange de ma voiture. L'huile usagée :",
+   "r": [
+    [
+     "Je la verse à l'égout, avec beaucoup d'eau",
+     0
+    ],
+    [
+     "Je l'apporte à la déchetterie",
+     1
+    ],
+    [
+     "Je la jette à la poubelle, dans un bidon fermé",
+     0
+    ]
+   ],
+   "exp": "L'huile usagée pollue durablement l'eau et les sols. Déchetteries et professionnels la récupèrent pour la traiter."
+  },
+  {
+   "id": "E-028",
+   "lecon": "E-04",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "climatisation"
+   },
+   "q": "Ma voiture est restée en plein soleil. Pour la refroidir sans gaspiller :",
+   "r": [
+    [
+     "J'aère quelques instants avant de lancer la climatisation",
+     1
+    ],
+    [
+     "Je mets la climatisation à fond, vitres ouvertes",
+     0
+    ],
+    [
+     "Une fois l'air chaud sorti, je ferme les vitres",
+     1
+    ]
+   ],
+   "exp": "L'air de l'habitacle peut être bien plus chaud que celui du dehors : on l'évacue d'abord. Climatiser vitres ouvertes revient à refroidir la rue."
+  },
+  {
+   "id": "E-029",
+   "lecon": "E-05",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "COVOIT"
+    ]
+   },
+   "q": "Je suis seul dans ma voiture à essence. Cette signalisation, active, est placée au-dessus de la voie de gauche :",
+   "r": [
+    [
+     "Je peux prendre cette voie si le trafic est dense",
+     0
+    ],
+    [
+     "Je peux prendre cette voie, uniquement pour dépasser",
+     0
+    ],
+    [
+     "Je ne prends pas cette voie",
+     1
+    ]
+   ],
+   "exp": "Le losange blanc réserve la voie, notamment au covoiturage. Seul à bord d'une voiture à essence, je n'y ai pas droit, même quelques instants et même dans un bouchon."
+  },
+  {
+   "id": "E-030",
+   "lecon": "E-05",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "covoiturage"
+   },
+   "q": "Une voie est réservée aux véhicules transportant au moins deux personnes. Je conduis avec un seul passager :",
+   "r": [
+    [
+     "Je peux l'emprunter",
+     1
+    ],
+    [
+     "Je ne peux pas : il faut deux passagers en plus du conducteur",
+     0
+    ]
+   ],
+   "exp": "Le conducteur compte dans le total : avec un passager, nous sommes deux à bord. Un panonceau peut toutefois exiger trois occupants."
+  },
+  {
+   "id": "E-031",
+   "lecon": "E-05",
+   "diff": 1,
+   "visuel": null,
+   "q": "Je dois aller à 1 km de chez moi, sans rien à porter. Les choix les moins polluants sont :",
+   "r": [
+    [
+     "La marche",
+     1
+    ],
+    [
+     "Le vélo",
+     1
+    ],
+    [
+     "La voiture, puisque le trajet est très court",
+     0
+    ]
+   ],
+   "exp": "Sur un trajet si court, le moteur reste froid : il consomme et pollue beaucoup au kilomètre. À pied ou à vélo, il faut quelques minutes, sans chercher à se garer."
+  },
+  {
+   "id": "E-032",
+   "lecon": "E-05",
+   "diff": 1,
+   "visuel": null,
+   "q": "En roulant, je termine un fruit et sa barquette en plastique :",
+   "r": [
+    [
+     "Je jette le fruit par la fenêtre, il est biodégradable",
+     0
+    ],
+    [
+     "Je garde le tout jusqu'à une poubelle",
+     1
+    ],
+    [
+     "Je pose le tout au bord de la route, au prochain arrêt",
+     0
+    ]
+   ],
+   "exp": "Aucun déchet ne se jette depuis un véhicule, même naturel : il peut gêner un usager ou attirer des animaux sur la chaussée. Un petit sac à bord règle le problème."
+  },
+  {
+   "id": "E-033",
+   "lecon": "E-05",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "double",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant",
+      "feux": "stop",
+      "couleur": "gris"
+     },
+     {
+      "t": "camionnette",
+      "ou": "gauche",
+      "couleur": "blanc"
+     },
+     {
+      "t": "bus",
+      "ou": "devant-loin",
+      "feux": "stop",
+      "couleur": "bleu"
+     }
+    ],
+    "tableau": {
+     "vitesse": 10
+    }
+   },
+   "q": "En décalant mes trajets hors des heures de pointe :",
+   "r": [
+    [
+     "Je consomme moins de carburant",
+     1
+    ],
+    [
+     "Je ne change rien à la pollution",
+     0
+    ],
+    [
+     "Je réduis la fatigue et le stress",
+     1
+    ]
+   ],
+   "exp": "Dans un bouchon, démarrages et arrêts font grimper la consommation et les rejets. Un trafic fluide est aussi plus reposant, donc plus sûr."
+  },
+  {
+   "id": "E-034",
+   "lecon": "E-05",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "transports"
+   },
+   "q": "Un parc relais (P+R) sert à :",
+   "r": [
+    [
+     "Laisser sa voiture et continuer en transports en commun",
+     1
+    ],
+    [
+     "Faire une pause sur un long trajet d'autoroute",
+     0
+    ],
+    [
+     "Changer de voiture de location",
+     0
+    ]
+   ],
+   "exp": "Placé près d'une station de tramway, de métro ou de bus, il évite d'entrer en voiture dans le centre. Pour une pause sur autoroute, on utilise une aire de repos."
+  }
+ ]
+}

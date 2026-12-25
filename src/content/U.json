@@ -1,0 +1,3249 @@
+{
+ "theme": "U",
+ "lecons": [
+  {
+   "id": "U-01",
+   "titre": "Les piétons",
+   "min": 8,
+   "intro": "Le piéton n'a ni carrosserie, ni airbag, ni rétroviseur. Un conducteur attentif compense ce que le piéton ne voit pas ou ne comprend pas.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Quand céder le passage"
+    },
+    {
+     "t": "p",
+     "x": "Vous devez laisser passer un piéton **engagé** sur la chaussée, mais aussi celui qui **manifeste clairement l'intention de traverser** : il s'approche du bord, regarde vers vous, avance un pied. Refuser cette priorité coûte 6 points et 135 €."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "ville",
+      "temps": "jour",
+      "voies": "simple",
+      "axe": "continue",
+      "passage": true,
+      "panneaux": [
+       "C20a"
+      ],
+      "pietons": [
+       {
+        "qui": "adulte",
+        "ou": "attend-droite"
+       }
+      ]
+     },
+     "legende": "Il attend au bord du passage, tourné vers la chaussée : on s'arrête."
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "A13b",
+      "C20a",
+      "A13a"
+     ],
+     "legende": "Annonce d'un passage piéton, passage piéton, endroit fréquenté par des enfants"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Ralentissez dès que vous voyez le passage, pas en arrivant dessus.",
+      "Arrêtez-vous avant le passage, jamais dessus, même dans une file.",
+      "Quand vous tournez, le piéton qui traverse la rue où vous entrez est prioritaire, même si votre feu est vert."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Le piège de la voiture arrêtée"
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "dessus",
+      "voies": "unique",
+      "axe": "discontinue",
+      "trottoir": true,
+      "passage": 62,
+      "vehicules": [
+       {
+        "id": "Moi",
+        "t": "voiture",
+        "voie": 2,
+        "pos": 22,
+        "couleur": "bleu"
+       },
+       {
+        "id": "A",
+        "t": "camionnette",
+        "voie": 1,
+        "pos": 50,
+        "couleur": "blanc",
+        "stop": true
+       }
+      ]
+     },
+     "legende": "La camionnette A s'est arrêtée devant le passage : elle cache sans doute quelqu'un."
+    },
+    {
+     "t": "attention",
+     "x": "Il est interdit de dépasser à l'approche d'un passage quand un piéton traverse. Un véhicule arrêté devant un passage est un signal : arrêtez-vous à votre tour."
+    },
+    {
+     "t": "h",
+     "x": "Trois publics à protéger davantage"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Qui",
+      "Difficulté",
+      "Votre réaction"
+     ],
+     "lignes": [
+      [
+       "Enfant",
+       "Petit, impulsif, juge mal les vitesses",
+       "Ralentir, pied prêt à freiner"
+      ],
+      [
+       "Personne âgée",
+       "Marche lente, entend et voit moins bien",
+       "Attendre la fin de la traversée"
+      ],
+      [
+       "Personne aveugle",
+       "Ne voit ni vous ni vos gestes",
+       "S'arrêter nettement et patienter"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Une personne aveugle se reconnaît à sa **canne blanche** ou à son chien-guide. Elle se repère au bruit : une voiture électrique qui avance lentement peut passer inaperçue. Ne klaxonnez pas, ne lui faites pas signe, attendez qu'elle ait terminé."
+    },
+    {
+     "t": "astuce",
+     "x": "Un ballon qui roule, une camionnette de glacier, une sortie d'école : **derrière l'objet, imaginez l'enfant**."
+    },
+    {
+     "t": "h",
+     "x": "Hors agglomération et la nuit"
+    },
+    {
+     "t": "chiffre",
+     "n": "1,50",
+     "u": "m",
+     "x": "Distance latérale minimale pour dépasser un piéton hors agglomération. En agglomération : 1 m."
+    },
+    {
+     "t": "p",
+     "x": "Sans trottoir ni accotement, le piéton marche en principe à gauche, face aux voitures. Vous pouvez donc le croiser de votre côté comme en face, parfois sans gilet la nuit."
+    }
+   ],
+   "retenir": [
+    "Piéton engagé ou qui veut clairement traverser : je le laisse passer.",
+    "Véhicule arrêté devant un passage : je m'arrête aussi.",
+    "En tournant, je cède aux piétons de la rue où j'entre.",
+    "Enfants, personnes âgées, aveugles : je ralentis et j'attends.",
+    "Pour dépasser un piéton : 1 m en ville, 1,50 m hors agglomération."
+   ]
+  },
+  {
+   "id": "U-02",
+   "titre": "Cyclistes et trottinettes",
+   "min": 9,
+   "intro": "Silencieux, étroits, parfois instables : cyclistes et trottinettes se cherchent du regard avant chaque manœuvre.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Dépasser un cycliste"
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "dessus",
+      "voies": "simple",
+      "axe": "discontinue",
+      "vehicules": [
+       {
+        "id": "Moi",
+        "t": "voiture",
+        "voie": 1,
+        "pos": 28,
+        "couleur": "bleu",
+        "cligno": "g"
+       },
+       {
+        "id": "A",
+        "t": "velo",
+        "voie": 1,
+        "pos": 62,
+        "couleur": "vert"
+       }
+      ]
+     },
+     "legende": "On se décale largement, comme pour une voiture."
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Lieu",
+      "Distance latérale minimale"
+     ],
+     "lignes": [
+      [
+       "En agglomération",
+       "1 m"
+      ],
+      [
+       "Hors agglomération",
+       "1,50 m"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Si la distance n'est pas possible, on reste derrière. Pour dépasser un cycliste, vous pouvez **chevaucher** une ligne continue, à condition de voir assez loin et que personne n'arrive. Cette tolérance ne vaut pas pour un tracteur ou une voiture lente."
+    },
+    {
+     "t": "astuce",
+     "x": "**1 en ville, 1 et demi dehors.** Un cycliste peut faire un écart à cause d'une plaque, d'un trou ou du vent : la distance sert à absorber cet écart."
+    },
+    {
+     "t": "h",
+     "x": "Où les cyclistes ont-ils le droit d'être ?"
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "B22a",
+      "C113",
+      "A21"
+     ],
+     "legende": "Voie obligatoire pour les cycles, voie conseillée, débouché de cyclistes"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**À distance des voitures garées**, pour éviter une portière.",
+      "**À deux de front** le jour, mais en file simple la nuit et quand un véhicule veut dépasser.",
+      "**À contresens** dans les rues à sens unique des zones 30 et de rencontre, sauf indication contraire.",
+      "**Dans le sas** au feu rouge : l'espace entre les deux lignes leur est réservé.",
+      "**Sur le trottoir** uniquement avant 8 ans."
+     ]
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "M12"
+     ],
+     "legende": "Placé sous un feu : le cycliste peut franchir le rouge dans la direction indiquée, en cédant le passage"
+    },
+    {
+     "t": "h",
+     "x": "Les moments où l'on heurte un cycliste"
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "ville",
+      "temps": "jour",
+      "voies": "simple",
+      "axe": "discontinue",
+      "intersection": true,
+      "retro": {
+       "t": "velo",
+       "dist": "proche"
+      },
+      "tableau": {
+       "vitesse": 20,
+       "cligno": "d"
+      }
+     },
+     "legende": "Avant de tourner à droite : rétroviseurs, angle mort, et on laisse passer le vélo."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**En tournant à droite** : il remonte le long de la voiture, dans l'angle mort.",
+      "**À une priorité à droite** : un vélo venant de droite est prioritaire comme une voiture.",
+      "**En ouvrant la portière** : ouvrez de la main droite, votre buste pivote et votre regard part vers l'arrière."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Trottinettes électriques et autres engins"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Règle",
+      "Valeur"
+     ],
+     "lignes": [
+      [
+       "Âge minimal",
+       "14 ans"
+      ],
+      [
+       "Vitesse maximale",
+       "25 km/h"
+      ],
+      [
+       "Passager",
+       "Interdit"
+      ],
+      [
+       "Assurance",
+       "Obligatoire"
+      ],
+      [
+       "Trottoir moteur en marche",
+       "Interdit, sauf autorisation locale"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "En agglomération, elles roulent sur les pistes et bandes cyclables et, à défaut, sur les routes limitées à 50 km/h au plus. Le casque est recommandé partout et imposé dans certains territoires, dont Paris et la petite couronne. Côté vélo, il est obligatoire avant 12 ans."
+    }
+   ],
+   "retenir": [
+    "Dépassement : 1 m en agglomération, 1,50 m hors agglomération.",
+    "Chevaucher une ligne continue : possible pour un cycliste, avec une bonne visibilité.",
+    "Avant de tourner à droite, je contrôle l'angle mort.",
+    "Le sas vélo est interdit aux voitures.",
+    "Trottinette électrique : 14 ans, 25 km/h, seul à bord."
+   ]
+  },
+  {
+   "id": "U-03",
+   "titre": "Motos, scooters et inter-files",
+   "min": 8,
+   "intro": "Une moto accélère vite, occupe peu de place dans vos rétroviseurs et ne pardonne aucun choc. La repérer à temps, c'est déjà la protéger.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Pourquoi on ne la voit pas"
+    },
+    {
+     "t": "p",
+     "x": "Étroite, la moto se cache derrière un montant de pare-brise ou dans un angle mort. De face, elle paraît **plus loin et plus lente** qu'elle ne l'est. Beaucoup d'accidents surviennent quand une voiture tourne à gauche ou sort d'un stop devant une moto « qui n'était pas là »."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "dessus",
+      "voies": "double",
+      "axe": "discontinue",
+      "angles": "Moi",
+      "vehicules": [
+       {
+        "id": "Moi",
+        "t": "voiture",
+        "voie": 1,
+        "pos": 55,
+        "couleur": "bleu"
+       },
+       {
+        "id": "A",
+        "t": "moto",
+        "voie": 2,
+        "pos": 38,
+        "couleur": "rouge"
+       }
+      ]
+     },
+     "legende": "La moto A se trouve dans la zone que les rétroviseurs ne montrent pas."
+    },
+    {
+     "t": "ol",
+     "x": [
+      "Rétroviseur intérieur.",
+      "Rétroviseur extérieur.",
+      "**Coup d'œil direct** par-dessus l'épaule.",
+      "Clignotant, puis manœuvre progressive."
+     ]
+    },
+    {
+     "t": "astuce",
+     "x": "Dites-vous « **moto ?** » avant chaque changement de voie et chaque tourne-à-gauche. Chercher un usager précis aide l'œil à le trouver."
+    },
+    {
+     "t": "h",
+     "x": "Lui laisser sa place"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Dépassez une moto comme une voiture, en changeant de voie, avec au moins 1 m d'écart en agglomération et 1,50 m hors agglomération.",
+      "Derrière elle, gardez au moins 2 secondes : elle freine court et son pilote peut chuter.",
+      "Ne partagez jamais sa voie, même si elle roule d'un côté."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Ses pièges à elle"
+    },
+    {
+     "t": "p",
+     "x": "Plaques d'égout, bandes blanches mouillées, gravillons, rails, gazole : ce qui secoue à peine une voiture peut faire tomber un deux-roues. Attendez-vous à des écarts, surtout sous la pluie et dans les virages."
+    },
+    {
+     "t": "attention",
+     "x": "Casque homologué attaché et **gants homologués** sont obligatoires pour le conducteur et le passager d'un deux-roues motorisé. Blouson, bottes et airbag moto sont fortement conseillés."
+    },
+    {
+     "t": "h",
+     "x": "La circulation inter-files"
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "autoroute",
+      "temps": "jour",
+      "voies": "triple",
+      "maVoie": "gauche",
+      "axe": "discontinue",
+      "vehicules": [
+       {
+        "t": "voiture",
+        "ou": "devant",
+        "feux": "stop"
+       },
+       {
+        "t": "voiture",
+        "ou": "droite"
+       }
+      ],
+      "retro": {
+       "t": "moto",
+       "dist": "proche"
+      },
+      "tableau": {
+       "vitesse": 30
+      }
+     },
+     "legende": "Trafic en files serrées : une moto remonte entre les deux files de gauche."
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Condition",
+      "Règle"
+     ],
+     "lignes": [
+      [
+       "Où",
+       "Autoroutes et routes à deux chaussées séparées, au moins 2 voies par sens, limitées à 70 km/h ou plus"
+      ],
+      [
+       "Quand",
+       "Files serrées sur toutes les voies"
+      ],
+      [
+       "Entre quelles voies",
+       "Les deux voies les plus à gauche"
+      ],
+      [
+       "Vitesse",
+       "50 km/h ; 30 km/h si une file est à l'arrêt"
+      ],
+      [
+       "Interdit",
+       "Travaux, neige, verglas"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Votre rôle : garder une trajectoire régulière, laisser un couloir entre les deux files de gauche et signaler tôt tout changement de voie."
+    }
+   ],
+   "retenir": [
+    "Une moto paraît plus loin et plus lente qu'elle ne l'est.",
+    "Je tourne la tête avant de changer de voie.",
+    "Je dépasse une moto comme une voiture.",
+    "Inter-files : trafic dense, deux files de gauche, 50 km/h, 30 si une file est arrêtée.",
+    "Casque et gants homologués obligatoires."
+   ]
+  },
+  {
+   "id": "U-04",
+   "titre": "Poids lourds, bus et tramways",
+   "min": 9,
+   "intro": "Grands, lourds, lents à s'arrêter : avec ces véhicules, le danger se trouve souvent là où leur conducteur ne peut pas vous voir.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Les angles morts des poids lourds"
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "dessus",
+      "voies": "double",
+      "axe": "discontinue",
+      "angles": "A",
+      "vehicules": [
+       {
+        "id": "A",
+        "t": "camion",
+        "voie": 1,
+        "pos": 58,
+        "couleur": "blanc"
+       },
+       {
+        "id": "Moi",
+        "t": "voiture",
+        "voie": 2,
+        "pos": 20,
+        "couleur": "bleu"
+       }
+      ]
+     },
+     "legende": "Devant, derrière et sur les côtés : quatre zones où une voiture disparaît."
+    },
+    {
+     "t": "astuce",
+     "x": "**Pas de rétros, pas de regard** : si vous ne voyez pas les rétroviseurs du camion, son conducteur ne vous voit pas."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Derrière lui, reculez-vous : vous verrez la route et il vous verra.",
+      "À côté, ne restez pas à sa hauteur : dépassez franchement ou laissez-le partir.",
+      "Devant lui, ne vous rabattez pas court : chargé, il lui faut bien plus de distance qu'à vous pour s'arrêter."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "La giration : il s'écarte pour tourner"
+    },
+    {
+     "t": "p",
+     "x": "Un véhicule long balaie une grande surface. Pour tourner à droite, il commence souvent par se déporter **à gauche** : son clignotant dit la vérité, pas sa position. Ne vous glissez jamais dans l'espace libre à sa droite."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "ville",
+      "temps": "jour",
+      "voies": "simple",
+      "axe": "discontinue",
+      "intersection": true,
+      "vehicules": [
+       {
+        "t": "camion",
+        "ou": "devant",
+        "feux": "cligno-d",
+        "couleur": "blanc"
+       }
+      ]
+     },
+     "legende": "Clignotant à droite : on attend derrière qu'il ait fini de tourner."
+    },
+    {
+     "t": "h",
+     "x": "Le dépasser ou le croiser"
+    },
+    {
+     "t": "p",
+     "x": "Son dépassement est long : vérifiez l'espace devant lui avant de commencer. Attendez-vous à un appel d'air, et par temps de pluie à un rideau d'eau : essuie-glaces en vitesse rapide **avant** d'arriver à sa hauteur. Hors agglomération, les poids lourds qui se suivent gardent au moins 50 m entre eux : cet espace n'est pas un oubli."
+    },
+    {
+     "t": "h",
+     "x": "Bus et cars"
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "C6",
+      "B27a"
+     ],
+     "legende": "Arrêt de bus, voie réservée aux bus"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**En agglomération**, un bus qui met son clignotant pour quitter l'arrêt : ralentissez, arrêtez-vous au besoin.",
+      "Un passager descendu peut traverser devant ou derrière le bus : passez lentement.",
+      "Car scolaire arrêté, feux de détresse allumés : allure très réduite, des enfants peuvent surgir.",
+      "La voie de bus vous est interdite, même vide et même pour doubler une file."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Les tramways"
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "A9",
+      "C20c",
+      "B27b"
+     ],
+     "legende": "Traversée de voies de tramway, voie réservée aux tramways"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Situation",
+      "Conduite à tenir"
+     ],
+     "lignes": [
+      [
+       "Croisement sans feu",
+       "Le tramway passe, d'où qu'il vienne"
+      ],
+      [
+       "Arrêté, passagers côté chaussée",
+       "Ne pas le dépasser de ce côté"
+      ],
+      [
+       "Feux réservés à barre blanche",
+       "Ils ne concernent pas les voitures"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "Un tramway est silencieux, ne peut pas dévier et met longtemps à s'arrêter. Ne vous immobilisez jamais sur ses rails, même dans un bouchon."
+    }
+   ],
+   "retenir": [
+    "Je ne vois pas ses rétros : il ne me voit pas.",
+    "Un camion qui tourne à droite peut d'abord se déporter à gauche.",
+    "En agglomération, je laisse repartir le bus qui quitte son arrêt.",
+    "Le tramway est prioritaire, sauf feu ou signal contraire.",
+    "Jamais d'arrêt sur les rails, jamais de voiture en voie de bus."
+   ]
+  },
+  {
+   "id": "U-05",
+   "titre": "Urgences, engins lents et animaux",
+   "min": 8,
+   "intro": "Sirène dans le rétroviseur, tracteur à la sortie d'un virage, sanglier dans les phares : ces rencontres demandent du calme et de l'espace.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Un véhicule d'urgence approche"
+    },
+    {
+     "t": "p",
+     "x": "Police, gendarmerie, pompiers, SAMU : avec **sirène et gyrophare bleu**, ils passent avant tout le monde, même face à un feu vert pour vous. Les ambulances privées ne sont pas toujours prioritaires, mais vous devez leur faciliter le passage."
+    },
+    {
+     "t": "ol",
+     "x": [
+      "Repérez d'où vient le son, sans piler.",
+      "Mettez votre clignotant à droite et ralentissez.",
+      "Serrez-vous, arrêtez-vous si besoin.",
+      "Avant de repartir, vérifiez qu'un second véhicule ne suit pas."
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "Faciliter le passage ne vous autorise pas à prendre un risque : ne traversez pas un carrefour au rouge et ne montez pas sur un trottoir occupé."
+    },
+    {
+     "t": "h",
+     "x": "Le corridor de sécurité"
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "autoroute",
+      "temps": "jour",
+      "voies": "double",
+      "maVoie": "gauche",
+      "axe": "discontinue",
+      "vehicules": [
+       {
+        "t": "camionnette",
+        "ou": "gare-droite",
+        "feux": "gyrophare",
+        "couleur": "jaune"
+       }
+      ],
+      "retro": "vide",
+      "tableau": {
+       "vitesse": 80
+      }
+     },
+     "legende": "Dépanneuse arrêtée à droite : on a ralenti et changé de voie."
+    },
+    {
+     "t": "p",
+     "x": "Un véhicule est arrêté ou roule très lentement sur l'accotement ou la bande d'arrêt d'urgence, avec ses **feux spéciaux ou ses feux de détresse** : ralentissez, puis changez de voie si c'est possible sans danger. Sinon, écartez-vous le plus possible en restant dans votre voie. L'oublier : 135 €."
+    },
+    {
+     "t": "astuce",
+     "x": "Deux verbes : **je ralentis, je m'écarte**. Dans cet ordre, à chaque fois."
+    },
+    {
+     "t": "h",
+     "x": "Tracteurs, voiturettes et convois"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Usager",
+      "À savoir"
+     ],
+     "lignes": [
+      [
+       "Tracteur, engin agricole",
+       "Peut tourner à gauche vers un champ sans que vous l'ayez prévu"
+      ],
+      [
+       "Voiturette sans permis, cyclomoteur",
+       "45 km/h au maximum : vous les rattrapez très vite"
+      ],
+      [
+       "Convoi exceptionnel",
+       "Annoncé par un véhicule pilote : serrez à droite, arrêtez-vous si c'est étroit"
+      ],
+      [
+       "Troupe en marche, cortège",
+       "Interdiction de couper la colonne"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Un gyrophare **orange** signale un engin lent ou encombrant. Il ne rend pas prioritaire, il avertit. Devant un tracteur, une ligne continue reste infranchissable : patientez."
+    },
+    {
+     "t": "h",
+     "x": "Animaux"
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "A15a",
+      "A15b",
+      "A15c"
+     ],
+     "legende": "Animaux domestiques, animaux sauvages, cavaliers"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Cavaliers** : passez au ralenti, large, sans klaxon ni coup d'accélérateur. Un cheval peut faire un écart brutal.",
+      "**Troupeau** : arrêtez-vous et suivez les gestes de la personne qui le mène.",
+      "**Gibier** : surtout à l'aube, au crépuscule et en lisière de bois. Un animal passe, d'autres suivent."
+     ]
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "campagne",
+      "temps": "nuit",
+      "voies": "simple",
+      "axe": "discontinue",
+      "animal": "cerf",
+      "panneaux": [
+       "A15b"
+      ],
+      "tableau": {
+       "vitesse": 50,
+       "voyants": [
+        "feux-croisement"
+       ]
+      }
+     },
+     "legende": "Freiner fort, mais rester droit : l'arbre ou le véhicule d'en face font plus de dégâts."
+    },
+    {
+     "t": "p",
+     "x": "Après un choc avec un gros animal, protégez les lieux, n'approchez pas la bête blessée et prévenez la gendarmerie ou la police."
+    }
+   ],
+   "retenir": [
+    "Sirène et gyrophare bleu : je facilite le passage, même au feu vert.",
+    "Corridor de sécurité : je ralentis et je m'écarte.",
+    "Aucune ligne continue franchie pour un tracteur.",
+    "Cavaliers : lentement, largement, silencieusement.",
+    "Animal surgissant : je freine droit, sans coup de volant."
+   ]
+  },
+  {
+   "id": "U-06",
+   "titre": "Partager la route sans s'énerver",
+   "min": 7,
+   "intro": "La plupart des tensions naissent d'un message mal compris ou d'un espace trop court. Bien communiquer, c'est déjà éviter l'accident.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Se faire comprendre"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Moyen",
+      "Bon usage"
+     ],
+     "lignes": [
+      [
+       "Clignotant",
+       "Avant chaque changement de direction ou de voie, même seul sur la route"
+      ],
+      [
+       "Feux de détresse",
+       "Panne, ou forte baisse d'allure en fin de file"
+      ],
+      [
+       "Klaxon",
+       "En agglomération : danger immédiat. Ailleurs : avertir d'un risque"
+      ],
+      [
+       "Appel de phares",
+       "Avertir, surtout la nuit à la place du klaxon"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "Un appel de phares n'a **aucune valeur de priorité**. Selon les gens, il veut dire « passez » ou « attention, je passe ». Attendez de voir l'autre ralentir réellement."
+    },
+    {
+     "t": "p",
+     "x": "Le regard compte autant : cherchez les yeux du piéton ou du cycliste. S'il ne vous regarde pas, considérez qu'il ne vous a pas vu."
+    },
+    {
+     "t": "h",
+     "x": "Quand on vous dépasse ou qu'on vous colle"
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "campagne",
+      "temps": "jour",
+      "voies": "simple",
+      "axe": "discontinue",
+      "retro": {
+       "t": "voiture",
+       "dist": "proche"
+      },
+      "tableau": {
+       "vitesse": 80
+      }
+     },
+     "legende": "Il colle : on augmente l'espace devant soi, et on le laisse passer dès que possible."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**On vous dépasse** : serrez à droite et n'accélérez pas. Accélérer à ce moment fait perdre 2 points.",
+      "**On vous colle** : gardez votre allure, freinez encore plus tôt et plus doucement, facilitez le dépassement.",
+      "**Votre propre distance** : au moins 2 secondes avec le véhicule qui précède."
+     ]
+    },
+    {
+     "t": "outil",
+     "id": "distance-securite"
+    },
+    {
+     "t": "h",
+     "x": "Novices, élèves et conducteurs âgés"
+    },
+    {
+     "t": "p",
+     "x": "Le disque **A** signale un conducteur en période probatoire. Une voiture d'auto-école ou une conduite accompagnée peut caler, hésiter, rouler moins vite. Un conducteur âgé peut prendre plus de temps à une intersection. Le bon réflexe est le même : distance, patience, pas de klaxon."
+    },
+    {
+     "t": "astuce",
+     "x": "Demandez-vous ce que vous auriez aimé qu'on fasse le jour de **votre** première leçon."
+    },
+    {
+     "t": "h",
+     "x": "Face à un conducteur agressif"
+    },
+    {
+     "t": "ol",
+     "x": [
+      "Ne répondez ni du regard, ni du geste, ni par la vitesse.",
+      "Laissez-le s'éloigner, quitte à changer d'itinéraire.",
+      "S'il vous suit ou vous menace : portes verrouillées, direction un lieu fréquenté ou un commissariat, et appel au 17 une fois à l'arrêt ou par un passager."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "L'agressivité peut aussi venir de vous. Mâchoires serrées, commentaires à voix haute, distance qui diminue : ce sont des signaux. Partir dix minutes plus tôt fait plus pour votre calme que de rouler dix kilomètres-heure plus vite."
+    }
+   ],
+   "retenir": [
+    "Je signale toujours mes intentions, assez tôt.",
+    "Un appel de phares ne donne jamais la priorité.",
+    "On me dépasse : je serre à droite et je n'accélère pas.",
+    "On me colle : plus d'espace devant, freinages plus doux.",
+    "Disque A ou conducteur hésitant : distance et patience."
+   ]
+  }
+ ],
+ "astuces": [
+  {
+   "id": "U-a01",
+   "genre": "chiffre",
+   "titre": "1 en ville, 1 et demi dehors",
+   "x": "Pour dépasser un piéton, un cycliste, une trottinette ou un deux-roues : **1 m** en agglomération, **1,50 m** hors agglomération. Pas la place ? On attend."
+  },
+  {
+   "id": "U-a02",
+   "genre": "memo",
+   "titre": "Pas de rétros, pas de regard",
+   "x": "Si vous ne voyez pas les rétroviseurs d'un camion ou d'un bus, son conducteur ne vous voit pas. Reculez ou dépassez, mais ne restez pas là."
+  },
+  {
+   "id": "U-a03",
+   "genre": "piege",
+   "titre": "La ligne continue et le vélo",
+   "x": "Chevaucher une ligne continue est permis pour dépasser un **cycliste** avec une bonne visibilité. Pour un **tracteur** ou une voiture lente, la réponse reste non."
+  },
+  {
+   "id": "U-a04",
+   "genre": "piege",
+   "titre": "Feu vert et piéton",
+   "x": "Un feu vert ne supprime pas la priorité du piéton. En tournant, regardez toujours le passage de la rue où vous entrez."
+  },
+  {
+   "id": "U-a05",
+   "genre": "memo",
+   "titre": "Bus : la ville change tout",
+   "x": "Bus qui quitte son arrêt : **en agglomération**, vous le laissez partir. Sur une question, cherchez donc d'abord où se passe la scène."
+  },
+  {
+   "id": "U-a06",
+   "genre": "memo",
+   "titre": "Tramway : il ne sait pas tourner",
+   "x": "Il ne peut ni dévier ni piler. Donc il passe, d'où qu'il vienne, sauf feu ou signal contraire."
+  },
+  {
+   "id": "U-a07",
+   "genre": "methode",
+   "titre": "Le contrôle en trois temps",
+   "x": "Rétroviseur intérieur, rétroviseur extérieur, **coup d'œil direct**. Sans le troisième, la moto ou le vélo dans l'angle mort n'existe pas."
+  },
+  {
+   "id": "U-a08",
+   "genre": "chiffre",
+   "titre": "Inter-files : 70, 50, 30",
+   "x": "Route limitée à **70** km/h au moins, **50** km/h maximum entre les files, **30** si une file est à l'arrêt."
+  },
+  {
+   "id": "U-a09",
+   "genre": "memo",
+   "titre": "Corridor : je ralentis, je m'écarte",
+   "x": "Feux spéciaux ou feux de détresse sur le bas-côté : d'abord l'allure, ensuite la voie. Voie voisine occupée ? Je m'écarte dans la mienne."
+  },
+  {
+   "id": "U-a10",
+   "genre": "piege",
+   "titre": "L'appel de phares ne vaut rien",
+   "x": "Aucun geste, aucun appel de phares ne remplace un panneau. Si vous devez céder le passage, vous attendez que la voie soit libre."
+  },
+  {
+   "id": "U-a11",
+   "genre": "methode",
+   "titre": "Chercher le caché",
+   "x": "Devant chaque image, demandez-vous : **qui pourrait être masqué ?** Derrière le bus un passager, derrière la camionnette un enfant, derrière le ballon aussi."
+  },
+  {
+   "id": "U-a12",
+   "genre": "piege",
+   "titre": "Gyrophare bleu ou orange",
+   "x": "**Bleu** avec sirène : je laisse passer. **Orange** : engin lent ou encombrant, il m'avertit, il ne me donne pas d'ordre de priorité."
+  }
+ ],
+ "cartes": [
+  {
+   "id": "U-c01",
+   "r": "Un piéton montre clairement qu'il veut traverser : que faire ?",
+   "v": "S'arrêter et le laisser passer, même s'il n'est pas encore engagé."
+  },
+  {
+   "id": "U-c02",
+   "r": "Refus de priorité à un piéton : combien de points ?",
+   "v": "6 points et 135 €."
+  },
+  {
+   "id": "U-c03",
+   "r": "Distance latérale pour dépasser un cycliste ?",
+   "v": "1 m en agglomération, 1,50 m hors agglomération."
+  },
+  {
+   "id": "U-c04",
+   "r": "Peut-on chevaucher une ligne continue pour dépasser un cycliste ?",
+   "v": "Oui, si la visibilité est suffisante."
+  },
+  {
+   "id": "U-c05",
+   "r": "Sas vélo vide au feu rouge : puis-je m'y arrêter en voiture ?",
+   "v": "Non, il est réservé aux cyclistes."
+  },
+  {
+   "id": "U-c06",
+   "r": "Trottinette électrique : âge minimal et vitesse maximale ?",
+   "v": "14 ans et 25 km/h."
+  },
+  {
+   "id": "U-c07",
+   "r": "Équipements obligatoires à deux-roues motorisé ?",
+   "v": "Casque et gants homologués, pour le conducteur et le passager."
+  },
+  {
+   "id": "U-c08",
+   "r": "Vitesse maximale en inter-files ?",
+   "v": "50 km/h, ou 30 km/h si une file est à l'arrêt."
+  },
+  {
+   "id": "U-c09",
+   "r": "Entre quelles files une moto peut-elle circuler sur autoroute ?",
+   "v": "Entre les deux files les plus à gauche, en trafic dense."
+  },
+  {
+   "id": "U-c10",
+   "r": "Un bus quitte son arrêt en agglomération : que faire ?",
+   "v": "Ralentir, s'arrêter si besoin, et le laisser partir."
+  },
+  {
+   "id": "U-c11",
+   "r": "Qui est prioritaire entre une voiture et un tramway, sans feu ?",
+   "v": "Le tramway, d'où qu'il vienne."
+  },
+  {
+   "id": "U-c12",
+   "r": "Que faire devant un véhicule arrêté sur le bas-côté, feux de détresse allumés ?",
+   "v": "Ralentir et changer de voie si possible, sinon s'écarter dans sa voie."
+  },
+  {
+   "id": "U-c13",
+   "r": "Pourquoi un camion se déporte-t-il à gauche avant de tourner à droite ?",
+   "v": "Pour faire passer l'arrière de son véhicule long."
+  },
+  {
+   "id": "U-c14",
+   "r": "Un animal surgit : quel réflexe ?",
+   "v": "Freiner fort en gardant sa trajectoire."
+  },
+  {
+   "id": "U-c15",
+   "r": "On me dépasse : que dois-je faire ?",
+   "v": "Serrer à droite et ne pas accélérer."
+  }
+ ],
+ "questions": [
+  {
+   "id": "U-001",
+   "lecon": "U-01",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "continue",
+    "passage": true,
+    "pietons": [
+     {
+      "qui": "adulte",
+      "ou": "attend-droite"
+     }
+    ],
+    "tableau": {
+     "vitesse": 40
+    }
+   },
+   "q": "Ce piéton regarde vers moi et avance un pied sur la chaussée. Je :",
+   "r": [
+    [
+     "continue, car il n'est pas encore sur le passage",
+     0
+    ],
+    [
+     "m'arrête pour le laisser traverser",
+     1
+    ],
+    [
+     "klaxonne pour qu'il patiente",
+     0
+    ]
+   ],
+   "exp": "Je dois céder le passage au piéton engagé, mais aussi à celui qui montre clairement qu'il veut traverser. Attendre qu'il soit au milieu de la chaussée serait déjà un refus de priorité."
+  },
+  {
+   "id": "U-002",
+   "lecon": "U-01",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "obstacle": "ballon",
+    "vehicules": [
+     {
+      "t": "camionnette",
+      "ou": "gare-droite"
+     }
+    ],
+    "tableau": {
+     "vitesse": 40
+    }
+   },
+   "q": "Dans cette situation, je :",
+   "r": [
+    [
+     "ralentis fortement, prêt à m'arrêter",
+     1
+    ],
+    [
+     "contourne l'obstacle sans changer d'allure",
+     0
+    ],
+    [
+     "klaxonne et je maintiens ma vitesse",
+     0
+    ]
+   ],
+   "exp": "Derrière un ballon arrive souvent un enfant, ici caché par la camionnette. Le contourner ou klaxonner ne me laisse pas le temps de m'arrêter s'il surgit en courant."
+  },
+  {
+   "id": "U-003",
+   "lecon": "U-01",
+   "diff": 1,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "A13a"
+    ]
+   },
+   "q": "Ce panneau m'annonce :",
+   "r": [
+    [
+     "un passage pour piétons",
+     0
+    ],
+    [
+     "une zone de rencontre",
+     0
+    ],
+    [
+     "un endroit fréquenté par des enfants",
+     1
+    ]
+   ],
+   "exp": "Il signale la proximité d'une école ou d'un lieu fréquenté par des enfants. Je réduis mon allure et j'élargis ma surveillance aux trottoirs, car ils ne traversent pas forcément sur un passage."
+  },
+  {
+   "id": "U-004",
+   "lecon": "U-01",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "continue",
+    "passage": true,
+    "pietons": [
+     {
+      "qui": "aveugle",
+      "ou": "attend-droite"
+     }
+    ]
+   },
+   "q": "Cette personne attend au bord du passage. Je :",
+   "r": [
+    [
+     "lui fais signe de la main de traverser",
+     0
+    ],
+    [
+     "m'arrête nettement avant le passage",
+     1
+    ],
+    [
+     "klaxonne pour lui indiquer qu'elle peut y aller",
+     0
+    ],
+    [
+     "attends qu'elle ait fini de traverser pour repartir",
+     1
+    ]
+   ],
+   "exp": "La canne blanche indique une personne aveugle ou très malvoyante : elle ne verra pas mon geste et le klaxon la désorienterait. Un arrêt franc, moteur calme, la rassure mieux que tout."
+  },
+  {
+   "id": "U-005",
+   "lecon": "U-01",
+   "diff": 2,
+   "visuel": {
+    "v": "dessus",
+    "voies": "unique",
+    "axe": "discontinue",
+    "trottoir": true,
+    "passage": 62,
+    "vehicules": [
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": 2,
+      "pos": 22,
+      "couleur": "bleu"
+     },
+     {
+      "id": "A",
+      "t": "camionnette",
+      "voie": 1,
+      "pos": 50,
+      "couleur": "blanc",
+      "stop": true
+     }
+    ]
+   },
+   "q": "Le véhicule A vient de s'arrêter. Je :",
+   "r": [
+    [
+     "le dépasse en roulant au pas",
+     0
+    ],
+    [
+     "klaxonne puis je passe",
+     0
+    ],
+    [
+     "m'arrête à mon tour avant le passage",
+     1
+    ]
+   ],
+   "exp": "A s'est sans doute arrêté pour un piéton que sa camionnette me cache. Dépasser à l'approche d'un passage où quelqu'un traverse est interdit, même lentement."
+  },
+  {
+   "id": "U-006",
+   "lecon": "U-01",
+   "diff": 2,
+   "visuel": {
+    "v": "croisement",
+    "forme": "croix",
+    "moi": {
+     "vers": "droite"
+    },
+    "feux": {
+     "moi": "vert",
+     "face": "vert",
+     "gauche": "rouge",
+     "droite": "rouge"
+    },
+    "passages": [
+     "droite"
+    ],
+    "pietons": [
+     "droite"
+    ]
+   },
+   "q": "Je tourne à droite. Je :",
+   "r": [
+    [
+     "passe en premier, car mon feu est vert",
+     0
+    ],
+    [
+     "laisse d'abord traverser le piéton",
+     1
+    ]
+   ],
+   "exp": "Mon feu vert m'autorise à entrer dans le carrefour, pas à couper la route du piéton qui traverse la rue où je tourne. Il est prioritaire : je m'arrête avant le passage."
+  },
+  {
+   "id": "U-007",
+   "lecon": "U-01",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "pietons": [
+     {
+      "qui": "adulte",
+      "ou": "trottoir"
+     }
+    ]
+   },
+   "q": "Hors agglomération, pour dépasser ce piéton, je laisse un espace latéral d'au moins :",
+   "r": [
+    [
+     "1 m",
+     0
+    ],
+    [
+     "1,50 m",
+     1
+    ],
+    [
+     "0,50 m",
+     0
+    ]
+   ],
+   "exp": "Hors agglomération, l'écart minimal est de 1,50 m, car les vitesses et les remous d'air sont plus forts. 1 m est le minimum en agglomération."
+  },
+  {
+   "id": "U-008",
+   "lecon": "U-01",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "continue",
+    "feu": "vert",
+    "passage": true,
+    "pietons": [
+     {
+      "qui": "adulte",
+      "ou": "traverse"
+     }
+    ],
+    "tableau": {
+     "vitesse": 0
+    }
+   },
+   "q": "Mon feu passe au vert, mais cette personne âgée n'a pas fini de traverser. Je :",
+   "r": [
+    [
+     "avance doucement pour l'inciter à accélérer",
+     0
+    ],
+    [
+     "attends qu'elle ait terminé",
+     1
+    ],
+    [
+     "klaxonne brièvement pour la prévenir",
+     0
+    ]
+   ],
+   "exp": "Un piéton engagé garde sa priorité, même si le feu change. Le presser peut le faire chuter ou revenir en arrière : quelques secondes d'attente suffisent."
+  },
+  {
+   "id": "U-009",
+   "lecon": "U-01",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "camionnette",
+      "ou": "gare-droite"
+     }
+    ],
+    "pietons": [
+     {
+      "qui": "enfant",
+      "ou": "attend-droite"
+     }
+    ],
+    "tableau": {
+     "vitesse": 30
+    }
+   },
+   "q": "Un enfant de six ans au bord d'une route :",
+   "r": [
+    [
+     "évalue mal la vitesse des voitures",
+     1
+    ],
+    [
+     "peut disparaître derrière un véhicule garé",
+     1
+    ],
+    [
+     "a les mêmes réflexes de prudence qu'un adulte",
+     0
+    ],
+    [
+     "peut s'élancer sans regarder",
+     1
+    ]
+   ],
+   "exp": "À cet âge, l'enfant juge mal vitesses et distances, sa taille le cache et il agit sur une impulsion. Je ne compte donc pas sur sa prudence, seulement sur mon allure."
+  },
+  {
+   "id": "U-010",
+   "lecon": "U-01",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "bus",
+      "ou": "gare-droite",
+      "couleur": "blanc"
+     }
+    ],
+    "panneaux": [
+     "C6"
+    ],
+    "tableau": {
+     "vitesse": 35
+    }
+   },
+   "q": "Ce bus est à l'arrêt et des passagers en descendent. Je :",
+   "r": [
+    [
+     "ralentis",
+     1
+    ],
+    [
+     "m'attends à voir quelqu'un traverser devant le bus",
+     1
+    ],
+    [
+     "accélère pour le dépasser avant qu'il reparte",
+     0
+    ]
+   ],
+   "exp": "Le bus masque les piétons qui le contournent, et ceux qui sont pressés traversent sans me voir. Accélérer pour gagner quelques secondes supprime ma marge de freinage."
+  },
+  {
+   "id": "U-011",
+   "lecon": "U-02",
+   "diff": 1,
+   "visuel": {
+    "v": "dessus",
+    "voies": "simple",
+    "axe": "discontinue",
+    "trottoir": true,
+    "vehicules": [
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 25,
+      "couleur": "bleu"
+     },
+     {
+      "id": "A",
+      "t": "velo",
+      "voie": 1,
+      "pos": 60,
+      "couleur": "vert"
+     }
+    ]
+   },
+   "q": "En agglomération, pour dépasser le cycliste A, je laisse un espace latéral d'au moins :",
+   "r": [
+    [
+     "0,50 m",
+     0
+    ],
+    [
+     "1,50 m",
+     0
+    ],
+    [
+     "1 m",
+     1
+    ]
+   ],
+   "exp": "Le minimum est de 1 m en agglomération et de 1,50 m en dehors. Si la place manque, je reste derrière jusqu'à pouvoir dépasser correctement."
+  },
+  {
+   "id": "U-012",
+   "lecon": "U-02",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "continue",
+    "vehicules": [
+     {
+      "t": "velo",
+      "ou": "devant"
+     }
+    ],
+    "tableau": {
+     "vitesse": 30
+    }
+   },
+   "q": "La route est droite, je vois loin et personne n'arrive en face. Pour dépasser ce cycliste, je peux chevaucher la ligne continue :",
+   "r": [
+    [
+     "Oui",
+     1
+    ],
+    [
+     "Non",
+     0
+    ]
+   ],
+   "exp": "C'est une exception prévue pour dépasser un cycliste, à condition d'avoir une visibilité suffisante. Elle me permet de lui laisser l'écart réglementaire, 1,50 m hors agglomération."
+  },
+  {
+   "id": "U-013",
+   "lecon": "U-02",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "intersection": true,
+    "retro": {
+     "t": "velo",
+     "dist": "proche"
+    },
+    "tableau": {
+     "vitesse": 20,
+     "cligno": "d"
+    }
+   },
+   "q": "Je vais tourner à droite. Avant de le faire, je :",
+   "r": [
+    [
+     "accélère pour tourner avant le cycliste",
+     0
+    ],
+    [
+     "contrôle mon rétroviseur droit et mon angle mort",
+     1
+    ],
+    [
+     "laisse passer le cycliste s'il arrive à ma droite",
+     1
+    ]
+   ],
+   "exp": "Un cycliste qui remonte à ma droite disparaît vite dans l'angle mort et continue tout droit. Tourner devant lui, c'est lui couper la route : je contrôle, puis je le laisse passer."
+  },
+  {
+   "id": "U-014",
+   "lecon": "U-02",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "portiere"
+   },
+   "q": "Je suis garé à droite et je veux descendre côté chaussée. Pour protéger les cyclistes, j'ouvre ma portière :",
+   "r": [
+    [
+     "avec la main droite, ce qui me fait tourner la tête vers l'arrière",
+     1
+    ],
+    [
+     "d'un geste rapide, pour rester moins longtemps exposé",
+     0
+    ],
+    [
+     "en regardant seulement le rétroviseur intérieur",
+     0
+    ]
+   ],
+   "exp": "En ouvrant de la main la plus éloignée de la portière, mon buste pivote et je vois arriver le cycliste. Le rétroviseur intérieur seul ne montre pas ce qui longe la voiture."
+  },
+  {
+   "id": "U-015",
+   "lecon": "U-02",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "etroite",
+    "axe": "aucune",
+    "panneaux": [
+     "B30"
+    ],
+    "vehicules": [
+     {
+      "t": "velo",
+      "ou": "face"
+     }
+    ]
+   },
+   "q": "Cette rue de la zone 30 est à sens unique dans mon sens et aucun panneau n'exclut les cyclistes. Ce cycliste a le droit d'arriver en face de moi :",
+   "r": [
+    [
+     "Oui",
+     1
+    ],
+    [
+     "Non",
+     0
+    ]
+   ],
+   "exp": "Dans les zones 30, les rues à sens unique sont ouvertes aux cyclistes dans les deux sens, sauf indication contraire. Je serre à droite et je ralentis pour le croiser."
+  },
+  {
+   "id": "U-016",
+   "lecon": "U-02",
+   "diff": 1,
+   "visuel": null,
+   "q": "Au feu rouge, une première ligne est tracée quelques mètres avant une seconde, avec un vélo peint entre les deux. Je m'arrête en voiture :",
+   "r": [
+    [
+     "avant la première ligne",
+     1
+    ],
+    [
+     "entre les deux lignes, s'il n'y a pas de cycliste",
+     0
+    ],
+    [
+     "avant la seconde ligne",
+     0
+    ]
+   ],
+   "exp": "L'espace entre les deux lignes est un sas réservé aux cyclistes, qui s'y placent bien en vue. Il m'est interdit même vide, car un cycliste peut arriver pendant le feu rouge."
+  },
+  {
+   "id": "U-017",
+   "lecon": "U-02",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "trottinette",
+      "ou": "devant"
+     }
+    ],
+    "tableau": {
+     "vitesse": 25
+    }
+   },
+   "q": "Le conducteur d'une trottinette électrique :",
+   "r": [
+    [
+     "doit avoir au moins 14 ans",
+     1
+    ],
+    [
+     "peut transporter un enfant devant lui",
+     0
+    ],
+    [
+     "doit être assuré",
+     1
+    ],
+    [
+     "peut rouler jusqu'à 45 km/h",
+     0
+    ]
+   ],
+   "exp": "L'âge minimal est de 14 ans et l'assurance est obligatoire. Tout passager est interdit et la vitesse est limitée à 25 km/h ; 45 km/h est la limite des cyclomoteurs."
+  },
+  {
+   "id": "U-018",
+   "lecon": "U-02",
+   "diff": 2,
+   "visuel": {
+    "v": "croisement",
+    "forme": "croix",
+    "moi": {
+     "vers": "face"
+    },
+    "autres": [
+     {
+      "id": "A",
+      "de": "droite",
+      "vers": "gauche",
+      "t": "velo",
+      "couleur": "vert"
+     }
+    ]
+   },
+   "q": "Aucun panneau ni feu à cette intersection. Je :",
+   "r": [
+    [
+     "passe en premier, une voiture est prioritaire sur un vélo",
+     0
+    ],
+    [
+     "laisse passer le cycliste A",
+     1
+    ]
+   ],
+   "exp": "Sans signalisation, la priorité à droite s'applique à tous les véhicules, vélos compris. Le cycliste vient de ma droite : je lui cède le passage."
+  },
+  {
+   "id": "U-019",
+   "lecon": "U-02",
+   "diff": 3,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "M12"
+    ]
+   },
+   "q": "Placé sous un feu tricolore, ce panonceau autorise :",
+   "r": [
+    [
+     "tous les conducteurs à tourner au feu rouge s'il n'y a personne",
+     0
+    ],
+    [
+     "les cyclistes à passer au rouge en gardant la priorité",
+     0
+    ],
+    [
+     "les cyclistes à franchir le rouge dans la direction indiquée, en cédant le passage",
+     1
+    ]
+   ],
+   "exp": "Pour les seuls cyclistes, le feu rouge devient un cédez-le-passage dans la direction de la flèche. Ils laissent passer tous les usagers qui ont le vert, piétons compris. En voiture, je reste arrêté."
+  },
+  {
+   "id": "U-020",
+   "lecon": "U-02",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "velo",
+      "ou": "devant"
+     },
+     {
+      "t": "voiture",
+      "ou": "gare-droite"
+     }
+    ],
+    "tableau": {
+     "vitesse": 20
+    }
+   },
+   "q": "Ce cycliste ne serre pas les voitures garées. Il :",
+   "r": [
+    [
+     "commet une infraction : il doit rouler tout contre elles",
+     0
+    ],
+    [
+     "a le droit de garder un écart pour éviter une ouverture de portière",
+     1
+    ],
+    [
+     "me signale qu'il va tourner à gauche",
+     0
+    ]
+   ],
+   "exp": "Un cycliste peut s'écarter des véhicules en stationnement autant que sa sécurité l'exige. S'il voulait tourner, il tendrait le bras. Je patiente jusqu'à pouvoir le dépasser à au moins 1 m."
+  },
+  {
+   "id": "U-021",
+   "lecon": "U-02",
+   "diff": 1,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "B22a"
+    ]
+   },
+   "q": "Ce panneau signale une voie :",
+   "r": [
+    [
+     "obligatoire pour les cyclistes",
+     1
+    ],
+    [
+     "interdite aux cyclistes",
+     0
+    ],
+    [
+     "conseillée aux cyclistes, sans obligation",
+     0
+    ]
+   ],
+   "exp": "Rond et bleu : c'est une obligation. La piste simplement conseillée est annoncée par un panneau carré, et l'interdiction par un rond bordé de rouge."
+  },
+  {
+   "id": "U-022",
+   "lecon": "U-03",
+   "diff": 1,
+   "visuel": {
+    "v": "dessus",
+    "voies": "double",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 55,
+      "couleur": "bleu"
+     },
+     {
+      "id": "A",
+      "t": "moto",
+      "voie": 2,
+      "pos": 38,
+      "couleur": "rouge"
+     }
+    ]
+   },
+   "q": "Je veux passer sur la voie de gauche. La moto A :",
+   "r": [
+    [
+     "est forcément visible dans mon rétroviseur extérieur",
+     0
+    ],
+    [
+     "peut échapper à tous mes rétroviseurs",
+     1
+    ]
+   ],
+   "exp": "Elle se trouve dans mon angle mort, la zone que les rétroviseurs ne couvrent pas. Seul un coup d'œil direct par-dessus l'épaule gauche me permet de la voir."
+  },
+  {
+   "id": "U-023",
+   "lecon": "U-03",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "autoroute",
+    "temps": "jour",
+    "voies": "triple",
+    "maVoie": "gauche",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant",
+      "feux": "stop"
+     },
+     {
+      "t": "voiture",
+      "ou": "droite"
+     }
+    ],
+    "retro": {
+     "t": "moto",
+     "dist": "proche"
+    },
+    "tableau": {
+     "vitesse": 30
+    }
+   },
+   "q": "Toutes les voies sont chargées et cette moto remonte entre les deux files de gauche. Je :",
+   "r": [
+    [
+     "garde une trajectoire régulière",
+     1
+    ],
+    [
+     "me décale à droite pour lui fermer le passage",
+     0
+    ],
+    [
+     "laisse assez d'espace entre ma file et la file voisine",
+     1
+    ],
+    [
+     "accélère pour la distancer",
+     0
+    ]
+   ],
+   "exp": "La circulation inter-files est permise ici : autoroute, trafic dense, deux files les plus à gauche. Un écart ou un blocage volontaire mettrait le motard en danger."
+  },
+  {
+   "id": "U-024",
+   "lecon": "U-03",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "lieu": "autoroute",
+    "temps": "jour",
+    "voies": "double",
+    "maVoie": "gauche",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant"
+     },
+     {
+      "t": "voiture",
+      "ou": "droite"
+     }
+    ],
+    "retro": {
+     "t": "moto",
+     "dist": "loin"
+    }
+   },
+   "q": "Une moto circule en inter-files dans un trafic dense. Sa vitesse maximale est de :",
+   "g": [
+    "Quand les deux files avancent :",
+    "Quand l'une des files est à l'arrêt :"
+   ],
+   "r": [
+    [
+     "50 km/h",
+     1
+    ],
+    [
+     "70 km/h",
+     0
+    ],
+    [
+     "10 km/h",
+     0
+    ],
+    [
+     "30 km/h",
+     1
+    ]
+   ],
+   "exp": "En inter-files, la moto ne dépasse pas 50 km/h, et 30 km/h dès qu'une des files est arrêtée. 70 km/h est la limite minimale que doit avoir la route pour que la pratique y soit permise."
+  },
+  {
+   "id": "U-025",
+   "lecon": "U-03",
+   "diff": 2,
+   "visuel": null,
+   "q": "Une moto peut circuler entre deux files de voitures :",
+   "r": [
+    [
+     "en ville, sur une avenue à double sens, pour remonter au feu",
+     0
+    ],
+    [
+     "sur autoroute, quand le trafic est dense et en files continues",
+     1
+    ],
+    [
+     "sur autoroute, même quand la circulation est fluide",
+     0
+    ]
+   ],
+   "exp": "La circulation inter-files n'est autorisée que sur les autoroutes et routes à chaussées séparées limitées à 70 km/h au moins, et seulement en trafic dense. Ailleurs, elle reste interdite."
+  },
+  {
+   "id": "U-026",
+   "lecon": "U-03",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "intersection": true,
+    "vehicules": [
+     {
+      "t": "moto",
+      "ou": "face-loin"
+     }
+    ],
+    "tableau": {
+     "vitesse": 15,
+     "cligno": "g"
+    }
+   },
+   "q": "Je veux tourner à gauche. Cette moto me semble encore loin. Je :",
+   "r": [
+    [
+     "la laisse passer, car j'évalue mal sa distance et sa vitesse",
+     1
+    ],
+    [
+     "tourne sans attendre, elle freinera",
+     0
+    ],
+    [
+     "commence à tourner et je m'arrête si elle approche",
+     0
+    ]
+   ],
+   "exp": "Étroite, une moto vue de face paraît plus loin et plus lente qu'en réalité. En tournant à gauche, je dois céder aux véhicules d'en face, et m'arrêter en travers serait le pire choix."
+  },
+  {
+   "id": "U-027",
+   "lecon": "U-03",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "scooter",
+      "ou": "devant"
+     }
+    ],
+    "tableau": {
+     "vitesse": 45
+    }
+   },
+   "q": "Hors agglomération, pour dépasser ce scooter, je laisse un espace latéral d'au moins :",
+   "r": [
+    [
+     "1,50 m",
+     1
+    ],
+    [
+     "0,80 m",
+     0
+    ],
+    [
+     "1 m",
+     0
+    ]
+   ],
+   "exp": "L'écart minimal hors agglomération, 1,50 m, vaut pour tous les deux-roues, motorisés ou non. 1 m est le minimum en agglomération."
+  },
+  {
+   "id": "U-028",
+   "lecon": "U-03",
+   "diff": 1,
+   "visuel": null,
+   "q": "À moto ou à scooter, l'équipement obligatoire comprend :",
+   "r": [
+    [
+     "des gants homologués",
+     1
+    ],
+    [
+     "un airbag",
+     0
+    ],
+    [
+     "un casque homologué attaché",
+     1
+    ],
+    [
+     "des bottes montantes",
+     0
+    ]
+   ],
+   "exp": "Casque et gants homologués sont obligatoires, pour le conducteur comme pour le passager. L'airbag et les bottes protègent très bien, mais ils ne sont que recommandés."
+  },
+  {
+   "id": "U-029",
+   "lecon": "U-03",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "pluie",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "moto",
+      "ou": "devant"
+     }
+    ],
+    "tableau": {
+     "vitesse": 35
+    }
+   },
+   "q": "Ce motard peut faire un écart soudain pour éviter :",
+   "r": [
+    [
+     "une plaque d'égout",
+     1
+    ],
+    [
+     "une bande blanche mouillée",
+     1
+    ],
+    [
+     "des gravillons",
+     1
+    ],
+    [
+     "une chaussée lisse et dégagée",
+     0
+    ]
+   ],
+   "exp": "Métal, peinture mouillée et gravillons font glisser un deux-roues. Je garde une distance suffisante pour qu'un écart ou une chute devant moi me laisse le temps de m'arrêter."
+  },
+  {
+   "id": "U-030",
+   "lecon": "U-03",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "moto",
+      "ou": "devant"
+     }
+    ],
+    "tableau": {
+     "vitesse": 80
+    }
+   },
+   "q": "Derrière cette moto, ma distance de sécurité est :",
+   "r": [
+    [
+     "plus courte que derrière une voiture, car elle est petite",
+     0
+    ],
+    [
+     "d'au moins 2 secondes, comme derrière une voiture",
+     1
+    ],
+    [
+     "d'une seconde, car elle accélère mieux que moi",
+     0
+    ]
+   ],
+   "exp": "Les 2 secondes minimales valent derrière tout véhicule. La moto peut freiner court ou chuter, et son pilote se retrouverait devant mes roues : mieux vaut allonger encore la distance."
+  },
+  {
+   "id": "U-031",
+   "lecon": "U-03",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "double",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "moto",
+      "ou": "devant"
+     }
+    ],
+    "retro": "vide",
+    "tableau": {
+     "vitesse": 95
+    }
+   },
+   "q": "Pour dépasser cette moto, je :",
+   "r": [
+    [
+     "la dépasse dans sa voie, il y a la place",
+     0
+    ],
+    [
+     "change complètement de voie, comme pour une voiture",
+     1
+    ],
+    [
+     "klaxonne pour qu'elle se serre à droite",
+     0
+    ]
+   ],
+   "exp": "Une moto a droit à toute la largeur de sa voie. En restant dans la même voie, je ne respecterais pas l'écart latéral et je ne laisserais aucune place à un écart de sa part."
+  },
+  {
+   "id": "U-032",
+   "lecon": "U-04",
+   "diff": 2,
+   "visuel": {
+    "v": "dessus",
+    "voies": "double",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "id": "A",
+      "t": "camion",
+      "voie": 1,
+      "pos": 55,
+      "couleur": "blanc"
+     },
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": 2,
+      "pos": 55,
+      "couleur": "bleu"
+     }
+    ]
+   },
+   "q": "Je roule à la hauteur du camion A.",
+   "g": [
+    "Son conducteur me voit :",
+    "Je :"
+   ],
+   "r": [
+    [
+     "Oui, toujours : ses rétroviseurs sont très grands",
+     0
+    ],
+    [
+     "Non, pas forcément",
+     1
+    ],
+    [
+     "reste à sa hauteur, à la même allure",
+     0
+    ],
+    [
+     "termine mon dépassement sans traîner",
+     1
+    ]
+   ],
+   "exp": "Même avec de grands rétroviseurs, un poids lourd a d'importants angles morts sur les côtés. Je n'y reste pas : s'il change de voie, son conducteur ne saura pas que je suis là."
+  },
+  {
+   "id": "U-033",
+   "lecon": "U-04",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "intersection": true,
+    "vehicules": [
+     {
+      "t": "camion",
+      "ou": "devant",
+      "feux": "cligno-d",
+      "couleur": "blanc"
+     }
+    ],
+    "tableau": {
+     "vitesse": 15
+    }
+   },
+   "q": "Ce camion s'est déporté vers la gauche. Je :",
+   "r": [
+    [
+     "le dépasse par la droite, la place est libre",
+     0
+    ],
+    [
+     "reste derrière, car il va tourner à droite",
+     1
+    ],
+    [
+     "le dépasse par la gauche, car il se range à droite",
+     0
+    ]
+   ],
+   "exp": "Son clignotant droit annonce son intention ; son écart à gauche lui sert à faire passer l'arrière de la remorque. À sa droite, je serais écrasé contre le trottoir pendant la manœuvre."
+  },
+  {
+   "id": "U-034",
+   "lecon": "U-04",
+   "diff": 1,
+   "visuel": {
+    "v": "dessus",
+    "voies": "simple",
+    "axe": "continue",
+    "vehicules": [
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 36,
+      "couleur": "bleu"
+     },
+     {
+      "id": "A",
+      "t": "camion",
+      "voie": 1,
+      "pos": 58,
+      "couleur": "blanc"
+     }
+    ]
+   },
+   "q": "Je suis le camion A et je ne vois aucun de ses rétroviseurs. J'en conclus que :",
+   "r": [
+    [
+     "son conducteur me voit dans son rétroviseur intérieur",
+     0
+    ],
+    [
+     "je suis assez loin de lui",
+     0
+    ],
+    [
+     "son conducteur ne peut pas me voir",
+     1
+    ]
+   ],
+   "exp": "Si je ne vois pas ses rétroviseurs, il ne me voit pas non plus. J'augmente ma distance : je redeviens visible et je découvre mieux la route devant lui."
+  },
+  {
+   "id": "U-035",
+   "lecon": "U-04",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "camion",
+      "ou": "devant",
+      "couleur": "rouge"
+     }
+    ],
+    "tableau": {
+     "vitesse": 75
+    }
+   },
+   "q": "Rouler trop près de ce camion :",
+   "r": [
+    [
+     "me cache les panneaux et la route",
+     1
+    ],
+    [
+     "est sans risque, car un camion freine lentement",
+     0
+    ],
+    [
+     "me rend invisible pour son conducteur",
+     1
+    ]
+   ],
+   "exp": "Collé à l'arrière, je ne vois ni les dangers ni la signalisation, et je suis dans l'angle mort arrière. S'il heurte un obstacle, il peut s'immobiliser d'un coup."
+  },
+  {
+   "id": "U-036",
+   "lecon": "U-04",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "bus",
+      "ou": "gare-droite",
+      "feux": "cligno-g",
+      "couleur": "blanc"
+     }
+    ],
+    "panneaux": [
+     "C6"
+    ],
+    "tableau": {
+     "vitesse": 40
+    }
+   },
+   "q": "En agglomération, ce bus veut quitter son arrêt. Je :",
+   "r": [
+    [
+     "ralentis et m'arrête si besoin pour le laisser partir",
+     1
+    ],
+    [
+     "continue : c'est à lui d'attendre",
+     0
+    ],
+    [
+     "klaxonne pour signaler que je passe",
+     0
+    ]
+   ],
+   "exp": "En agglomération, je dois faciliter le départ d'un bus qui signale qu'il quitte son arrêt, en ralentissant ou en m'arrêtant. Hors agglomération, cette obligation n'existe pas."
+  },
+  {
+   "id": "U-037",
+   "lecon": "U-04",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "continue",
+    "vehicules": [
+     {
+      "t": "bus",
+      "ou": "gare-droite",
+      "feux": "detresse",
+      "couleur": "blanc"
+     }
+    ],
+    "tableau": {
+     "vitesse": 60
+    }
+   },
+   "q": "Ce car scolaire est arrêté et des enfants en descendent. Je :",
+   "r": [
+    [
+     "maintiens mon allure si aucun enfant n'est sur la route",
+     0
+    ],
+    [
+     "ralentis beaucoup, prêt à m'arrêter à tout moment",
+     1
+    ],
+    [
+     "passe vite pour ne pas rester à côté",
+     0
+    ]
+   ],
+   "exp": "Les feux de détresse du car signalent la montée ou la descente d'enfants, qui peuvent traverser en courant devant lui. À faible allure, je peux m'arrêter en quelques mètres."
+  },
+  {
+   "id": "U-038",
+   "lecon": "U-04",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "A9"
+    ]
+   },
+   "q": "J'approche de l'endroit annoncé par ce panneau. Il n'y a pas de feu. Je cède le passage au tramway :",
+   "r": [
+    [
+     "seulement s'il vient de ma droite",
+     0
+    ],
+    [
+     "seulement s'il est déjà arrêté",
+     0
+    ],
+    [
+     "d'où qu'il vienne",
+     1
+    ]
+   ],
+   "exp": "Un tramway est prioritaire quelle que soit sa provenance, sauf feu ou signal contraire. Il ne peut ni dévier ni s'arrêter court : la règle de la priorité à droite ne s'applique pas à lui."
+  },
+  {
+   "id": "U-039",
+   "lecon": "U-04",
+   "diff": 2,
+   "visuel": null,
+   "q": "Un tramway est à l'arrêt et ses passagers descendent directement sur la chaussée, de mon côté. Je peux le dépasser de ce côté :",
+   "r": [
+    [
+     "Oui, si je roule au pas",
+     0
+    ],
+    [
+     "Oui, si je klaxonne",
+     0
+    ],
+    [
+     "Non",
+     1
+    ]
+   ],
+   "exp": "Il est interdit de dépasser un tramway arrêté du côté où montent et descendent les voyageurs. J'attends derrière que la montée et la descente soient finies."
+  },
+  {
+   "id": "U-040",
+   "lecon": "U-04",
+   "diff": 1,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "B27a"
+    ]
+   },
+   "q": "La file est bloquée et la voie marquée par ce panneau est vide. Je peux l'emprunter en voiture sur quelques dizaines de mètres :",
+   "r": [
+    [
+     "Oui",
+     0
+    ],
+    [
+     "Non",
+     1
+    ]
+   ],
+   "exp": "Cette voie est réservée aux bus. L'utiliser pour doubler une file est interdit, même si elle est vide : je retarderais les transports et je surprendrais les usagers qui y ont droit."
+  },
+  {
+   "id": "U-041",
+   "lecon": "U-04",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "autoroute",
+    "temps": "pluie",
+    "voies": "double",
+    "maVoie": "gauche",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "camion",
+      "ou": "droite",
+      "couleur": "gris"
+     }
+    ],
+    "tableau": {
+     "vitesse": 105
+    }
+   },
+   "q": "En dépassant ce camion, je m'attends à :",
+   "r": [
+    [
+     "des projections d'eau qui me bouchent la vue",
+     1
+    ],
+    [
+     "un déplacement d'air qui fait bouger ma voiture",
+     1
+    ],
+    [
+     "une meilleure adhérence, à l'abri de la pluie",
+     0
+    ]
+   ],
+   "exp": "Les roues du camion soulèvent un rideau d'eau et sa masse déplace beaucoup d'air. J'accélère mes essuie-glaces avant d'arriver à sa hauteur et je tiens fermement le volant."
+  },
+  {
+   "id": "U-042",
+   "lecon": "U-04",
+   "diff": 3,
+   "visuel": {
+    "v": "croisement",
+    "forme": "croix",
+    "moi": {
+     "vers": "face"
+    },
+    "autres": [
+     {
+      "id": "A",
+      "de": "gauche",
+      "vers": "moi",
+      "t": "bus",
+      "couleur": "blanc"
+     }
+    ],
+    "signes": {
+     "moi": "AB4",
+     "droite": "AB2",
+     "gauche": "AB2"
+    }
+   },
+   "q": "Le bus A tourne dans la rue d'où je viens et la chaussée est étroite. J'attends :",
+   "r": [
+    [
+     "avancé au ras de la ligne, pour garder ma place",
+     0
+    ],
+    [
+     "en retrait, pour lui laisser la place de tourner",
+     1
+    ],
+    [
+     "décalé vers la gauche, pour mieux le voir",
+     0
+    ]
+   ],
+   "exp": "L'arrière et l'avant d'un bus balaient une large surface en tournant. Si je reste en retrait et bien à droite, il passe sans devoir reculer ; je marque ensuite mon stop à la ligne."
+  },
+  {
+   "id": "U-043",
+   "lecon": "U-05",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "retro": {
+     "t": "ambulance",
+     "dist": "proche"
+    },
+    "tableau": {
+     "vitesse": 45
+    }
+   },
+   "q": "Le véhicule qui me suit a mis sa sirène et son gyrophare bleu. Je :",
+   "r": [
+    [
+     "accélère pour rester devant lui",
+     0
+    ],
+    [
+     "freine et m'arrête net au milieu de ma voie",
+     0
+    ],
+    [
+     "ralentis et me range à droite",
+     1
+    ]
+   ],
+   "exp": "Je dois faciliter son passage, sans surprendre personne. Accélérer me met en danger et le retarde, et m'arrêter net au milieu de la voie lui barre la route."
+  },
+  {
+   "id": "U-044",
+   "lecon": "U-05",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "feu": "rouge",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "croise-gauche"
+     }
+    ],
+    "retro": {
+     "t": "ambulance",
+     "dist": "proche"
+    },
+    "tableau": {
+     "vitesse": 0
+    }
+   },
+   "q": "Une ambulance du SAMU arrive derrière moi, sirène en marche, et je suis premier au feu. Je :",
+   "r": [
+    [
+     "traverse le carrefour au rouge pour lui ouvrir la route",
+     0
+    ],
+    [
+     "me serre sur le côté sans m'engager dans le carrefour",
+     1
+    ],
+    [
+     "coupe le contact et je sors lui faire signe",
+     0
+    ]
+   ],
+   "exp": "Je crée un passage en me décalant, mais je ne franchis pas le feu rouge : je risquerais une collision avec les véhicules qui ont le vert. C'est le conducteur de l'ambulance qui choisit comment passer."
+  },
+  {
+   "id": "U-045",
+   "lecon": "U-05",
+   "diff": 2,
+   "visuel": {
+    "v": "croisement",
+    "forme": "croix",
+    "moi": {
+     "vers": "face"
+    },
+    "autres": [
+     {
+      "id": "A",
+      "de": "droite",
+      "vers": "gauche",
+      "t": "police"
+     }
+    ],
+    "feux": {
+     "moi": "vert",
+     "face": "vert",
+     "gauche": "rouge",
+     "droite": "rouge"
+    }
+   },
+   "q": "Le véhicule A utilise sa sirène et son gyrophare bleu. Je :",
+   "r": [
+    [
+     "passe, car mon feu est vert",
+     0
+    ],
+    [
+     "le laisse passer",
+     1
+    ]
+   ],
+   "exp": "Un véhicule de police en intervention, sirène et gyrophare en marche, est prioritaire et peut franchir un feu rouge. Mon feu vert ne m'autorise pas à lui couper la route."
+  },
+  {
+   "id": "U-046",
+   "lecon": "U-05",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "autoroute",
+    "temps": "jour",
+    "voies": "double",
+    "maVoie": "droite",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "camionnette",
+      "ou": "gare-droite",
+      "feux": "gyrophare",
+      "couleur": "jaune"
+     }
+    ],
+    "retro": "vide",
+    "tableau": {
+     "vitesse": 110
+    }
+   },
+   "q": "La voie de gauche est libre. Je :",
+   "r": [
+    [
+     "ralentis",
+     1
+    ],
+    [
+     "klaxonne pour prévenir les personnes sur place",
+     0
+    ],
+    [
+     "change de voie vers la gauche",
+     1
+    ],
+    [
+     "garde mon allure, je ne gêne personne",
+     0
+    ]
+   ],
+   "exp": "C'est le corridor de sécurité : devant un véhicule arrêté feux spéciaux allumés, je ralentis et je change de voie si c'est possible sans danger. Les personnes qui travaillent là n'ont aucune protection."
+  },
+  {
+   "id": "U-047",
+   "lecon": "U-05",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "lieu": "autoroute",
+    "temps": "jour",
+    "voies": "double",
+    "maVoie": "droite",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "gare-droite",
+      "feux": "detresse",
+      "couleur": "gris"
+     },
+     {
+      "t": "camion",
+      "ou": "gauche",
+      "couleur": "blanc"
+     }
+    ],
+    "tableau": {
+     "vitesse": 90
+    }
+   },
+   "q": "Je ne peux pas changer de voie. Je :",
+   "r": [
+    [
+     "passe sans ralentir, car ce n'est pas un véhicule de secours",
+     0
+    ],
+    [
+     "m'arrête derrière lui sur la bande d'arrêt d'urgence",
+     0
+    ],
+    [
+     "ralentis et m'écarte au maximum en restant dans ma voie",
+     1
+    ]
+   ],
+   "exp": "Le corridor de sécurité vaut aussi pour un véhicule arrêté avec ses feux de détresse. Si la voie de gauche est occupée, je réduis mon allure et je m'éloigne autant que ma voie le permet."
+  },
+  {
+   "id": "U-048",
+   "lecon": "U-05",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "continue",
+    "vehicules": [
+     {
+      "t": "tracteur",
+      "ou": "devant"
+     }
+    ],
+    "tableau": {
+     "vitesse": 25
+    }
+   },
+   "q": "La visibilité est bonne et personne n'arrive en face. Je peux franchir la ligne pour dépasser ce tracteur :",
+   "r": [
+    [
+     "Oui, car il roule très lentement",
+     0
+    ],
+    [
+     "Non",
+     1
+    ]
+   ],
+   "exp": "Une ligne continue reste infranchissable, même pour dépasser un engin lent. L'exception qui permet de la chevaucher concerne les cyclistes, pas les tracteurs."
+  },
+  {
+   "id": "U-049",
+   "lecon": "U-05",
+   "diff": 1,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "A15c"
+    ]
+   },
+   "q": "À l'approche de cavaliers, je :",
+   "r": [
+    [
+     "ralentis nettement",
+     1
+    ],
+    [
+     "laisse un large écart en les dépassant",
+     1
+    ],
+    [
+     "klaxonne de loin pour les avertir",
+     0
+    ],
+    [
+     "évite toute accélération bruyante",
+     1
+    ]
+   ],
+   "exp": "Un cheval effrayé peut se cabrer ou bondir vers la chaussée. Bruit, vitesse et proximité l'inquiètent : je passe lentement, largement et en silence."
+  },
+  {
+   "id": "U-050",
+   "lecon": "U-05",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "nuit",
+    "voies": "simple",
+    "axe": "discontinue",
+    "animal": "cerf",
+    "tableau": {
+     "vitesse": 70,
+     "voyants": [
+      "feux-croisement"
+     ]
+    }
+   },
+   "q": "L'animal surgit devant moi. Je :",
+   "r": [
+    [
+     "donne un grand coup de volant pour l'éviter",
+     0
+    ],
+    [
+     "freine fort en gardant ma trajectoire",
+     1
+    ],
+    [
+     "accélère pour passer avant lui",
+     0
+    ]
+   ],
+   "exp": "Un coup de volant à cette allure conduit souvent contre un arbre ou un véhicule d'en face, avec des conséquences bien plus graves. Freiner droit réduit au maximum la violence du choc."
+  },
+  {
+   "id": "U-051",
+   "lecon": "U-05",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "A15b"
+    ]
+   },
+   "q": "Je traverse une forêt signalée par ce panneau.",
+   "g": [
+    "Le risque de rencontrer un animal est plus fort :",
+    "Si un animal vient de traverser :"
+   ],
+   "r": [
+    [
+     "à la mi-journée",
+     0
+    ],
+    [
+     "à l'aube et au crépuscule",
+     1
+    ],
+    [
+     "d'autres peuvent suivre",
+     1
+    ],
+    [
+     "le danger est passé",
+     0
+    ]
+   ],
+   "exp": "Le gibier se déplace surtout au lever et à la tombée du jour, souvent en groupe. Après un premier animal, je reste à allure réduite et je surveille l'endroit d'où il est sorti."
+  },
+  {
+   "id": "U-052",
+   "lecon": "U-05",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "etroite",
+    "axe": "aucune",
+    "vehicules": [
+     {
+      "t": "camion",
+      "ou": "face",
+      "feux": "gyrophare",
+      "couleur": "jaune"
+     }
+    ],
+    "tableau": {
+     "vitesse": 45
+    }
+   },
+   "q": "Un véhicule pilote vient de m'annoncer ce convoi exceptionnel. Je :",
+   "r": [
+    [
+     "ralentis, serre à droite et m'arrête si nécessaire",
+     1
+    ],
+    [
+     "garde ma place : il doit se débrouiller",
+     0
+    ],
+    [
+     "allume mes feux de route pour qu'il s'écarte",
+     0
+    ]
+   ],
+   "exp": "Un chargement large ou long occupe une bonne partie de la chaussée et ne peut pas s'écarter facilement. En m'arrêtant à droite, je lui laisse la place dont il a besoin."
+  },
+  {
+   "id": "U-053",
+   "lecon": "U-06",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "retro": {
+     "t": "voiture",
+     "dist": "proche"
+    },
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant-loin"
+     }
+    ],
+    "tableau": {
+     "vitesse": 80
+    }
+   },
+   "q": "Je roule à la vitesse maximale autorisée et le conducteur de derrière me colle. Je :",
+   "r": [
+    [
+     "donne un coup de frein pour le faire reculer",
+     0
+    ],
+    [
+     "augmente la distance avec le véhicule de devant",
+     1
+    ],
+    [
+     "facilite son dépassement dès que possible",
+     1
+    ],
+    [
+     "dépasse un peu la limite pour le calmer",
+     0
+    ]
+   ],
+   "exp": "Avec plus d'espace devant moi, je pourrai freiner doucement et lui laisser le temps de réagir. Un coup de frein provoquerait le choc que je veux éviter, et rouler plus vite me met en infraction."
+  },
+  {
+   "id": "U-054",
+   "lecon": "U-06",
+   "diff": 1,
+   "visuel": {
+    "v": "dessus",
+    "voies": "double",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 50,
+      "couleur": "bleu"
+     },
+     {
+      "id": "A",
+      "t": "voiture",
+      "voie": 2,
+      "pos": 42,
+      "couleur": "rouge"
+     }
+    ]
+   },
+   "q": "La voiture A est en train de me dépasser. Je :",
+   "r": [
+    [
+     "accélère pour raccourcir la manœuvre",
+     0
+    ],
+    [
+     "serre à droite sans accélérer",
+     1
+    ],
+    [
+     "me rapproche d'elle pour l'inciter à se presser",
+     0
+    ]
+   ],
+   "exp": "Pendant qu'on me dépasse, je reste à droite et je n'augmente pas mon allure. Accélérer allonge le dépassement, le rend dangereux et fait perdre 2 points."
+  },
+  {
+   "id": "U-055",
+   "lecon": "U-06",
+   "diff": 1,
+   "visuel": null,
+   "q": "La voiture devant moi porte à l'arrière un disque blanc avec la lettre A.",
+   "g": [
+    "Ce disque indique :",
+    "Derrière elle, je :"
+   ],
+   "r": [
+    [
+     "un conducteur en période probatoire",
+     1
+    ],
+    [
+     "une voiture d'auto-école",
+     0
+    ],
+    [
+     "garde mes distances et je reste patient",
+     1
+    ],
+    [
+     "la presse pour qu'elle prenne le rythme",
+     0
+    ]
+   ],
+   "exp": "Le A signale un conducteur novice, qui peut hésiter ou freiner de façon inattendue. Le presser augmente son stress et le risque d'erreur ; une distance confortable nous protège tous les deux."
+  },
+  {
+   "id": "U-056",
+   "lecon": "U-06",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "intersection": true,
+    "sol": "cedez",
+    "panneaux": [
+     "AB3a"
+    ],
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "croise-gauche"
+     }
+    ],
+    "tableau": {
+     "vitesse": 10
+    }
+   },
+   "q": "Le conducteur qui arrive de la gauche me fait un appel de phares. Je :",
+   "r": [
+    [
+     "m'engage : il me donne officiellement la priorité",
+     0
+    ],
+    [
+     "lui laisse la priorité, son signal peut vouloir dire autre chose",
+     1
+    ]
+   ],
+   "exp": "Un appel de phares n'a aucune valeur de priorité : il peut signifier « passez » ou « attention, j'arrive ». Je dois céder le passage, donc j'attends que la voie soit réellement libre."
+  },
+  {
+   "id": "U-057",
+   "lecon": "U-06",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "intersection": true,
+    "vehicules": [],
+    "retro": "vide",
+    "tableau": {
+     "vitesse": 40
+    }
+   },
+   "q": "Je vais tourner à droite. J'utilise mon clignotant :",
+   "r": [
+    [
+     "même si je ne vois aucun autre usager",
+     1
+    ],
+    [
+     "seulement si un véhicule me suit",
+     0
+    ],
+    [
+     "assez tôt, avant de commencer à ralentir",
+     1
+    ],
+    [
+     "une fois que j'ai commencé à tourner",
+     0
+    ]
+   ],
+   "exp": "Je signale tout changement de direction, même si je me crois seul : un piéton ou un cycliste peut m'avoir échappé. Le signal n'est utile que s'il précède la manœuvre."
+  },
+  {
+   "id": "U-058",
+   "lecon": "U-06",
+   "diff": 2,
+   "visuel": null,
+   "q": "Un conducteur furieux me suit depuis plusieurs rues et gesticule. Je :",
+   "r": [
+    [
+     "évite de répondre, même du regard",
+     1
+    ],
+    [
+     "m'arrête et je descends pour m'expliquer",
+     0
+    ],
+    [
+     "me dirige vers un lieu fréquenté ou un commissariat",
+     1
+    ],
+    [
+     "freine sèchement pour le décourager",
+     0
+    ]
+   ],
+   "exp": "Toute réponse nourrit le conflit et sortir de la voiture m'expose. Je reste à l'intérieur, portes verrouillées, et je rejoins un endroit où je peux obtenir de l'aide."
+  },
+  {
+   "id": "U-059",
+   "lecon": "U-06",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "feu": "vert",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant"
+     }
+    ],
+    "tableau": {
+     "vitesse": 0
+    }
+   },
+   "q": "La voiture de devant tarde à démarrer. En agglomération, le klaxon est autorisé :",
+   "r": [
+    [
+     "pour lui rappeler que le feu est vert",
+     0
+    ],
+    [
+     "pour avertir d'un danger immédiat",
+     1
+    ],
+    [
+     "pour montrer que je suis pressé",
+     0
+    ]
+   ],
+   "exp": "En agglomération, le klaxon est réservé au danger immédiat. Ici, je patiente : la voiture a peut-être calé, ou son conducteur laisse finir de traverser un piéton que je ne vois pas."
+  },
+  {
+   "id": "U-060",
+   "lecon": "U-06",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant",
+      "couleur": "gris"
+     }
+    ],
+    "retro": "vide",
+    "tableau": {
+     "vitesse": 50
+    }
+   },
+   "q": "Un conducteur âgé roule à 50 km/h sur cette route limitée à 80. Je :",
+   "r": [
+    [
+     "me rapproche pour lui faire comprendre qu'il me gêne",
+     0
+    ],
+    [
+     "fais des appels de phares jusqu'à ce qu'il accélère",
+     0
+    ],
+    [
+     "garde mes distances et dépasse si toutes les conditions sont réunies",
+     1
+    ]
+   ],
+   "exp": "Il adapte peut-être son allure à ses capacités ou à la route. Le coller ou l'éblouir le déstabilise sans me faire gagner de temps : je patiente, puis je dépasse en sécurité, ou je reste derrière."
+  }
+ ]
+}

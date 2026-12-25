@@ -1,0 +1,6 @@
+// node tools/partage.mjs → src/partage.png (1200×630), l'image affichée quand on envoie le lien. À relancer si l'accueil change.
+import {ouvrir} from './lib/chrome.mjs';import path from 'path';import {pathToFileURL} from 'url';
+const R=path.join(import.meta.dirname,'..'),b=await ouvrir({w:800,h:420,mobile:false});
+await b.aller(pathToFileURL(path.join(R,'dist','code-de-poche.html')).href);
+await b.ev(`(()=>{const h=document.querySelector('.heros').outerHTML;document.body.className='';document.body.innerHTML='<div style="position:fixed;top:0;left:0;right:0;bottom:0;background:#3f8fd9">'+h+'</div><div style="position:fixed;left:0;right:0;bottom:0;background:#0b4ea2;color:#fff;padding:12px 28px 9px;display:flex;justify-content:space-between;align-items:center"><b style="font-size:34px;line-height:1.1">Code de poche</b><span style="font-size:19px;font-weight:600">Cours, examens blancs, panneaux</span></div>';const s=document.querySelector('.heros');s.style.cssText='position:absolute;left:0;top:-32px;width:100%;height:402px;min-height:0;max-height:none'})()`);
+await b.dodo(200);await b.photo(path.join(R,'src','partage.png'));console.log('src/partage.png');await b.fin();process.exit(0);

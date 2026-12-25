@@ -1,0 +1,2696 @@
+{
+ "theme": "R",
+ "lecons": [
+  {
+   "id": "R-01",
+   "titre": "Conduire la nuit",
+   "min": 8,
+   "intro": "La nuit, vous voyez moins loin, moins large et moins de couleurs. Tout repose alors sur vos feux, votre allure et votre état de forme.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Pourquoi la nuit est plus dangereuse"
+    },
+    {
+     "t": "p",
+     "x": "Il y a peu de monde sur les routes la nuit, et pourtant une grande part des accidents mortels s'y produit. L'œil distingue mal les reliefs et les distances, les piétons et les animaux apparaissent au dernier moment, et la fatigue s'installe sans prévenir."
+    },
+    {
+     "t": "h",
+     "x": "Choisir le bon éclairage"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Feux",
+      "Portée",
+      "Quand les utiliser"
+     ],
+     "lignes": [
+      [
+       "Croisement",
+       "30 m environ",
+       "Dès que la nuit tombe, en ville comme ailleurs, et chaque fois que vous risquez d'éblouir"
+      ],
+      [
+       "Route",
+       "100 m environ",
+       "Hors zone éclairée, quand vous êtes seul"
+      ],
+      [
+       "Position",
+       "Aucune : ils servent à être vu",
+       "Véhicule arrêté dans un endroit mal éclairé"
+      ]
+     ]
+    },
+    {
+     "t": "voyants",
+     "codes": [
+      "feux-croisement",
+      "feux-route",
+      "feux-position"
+     ]
+    },
+    {
+     "t": "astuce",
+     "x": "Les deux voyants se ressemblent. Le **bleu** aux traits horizontaux, ce sont les feux de route : bleu, donc vous risquez d'éblouir. Le **vert** aux traits inclinés vers le bas, ce sont les feux de croisement."
+    },
+    {
+     "t": "h",
+     "x": "Quand quitter les feux de route"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Un véhicule arrive en face : repassez en croisement dès que vous apercevez ses phares ou leur halo, sans attendre qu'il le fasse.",
+      "Vous suivez un véhicule : vos feux de route l'éblouiraient dans ses rétroviseurs.",
+      "La route est éclairée en continu et vous voyez assez loin.",
+      "Un cycliste ou un piéton arrive en face : lui aussi peut être ébloui."
+     ]
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "campagne",
+      "temps": "nuit",
+      "voies": "simple",
+      "axe": "discontinue",
+      "vehicules": [
+       {
+        "t": "voiture",
+        "ou": "face-loin"
+       }
+      ],
+      "tableau": {
+       "vitesse": 70,
+       "voyants": [
+        "feux-croisement"
+       ]
+      }
+     },
+     "legende": "Un véhicule apparaît en face : les feux de croisement sont déjà enclenchés."
+    },
+    {
+     "t": "h",
+     "x": "Adapter sa vitesse à ce que l'on éclaire"
+    },
+    {
+     "t": "chiffre",
+     "n": "30",
+     "u": "m",
+     "x": "Portée des feux de croisement. À 50 km/h, vous vous arrêtez en 25 m environ sur sol sec : ça passe. À 70 km/h, il faut près de 50 m : l'obstacle est touché avant l'arrêt."
+    },
+    {
+     "t": "p",
+     "x": "La règle tient en une phrase : **vous devez toujours pouvoir vous arrêter dans la zone éclairée**. Un piéton vêtu de sombre ne se voit qu'à une trentaine de mètres ; avec un gilet rétroréfléchissant, il se repère à 150 m environ."
+    },
+    {
+     "t": "h",
+     "x": "Éblouissement et dépassement"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Vous êtes ébloui** : ralentissez, portez le regard sur le bord droit de la chaussée, ne répondez pas par vos feux de route.",
+      "**Un véhicule vous éblouit par l'arrière** : basculez le rétroviseur intérieur en position nuit.",
+      "**Vous dépassez** : restez en croisement derrière l'autre véhicule, puis passez en feux de route quand vous arrivez à sa hauteur.",
+      "**Vous êtes dépassé** : repassez en croisement dès que l'autre véhicule est devant vous."
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "Coffre chargé, l'avant se relève et vos feux de croisement éblouissent comme des feux de route. Corrigez avec la molette de réglage en hauteur. Et si les paupières piquent, arrêtez-vous : ni l'air frais ni la musique ne remplacent le sommeil."
+    }
+   ],
+   "retenir": [
+    "Croisement : 30 m ; route : 100 m.",
+    "Feux de route seulement quand personne ne peut être ébloui.",
+    "Je dois pouvoir m'arrêter dans la zone que j'éclaire.",
+    "Ébloui : je ralentis et je regarde le bord droit.",
+    "En dépassant, je passe en feux de route à la hauteur de l'autre véhicule."
+   ]
+  },
+  {
+   "id": "R-02",
+   "titre": "Pluie, brouillard et vent",
+   "min": 8,
+   "intro": "Les intempéries jouent sur deux choses : ce que vous voyez et ce que vos pneus accrochent. La réponse est toujours la même : allure, distance, éclairage.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "La pluie : adhérence et vitesses"
+    },
+    {
+     "t": "p",
+     "x": "Les premières gouttes après une période sèche sont les plus traîtres : l'eau se mélange à la poussière, à la gomme et aux traces d'huile pour former une pellicule glissante. Sur sol mouillé, **la distance de freinage double** environ."
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Route",
+      "Sec",
+      "Pluie"
+     ],
+     "lignes": [
+      [
+       "Autoroute",
+       "130",
+       "110"
+      ],
+      [
+       "Deux chaussées séparées par un terre-plein",
+       "110",
+       "100"
+      ],
+      [
+       "Deux voies dans le même sens, sans séparateur",
+       "90",
+       "80"
+      ],
+      [
+       "Double sens sans séparateur",
+       "80",
+       "80"
+      ],
+      [
+       "Agglomération",
+       "50",
+       "50"
+      ]
+     ]
+    },
+    {
+     "t": "outil",
+     "id": "distance-arret"
+    },
+    {
+     "t": "h",
+     "x": "L'aquaplanage"
+    },
+    {
+     "t": "p",
+     "x": "Quand le pneu n'arrive plus à évacuer l'eau, il glisse dessus comme un ski. La direction devient molle, le moteur peut monter en régime. Le risque grandit avec la vitesse, l'épaisseur d'eau, l'usure et le sous-gonflage des pneus."
+    },
+    {
+     "t": "ol",
+     "x": [
+      "Relâchez l'accélérateur en douceur.",
+      "Gardez le volant droit, sans coup de frein ni coup de volant.",
+      "Attendez que les pneus raccrochent, puis reprenez une allure plus basse."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Le brouillard"
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "autoroute",
+      "temps": "brouillard",
+      "voies": "double",
+      "axe": "discontinue",
+      "vehicules": [
+       {
+        "t": "camion",
+        "ou": "devant-loin"
+       }
+      ],
+      "tableau": {
+       "vitesse": 50,
+       "voyants": [
+        "feux-croisement",
+        "brouillard-av",
+        "brouillard-ar"
+       ]
+      }
+     },
+     "legende": "Visibilité inférieure à 50 m : 50 km/h au maximum, même ici."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Visibilité inférieure à **50 m** : **50 km/h** au maximum sur toutes les routes, autoroute comprise.",
+      "Gardez une grande distance : se coller aux feux du véhicule qui précède, c'est freiner trop tard avec lui.",
+      "Renoncez à dépasser.",
+      "Repérez-vous au bord droit : lignes, délinéateurs, bordures.",
+      "N'utilisez pas les feux de route : leur lumière se reflète sur les gouttelettes et forme un mur blanc."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Quels feux par quel temps ?"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Situation",
+      "Croisement",
+      "Brouillard avant",
+      "Brouillard arrière"
+     ],
+     "lignes": [
+      [
+       "Pluie forte",
+       "Oui",
+       "Possible",
+       "**Interdit**"
+      ],
+      [
+       "Brouillard",
+       "Oui",
+       "Possible",
+       "Oui"
+      ],
+      [
+       "Neige qui tombe",
+       "Oui",
+       "Possible",
+       "Oui"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "Les feux de jour s'allument seuls à l'avant, mais laissent souvent l'arrière éteint. Et en plein jour, l'allumage automatique ne détecte pas toujours le brouillard : allumez vous-même vos feux de croisement."
+    },
+    {
+     "t": "h",
+     "x": "Le vent et le soleil bas"
+    },
+    {
+     "t": "p",
+     "x": "Le vent latéral surprend surtout là où l'abri disparaît : sortie de forêt, viaduc, fin de dépassement d'un camion. Tenez le volant à deux mains, ralentissez et laissez plus de place aux motos et aux cyclistes. Une caravane ou un coffre de toit augmentent la prise au vent. Face à un soleil rasant, baissez le pare-soleil, ralentissez et gardez un pare-brise propre."
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "A24",
+      "A4"
+     ],
+     "legende": "Vent latéral et chaussée glissante"
+    }
+   ],
+   "retenir": [
+    "Pluie : freinage doublé, 110 sur autoroute, 100 sur route à chaussées séparées.",
+    "Visibilité inférieure à 50 m : 50 km/h partout.",
+    "Feu de brouillard arrière : brouillard ou neige, jamais pour la pluie.",
+    "Aquaplanage : je lâche l'accélérateur et je garde le volant droit.",
+    "Vent : prudence en sortant d'un abri ou après un camion."
+   ]
+  },
+  {
+   "id": "R-03",
+   "titre": "Neige, verglas et montagne",
+   "min": 9,
+   "intro": "En hiver et en altitude, la douceur remplace la réactivité : on anticipe, on s'équipe, on laisse de la place.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Conduire sur la neige"
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "montagne",
+      "temps": "neige",
+      "voies": "simple",
+      "axe": "aucune",
+      "virage": "gauche",
+      "vehicules": [
+       {
+        "t": "voiture",
+        "ou": "devant-loin"
+       }
+      ]
+     },
+     "legende": "Marquage effacé, adhérence faible : grande distance et gestes doux."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Démarrez sans à-coup, en deuxième si la première patine.",
+      "Freinez tôt et légèrement, en vous aidant du frein moteur.",
+      "Tournez le volant progressivement.",
+      "Allumez les feux de croisement ; feux de brouillard avant et arrière possibles quand la neige tombe.",
+      "Dégagez tout le véhicule avant de partir : vitres, feux, toit."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Le verglas, souvent invisible"
+    },
+    {
+     "t": "p",
+     "x": "Il se forme d'abord sur les **ponts**, dans les **sous-bois** et les virages à l'ombre, et peut subsister quand le reste de la route est sec. Si la direction devient soudain très légère, ne freinez pas : levez le pied et gardez votre trajectoire."
+    },
+    {
+     "t": "attention",
+     "x": "Il est interdit de dépasser un engin de déneigement en action quand la chaussée est enneigée ou verglacée, même partiellement. Devant lui, la route n'est pas encore traitée."
+    },
+    {
+     "t": "h",
+     "x": "Les équipements d'hiver"
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "B58",
+      "B59",
+      "B26",
+      "B44"
+     ],
+     "legende": "Entrée et fin de zone d'équipement hivernal, chaînes obligatoires et fin d'obligation"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Panneau",
+      "Ce qu'il exige"
+     ],
+     "lignes": [
+      [
+       "Zone hivernale (montagne, pneu et chaînes)",
+       "Du 1er novembre au 31 mars : 4 pneus hiver marqués 3PMSF, ou chaînes ou chaussettes à bord pour 2 roues motrices"
+      ],
+      [
+       "Rond bleu avec roue et chaînes",
+       "Chaînes montées sur au moins 2 roues motrices, dès le panneau"
+      ]
+     ]
+    },
+    {
+     "t": "astuce",
+     "x": "Dans la zone hivernale, on **possède** l'équipement. Après le rond bleu, on le **monte**. Les pneus hiver ne dispensent des chaînes que si un panonceau « pneus neige admis » le précise."
+    },
+    {
+     "t": "p",
+     "x": "Avec des chaînes, ne dépassez pas 50 km/h environ et retirez-les dès que la route est dégagée. Entraînez-vous à les poser une fois au sec, avant le départ."
+    },
+    {
+     "t": "h",
+     "x": "Monter, descendre, se croiser"
+    },
+    {
+     "t": "ol",
+     "x": [
+      "**En descente**, engagez à peu près le rapport que vous auriez pris pour monter : le frein moteur retient la voiture et les freins ne surchauffent pas.",
+      "**Croisement difficile** : c'est le véhicule qui **descend** qui s'arrête le premier.",
+      "**Croisement impossible** : le véhicule seul recule face à un ensemble avec remorque, le plus léger face au plus lourd. À catégorie égale, celui qui descend recule, sauf si c'est nettement plus facile pour l'autre, par exemple s'il est près d'un refuge."
+     ]
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "montagne",
+      "temps": "jour",
+      "voies": "etroite",
+      "axe": "aucune",
+      "vehicules": [
+       {
+        "t": "voiture",
+        "ou": "face"
+       }
+      ]
+     },
+     "legende": "Route étroite en pente : celui qui descend s'arrête le premier."
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "A16",
+      "A19",
+      "C26a"
+     ],
+     "legende": "Descente dangereuse, chutes de pierres, voie de détresse"
+    }
+   ],
+   "retenir": [
+    "Neige et verglas : douceur, distance, frein moteur.",
+    "Zone hivernale : du 1er novembre au 31 mars, 4 pneus 3PMSF ou chaînes/chaussettes.",
+    "Rond bleu avec chaînes : elles doivent être montées.",
+    "Croisement difficile en pente : le descendant s'arrête le premier.",
+    "Jamais de dépassement d'une déneigeuse en action."
+   ]
+  },
+  {
+   "id": "R-04",
+   "titre": "Virages, côtes et adhérence",
+   "min": 7,
+   "intro": "Un virage se prépare avant d'y entrer, une côte cache ce qui arrive. Dans les deux cas, on ralentit pour ce qu'on ne voit pas.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Lire le virage avant d'y être"
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "A1a",
+      "A1b",
+      "A1c",
+      "A1d"
+     ],
+     "legende": "Virage à droite, virage à gauche, succession de virages (premier à droite, premier à gauche)"
+    },
+    {
+     "t": "p",
+     "x": "Le panneau de danger annonce le virage, les balises blanches à bande rouge en dessinent la courbe et les chevrons signalent un virage plus serré qu'il n'y paraît. Plus les chevrons sont nombreux, plus le virage est à prendre au sérieux."
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "J1",
+      "J4"
+     ],
+     "legende": "Balise de virage et chevron"
+    },
+    {
+     "t": "h",
+     "x": "La bonne méthode"
+    },
+    {
+     "t": "ol",
+     "x": [
+      "**Ralentir avant**, en ligne droite, et engager le bon rapport.",
+      "**Regarder loin** vers la sortie : les mains suivent les yeux.",
+      "**Garder une allure stable** dans la courbe, sans freiner.",
+      "**Réaccélérer doucement** quand la sortie est visible et les roues presque droites."
+     ]
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "campagne",
+      "temps": "jour",
+      "voies": "simple",
+      "axe": "continue",
+      "virage": "gauche",
+      "panneaux": [
+       "A1b"
+      ]
+     },
+     "legende": "Virage à gauche masqué : on reste bien dans sa voie, côté droit."
+    },
+    {
+     "t": "h",
+     "x": "La force qui pousse vers l'extérieur"
+    },
+    {
+     "t": "chiffre",
+     "n": "x 4",
+     "u": "",
+     "x": "Si vous doublez votre vitesse dans un virage, la force qui vous pousse vers l'extérieur est multipliée par quatre. Quelques km/h de trop peuvent suffire à quitter la route."
+    },
+    {
+     "t": "p",
+     "x": "Elle augmente aussi quand le virage est serré et quand le véhicule est lourd. Un chargement haut, comme un coffre de toit plein, fait pencher davantage la voiture."
+    },
+    {
+     "t": "attention",
+     "x": "Couper un virage à gauche, c'est se retrouver nez à nez avec celui qui arrive. Dépasser est interdit dans un virage ou au sommet d'une côte sans visibilité suffisante, même avec une ligne discontinue."
+    },
+    {
+     "t": "h",
+     "x": "Les côtes"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**En montée** : rétrogradez avant que le moteur peine. Un dépassement y demande plus de distance, car la voiture accélère moins.",
+      "**Au sommet** : serrez à droite, levez le pied ; un véhicule arrêté ou lent peut se trouver juste derrière.",
+      "**À l'arrêt en côte** : laissez de l'espace devant, le véhicule qui précède peut reculer en démarrant."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Ce qui fait perdre l'adhérence"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Côté route",
+      "Côté véhicule"
+     ],
+     "lignes": [
+      [
+       "Eau, boue, feuilles mortes, gravillons",
+       "Pneus usés ou mal gonflés"
+      ],
+      [
+       "Marquages et pavés mouillés",
+       "Amortisseurs fatigués"
+      ],
+      [
+       "Neige, verglas, gazole répandu",
+       "Vitesse trop élevée, gestes brusques"
+      ]
+     ]
+    },
+    {
+     "t": "astuce",
+     "x": "Sur un ralentisseur, freinez **avant** puis relâchez : la suspension se détend et le choc est bien plus doux."
+    }
+   ],
+   "retenir": [
+    "Je ralentis avant le virage, pas dedans.",
+    "Vitesse doublée : force multipliée par 4.",
+    "Je ne coupe jamais un virage à gauche.",
+    "Pas de dépassement au sommet d'une côte ni dans un virage sans visibilité.",
+    "Pneus en bon état et gestes souples conservent l'adhérence."
+   ]
+  },
+  {
+   "id": "R-05",
+   "titre": "Tunnels, passages à niveau et travaux",
+   "min": 9,
+   "intro": "Trois lieux où l'erreur se paie cher : on n'y fait ni demi-tour, ni arrêt de confort, ni pari sur le temps restant.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Entrer dans un tunnel"
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "C111",
+      "C112",
+      "C8"
+     ],
+     "legende": "Entrée et sortie de tunnel, emplacement d'arrêt d'urgence"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Feux de croisement allumés, même si le tunnel est bien éclairé.",
+      "Lunettes de soleil retirées avant l'entrée.",
+      "Ni demi-tour, ni marche arrière, ni arrêt hors des emplacements prévus.",
+      "Grande distance de sécurité, y compris à l'arrêt dans un bouchon.",
+      "Radio sur la fréquence indiquée à l'entrée."
+     ]
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "R21-croix",
+      "R21-fleche",
+      "R21-oblique"
+     ],
+     "legende": "Au-dessus des voies : voie fermée, voie ouverte, voie à quitter"
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "tunnel",
+      "temps": "jour",
+      "voies": "double",
+      "maVoie": "gauche",
+      "axe": "discontinue",
+      "portique": [
+       "R21-fleche",
+       "R21-croix"
+      ],
+      "tableau": {
+       "vitesse": 70,
+       "voyants": [
+        "feux-croisement"
+       ]
+      }
+     },
+     "legende": "La voie de droite est fermée : on circule à gauche, sous la flèche verte."
+    },
+    {
+     "t": "h",
+     "x": "Panne ou incendie en tunnel"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Panne",
+      "Fumée ou incendie"
+     ],
+     "lignes": [
+      [
+       "Feux de détresse, sortir du tunnel si possible",
+       "S'arrêter en laissant un couloir aux secours, moteur coupé"
+      ],
+      [
+       "Sinon rejoindre un emplacement d'arrêt d'urgence",
+       "Laisser la clé dans la voiture"
+      ],
+      [
+       "Appeler depuis la borne : elle vous localise",
+       "Partir à pied vers l'issue de secours la plus proche"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "En cas d'incendie, la fumée tue avant les flammes. On abandonne la voiture et on quitte le tunnel tout de suite, sans repasser chercher ses affaires."
+    },
+    {
+     "t": "h",
+     "x": "Le passage à niveau"
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "A7",
+      "A8",
+      "J10",
+      "G1",
+      "R24"
+     ],
+     "legende": "Avec barrières, sans barrière automatique, balises d'approche, signal de position, feu clignotant"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Le train a **toujours** la priorité : il lui faut plusieurs centaines de mètres pour s'arrêter.",
+      "Feu rouge clignotant : arrêt immédiat, même si les barrières sont encore levées.",
+      "Un train peut en cacher un autre : attendez l'extinction du feu.",
+      "Ne vous engagez que si vous êtes sûr de ressortir de l'autre côté."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Bloqué sur les voies ?** Si la voiture roule encore, avancez et enfoncez la barrière : elle est conçue pour céder. Sinon, faites sortir tout le monde, éloignez-vous des rails et prévenez par le téléphone du passage à niveau."
+    },
+    {
+     "t": "h",
+     "x": "Les zones de travaux"
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "AK5",
+      "AK3",
+      "AK17",
+      "KD22"
+     ],
+     "legende": "La signalisation temporaire est sur fond jaune"
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "campagne",
+      "temps": "jour",
+      "voies": "simple",
+      "axe": "continue",
+      "travaux": true,
+      "panneaux": [
+       "AK5",
+       "B14:50"
+      ]
+     },
+     "legende": "Le chantier commence aux panneaux, pas aux premiers ouvriers."
+    },
+    {
+     "t": "astuce",
+     "x": "**Le jaune gagne** : quand un marquage ou un panneau temporaire contredit le permanent, suivez le temporaire. La limite reste valable même si le chantier paraît vide : une chaussée décapée ou une tranchée suffisent à créer le danger."
+    }
+   ],
+   "retenir": [
+    "Tunnel : feux de croisement, distance, pas de demi-tour.",
+    "Incendie : moteur coupé, clé laissée, issue de secours à pied.",
+    "Feu rouge clignotant au passage à niveau : arrêt, barrières levées ou non.",
+    "Je ne m'arrête jamais sur les rails.",
+    "En travaux, la signalisation jaune l'emporte."
+   ]
+  },
+  {
+   "id": "R-06",
+   "titre": "Reconnaître routes et zones",
+   "min": 8,
+   "intro": "Un seul panneau peut changer la vitesse, la place des piétons et les usagers admis. Savoir où l'on est, c'est savoir comment rouler.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "En agglomération"
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "EB10",
+      "EB20"
+     ],
+     "legende": "Entrée et sortie d'agglomération"
+    },
+    {
+     "t": "p",
+     "x": "Le panneau portant le nom de la commune fait commencer l'agglomération : **50 km/h** par défaut, sans autre panneau. Tout s'arrête au panneau barré de rouge. Certaines villes ont choisi 30 km/h ; à l'inverse, quelques grands axes montent à 70 km/h. Dans les deux cas, un panneau l'indique."
+    },
+    {
+     "t": "h",
+     "x": "Trois zones, trois ambiances"
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "B30",
+      "B52",
+      "B54"
+     ],
+     "legende": "Zone 30, zone de rencontre, aire piétonne"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Zone",
+      "Vitesse",
+      "Piétons"
+     ],
+     "lignes": [
+      [
+       "Zone 30",
+       "30 km/h",
+       "Trottoirs et passages, comme ailleurs"
+      ],
+      [
+       "Zone de rencontre",
+       "20 km/h",
+       "Prioritaires, autorisés sur la chaussée"
+      ],
+      [
+       "Aire piétonne",
+       "Allure du pas",
+       "Prioritaires ; véhicules admis seulement par exception"
+      ]
+     ]
+    },
+    {
+     "t": "astuce",
+     "x": "Plus la zone appartient aux piétons, plus le chiffre descend : **30, 20, au pas**. Sur les panneaux, regardez les personnages : aucun, plusieurs qui côtoient une voiture, ou un adulte et un enfant seuls."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "ville",
+      "temps": "jour",
+      "voies": "etroite",
+      "axe": "aucune",
+      "panneaux": [
+       "B52"
+      ],
+      "pietons": [
+       {
+        "qui": "adulte",
+        "ou": "traverse"
+       },
+       {
+        "qui": "poussette",
+        "ou": "trottoir"
+       }
+      ]
+     },
+     "legende": "Zone de rencontre : les piétons peuvent marcher sur la chaussée."
+    },
+    {
+     "t": "p",
+     "x": "Dans les zones 30 et de rencontre, un cycliste peut arriver en face de vous dans une rue à sens unique, sauf indication contraire. En zone de rencontre, on ne stationne que sur les places matérialisées."
+    },
+    {
+     "t": "h",
+     "x": "Autoroute et route à accès réglementé"
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "C207",
+      "C208",
+      "C107",
+      "C108"
+     ],
+     "legende": "Autoroute et sa fin, route à accès réglementé et sa fin"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Interdites aux piétons, cyclistes, trottinettes, cyclomoteurs et tracteurs.",
+      "Ni demi-tour, ni marche arrière, ni arrêt, sauf urgence.",
+      "Sur autoroute, voie la plus à gauche : 80 km/h minimum si la circulation est fluide et les conditions bonnes."
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "Le panneau bleu à voiture blanche ne fixe **aucune** vitesse. Sur une route à accès réglementé, la limite dépend de la chaussée : 110 avec un terre-plein central, 80 sur un simple double sens, sauf panneau contraire."
+    },
+    {
+     "t": "h",
+     "x": "Les zones à faibles émissions"
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "B56"
+     ],
+     "legende": "Entrée de zone à faibles émissions"
+    },
+    {
+     "t": "p",
+     "x": "Une ZFE limite l'accès de certains véhicules selon leur vignette Crit'Air. Les catégories, les jours et les horaires varient d'une ville à l'autre : renseignez-vous avant de partir."
+    }
+   ],
+   "retenir": [
+    "Le panneau de commune suffit à imposer 50 km/h.",
+    "Zone 30 : 30 ; rencontre : 20, piétons prioritaires ; aire piétonne : au pas.",
+    "Autoroute et accès réglementé : ni vélo, ni piéton, ni cyclomoteur, ni tracteur.",
+    "La vitesse dépend de la chaussée, pas du type de panneau bleu.",
+    "ZFE : règles locales à vérifier avant de partir."
+   ]
+  }
+ ],
+ "astuces": [
+  {
+   "id": "R-a01",
+   "genre": "memo",
+   "titre": "Vert ou bleu ?",
+   "x": "Voyant **vert** : feux de croisement, tout va bien. Voyant **bleu** : feux de route, vous pouvez éblouir quelqu'un. Bleu allumé et phares en face : on coupe."
+  },
+  {
+   "id": "R-a02",
+   "genre": "chiffre",
+   "titre": "Le trio des 50",
+   "x": "Dans le brouillard, moins de **50** m de visibilité : **50** km/h au maximum, partout. Un seul nombre à retenir pour les deux."
+  },
+  {
+   "id": "R-a03",
+   "genre": "piege",
+   "titre": "Pluie et feu arrière",
+   "x": "Le feu de brouillard arrière n'est **jamais** permis pour la pluie, même violente. Repère : l'avant accepte brouillard, neige et forte pluie ; l'arrière, seulement brouillard et neige."
+  },
+  {
+   "id": "R-a04",
+   "genre": "memo",
+   "titre": "Pluie : moins 20, moins 10, moins 10",
+   "x": "Sur sol mouillé, retirez **20** sur autoroute (130 à 110), **10** sur chaussées séparées (110 à 100) et **10** sur la portion à deux voies dans le même sens (90 à 80). À 80 et à 50, la limite ne bouge pas."
+  },
+  {
+   "id": "R-a05",
+   "genre": "memo",
+   "titre": "Zone hivernale ou rond bleu",
+   "x": "Panneau de zone hivernale : j'**ai** l'équipement. Rond bleu avec chaînes : je le **mets**."
+  },
+  {
+   "id": "R-a06",
+   "genre": "methode",
+   "titre": "Croisement en montagne",
+   "x": "Posez-vous deux questions. 1. Difficile seulement ? Le **descendant** s'arrête le premier. 2. Impossible sans reculer ? Le véhicule **seul** recule face à une remorque, le plus **léger** face au plus lourd, puis le descendant à catégorie égale."
+  },
+  {
+   "id": "R-a07",
+   "genre": "chiffre",
+   "titre": "Compter les barres du passage à niveau",
+   "x": "Chaque barre rouge vaut 50 m : **3** barres à 150 m, **2** à 100 m, **1** à 50 m."
+  },
+  {
+   "id": "R-a08",
+   "genre": "piege",
+   "titre": "Le bleu n'est pas une vitesse",
+   "x": "Le panneau de route à accès réglementé interdit certains usagers, il ne donne pas droit à 110 km/h. Cherchez le **terre-plein central** : avec, 110 ; sans, 80."
+  },
+  {
+   "id": "R-a09",
+   "genre": "memo",
+   "titre": "L'échelle 30, 20, pas",
+   "x": "Zone **30** : piétons sur les trottoirs. Zone de rencontre, **20** : piétons sur la chaussée. Aire piétonne : allure du **pas**, et seulement si vous êtes autorisé."
+  },
+  {
+   "id": "R-a10",
+   "genre": "methode",
+   "titre": "Virage : freiner, regarder, relancer",
+   "x": "Freinez **avant**, regardez la **sortie**, relancez quand la route **s'ouvre**. Si vous devez freiner au milieu, c'est que vous êtes entré trop vite."
+  }
+ ],
+ "cartes": [
+  {
+   "id": "R-c01",
+   "r": "Portée des feux de croisement et des feux de route ?",
+   "v": "Environ 30 m et 100 m."
+  },
+  {
+   "id": "R-c02",
+   "r": "Voyant bleu avec traits horizontaux ?",
+   "v": "Feux de route allumés : attention à ne pas éblouir."
+  },
+  {
+   "id": "R-c03",
+   "r": "Que faire si je suis ébloui la nuit ?",
+   "v": "Ralentir et regarder le bord droit de la chaussée."
+  },
+  {
+   "id": "R-c04",
+   "r": "Quand passer en feux de route pendant un dépassement de nuit ?",
+   "v": "En arrivant à la hauteur du véhicule dépassé."
+  },
+  {
+   "id": "R-c05",
+   "r": "Vitesse maximale si la visibilité est inférieure à 50 m ?",
+   "v": "50 km/h, sur toutes les routes."
+  },
+  {
+   "id": "R-c06",
+   "r": "Quand utiliser le feu de brouillard arrière ?",
+   "v": "Brouillard ou chute de neige. Jamais pour la pluie."
+  },
+  {
+   "id": "R-c07",
+   "r": "Effet du sol mouillé sur la distance de freinage ?",
+   "v": "Elle double environ."
+  },
+  {
+   "id": "R-c08",
+   "r": "Bon réflexe en cas d'aquaplanage ?",
+   "v": "Relâcher l'accélérateur, volant droit, sans freiner."
+  },
+  {
+   "id": "R-c09",
+   "r": "Période d'obligation des équipements hivernaux dans les zones signalées ?",
+   "v": "Du 1er novembre au 31 mars."
+  },
+  {
+   "id": "R-c10",
+   "r": "Croisement difficile en forte pente : qui s'arrête le premier ?",
+   "v": "Le véhicule qui descend."
+  },
+  {
+   "id": "R-c11",
+   "r": "Vitesse doublée dans un virage : effet sur la force centrifuge ?",
+   "v": "Elle est multipliée par 4."
+  },
+  {
+   "id": "R-c12",
+   "r": "Que m'impose un feu rouge clignotant au passage à niveau ?",
+   "v": "L'arrêt, même si les barrières sont levées."
+  },
+  {
+   "id": "R-c13",
+   "r": "Où peut-on s'arrêter dans un tunnel ?",
+   "v": "Uniquement en cas d'urgence, sur un emplacement prévu."
+  },
+  {
+   "id": "R-c14",
+   "r": "Marquage jaune et marquage blanc se contredisent : lequel suivre ?",
+   "v": "Le jaune : il est temporaire et l'emporte."
+  },
+  {
+   "id": "R-c15",
+   "r": "Zone de rencontre : vitesse et priorité ?",
+   "v": "20 km/h ; les piétons sont prioritaires, même sur la chaussée."
+  }
+ ],
+ "questions": [
+  {
+   "id": "R-001",
+   "lecon": "R-01",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "nuit",
+    "voies": "simple",
+    "axe": "discontinue",
+    "tableau": {
+     "vitesse": 70,
+     "voyants": [
+      "feux-croisement"
+     ]
+    }
+   },
+   "q": "La route n'est pas éclairée et je suis seul. Le plus adapté est de :",
+   "r": [
+    [
+     "rester en feux de croisement",
+     0
+    ],
+    [
+     "passer en feux de route",
+     1
+    ],
+    [
+     "ajouter le feu de brouillard arrière",
+     0
+    ]
+   ],
+   "exp": "Hors zone éclairée et sans personne à éblouir, les feux de route éclairent à 100 m environ, contre 30 m en croisement. Le feu de brouillard arrière est réservé au brouillard et à la neige."
+  },
+  {
+   "id": "R-002",
+   "lecon": "R-01",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "nuit",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "face-loin"
+     }
+    ],
+    "tableau": {
+     "vitesse": 70,
+     "voyants": [
+      "feux-route"
+     ]
+    }
+   },
+   "q": "Dans cette situation, je dois :",
+   "r": [
+    [
+     "repasser immédiatement en feux de croisement",
+     1
+    ],
+    [
+     "attendre que l'autre conducteur baisse ses feux",
+     0
+    ],
+    [
+     "passer en feux de position",
+     0
+    ]
+   ],
+   "exp": "Le voyant bleu indique que mes feux de route sont allumés : ils vont éblouir le conducteur d'en face. Je n'attends pas qu'il agisse le premier, et je garde un éclairage suffisant pour voir la route."
+  },
+  {
+   "id": "R-003",
+   "lecon": "R-01",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "nuit",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant"
+     }
+    ],
+    "tableau": {
+     "vitesse": 70,
+     "voyants": [
+      "feux-croisement"
+     ]
+    }
+   },
+   "q": "Je suis ce véhicule sans vouloir le dépasser. Je peux allumer mes feux de route :",
+   "r": [
+    [
+     "Oui",
+     0
+    ],
+    [
+     "Non",
+     1
+    ]
+   ],
+   "exp": "Mes feux de route éblouiraient son conducteur par les rétroviseurs. Tant que je le suis, je reste en feux de croisement."
+  },
+  {
+   "id": "R-004",
+   "lecon": "R-01",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "nuit",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "face"
+     }
+    ],
+    "tableau": {
+     "vitesse": 60,
+     "voyants": [
+      "feux-croisement"
+     ]
+    }
+   },
+   "q": "Le conducteur d'en face m'éblouit :",
+   "r": [
+    [
+     "je lui réponds avec mes feux de route",
+     0
+    ],
+    [
+     "je ralentis",
+     1
+    ],
+    [
+     "je fixe ses phares pour ne pas le perdre de vue",
+     0
+    ],
+    [
+     "je dirige mon regard vers le bord droit de la route",
+     1
+    ]
+   ],
+   "exp": "Je réduis mon allure, car je roule en partie sans voir, et je me guide sur le bord droit. Répondre par mes feux de route créerait deux conducteurs éblouis, et fixer les phares prolonge l'éblouissement."
+  },
+  {
+   "id": "R-005",
+   "lecon": "R-01",
+   "diff": 3,
+   "visuel": {
+    "v": "icone",
+    "code": "phares"
+   },
+   "q": "De nuit, sur sol sec, je roule en feux de croisement. Je peux m'arrêter dans la zone que j'éclaire si je roule à :",
+   "r": [
+    [
+     "90 km/h",
+     0
+    ],
+    [
+     "70 km/h",
+     0
+    ],
+    [
+     "50 km/h",
+     1
+    ]
+   ],
+   "exp": "Les feux de croisement portent à 30 m environ. À 50 km/h, il faut 25 m pour s'arrêter ; à 70 km/h, il en faut près de 50 et à 90 km/h plus de 80."
+  },
+  {
+   "id": "R-006",
+   "lecon": "R-01",
+   "diff": 3,
+   "visuel": {
+    "v": "dessus",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 25,
+      "couleur": "bleu",
+      "cligno": "g"
+     },
+     {
+      "id": "A",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 62,
+      "couleur": "gris"
+     }
+    ]
+   },
+   "q": "De nuit, sur cette route non éclairée, je dépasse la voiture A. Personne n'arrive en face. Je passe en feux de route :",
+   "r": [
+    [
+     "avant de me déporter",
+     0
+    ],
+    [
+     "quand j'arrive à sa hauteur",
+     1
+    ],
+    [
+     "seulement une fois rabattu à droite",
+     0
+    ]
+   ],
+   "exp": "Derrière A, mes feux de route éblouiraient son conducteur. Dès que je suis à sa hauteur, je peux les allumer pour mieux éclairer la route devant moi, sans attendre d'être rabattu."
+  },
+  {
+   "id": "R-007",
+   "lecon": "R-01",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "triangle-gilet"
+   },
+   "q": "De nuit, hors agglomération, un piéton marche au bord de la route.",
+   "g": [
+    "Habillé en sombre, je le vois à :",
+    "Avec un gilet rétroréfléchissant, je le vois à :"
+   ],
+   "r": [
+    [
+     "30 m environ",
+     1
+    ],
+    [
+     "150 m environ",
+     0
+    ],
+    [
+     "50 m environ",
+     0
+    ],
+    [
+     "150 m environ",
+     1
+    ]
+   ],
+   "exp": "Un piéton en vêtements sombres n'apparaît qu'à une trentaine de mètres. Le gilet rétroréfléchissant renvoie la lumière des phares vers le conducteur : il se remarque cinq fois plus loin."
+  },
+  {
+   "id": "R-008",
+   "lecon": "R-01",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "nuit",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "gare-droite"
+     }
+    ]
+   },
+   "q": "Je circule de nuit dans cette rue bien éclairée. J'allume :",
+   "r": [
+    [
+     "les feux de croisement",
+     1
+    ],
+    [
+     "les feux de route",
+     0
+    ],
+    [
+     "rien, l'éclairage public suffit",
+     0
+    ]
+   ],
+   "exp": "Même sous les lampadaires, mes feux de croisement me rendent visible, notamment pour les piétons et les cyclistes. Les feux de route sont interdits là où l'éclairage continu suffit pour voir."
+  },
+  {
+   "id": "R-009",
+   "lecon": "R-02",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "autoroute",
+    "temps": "pluie",
+    "voies": "triple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant-loin"
+     }
+    ]
+   },
+   "q": "Aucune limitation n'est affichée et je ne suis pas en permis probatoire. Ma vitesse maximale est de :",
+   "r": [
+    [
+     "130 km/h",
+     0
+    ],
+    [
+     "100 km/h",
+     0
+    ],
+    [
+     "110 km/h",
+     1
+    ]
+   ],
+   "exp": "Par temps de pluie, la limite sur autoroute passe de 130 à 110 km/h. 100 km/h, c'est la limite par temps de pluie sur une route à deux chaussées séparées qui n'est pas une autoroute."
+  },
+  {
+   "id": "R-010",
+   "lecon": "R-02",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "pluie",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "face-loin"
+     }
+    ]
+   },
+   "q": "Il fait jour et il pleut très fort. Je peux allumer :",
+   "r": [
+    [
+     "les feux de croisement",
+     1
+    ],
+    [
+     "le feu de brouillard arrière",
+     0
+    ],
+    [
+     "les feux de brouillard avant",
+     1
+    ],
+    [
+     "les feux de position seuls, cela suffit",
+     0
+    ]
+   ],
+   "exp": "Sous une forte pluie, les feux de croisement sont nécessaires et les feux de brouillard avant peuvent les compléter. Le feu de brouillard arrière est interdit sous la pluie : il éblouit ceux qui suivent."
+  },
+  {
+   "id": "R-011",
+   "lecon": "R-02",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "pluie",
+    "voies": "simple",
+    "axe": "discontinue",
+    "tableau": {
+     "vitesse": 80
+    }
+   },
+   "q": "En traversant une flaque étendue, ma direction devient soudain très légère. Je :",
+   "r": [
+    [
+     "freine énergiquement",
+     0
+    ],
+    [
+     "relâche l'accélérateur en gardant le volant droit",
+     1
+    ],
+    [
+     "accélère pour sortir de l'eau plus vite",
+     0
+    ]
+   ],
+   "exp": "Les pneus flottent sur l'eau : c'est l'aquaplanage. Freiner ou braquer ne sert à rien tant qu'ils ne touchent plus le sol, et ferait partir la voiture au moment où ils raccrochent."
+  },
+  {
+   "id": "R-012",
+   "lecon": "R-02",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "autoroute",
+    "temps": "brouillard",
+    "voies": "double",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant-loin"
+     }
+    ]
+   },
+   "q": "La visibilité est inférieure à 50 m. Je roule au maximum à :",
+   "r": [
+    [
+     "50 km/h",
+     1
+    ],
+    [
+     "80 km/h",
+     0
+    ],
+    [
+     "110 km/h",
+     0
+    ]
+   ],
+   "exp": "En dessous de 50 m de visibilité, la limite est de 50 km/h sur toutes les routes, y compris l'autoroute. 110 km/h est la limite par temps de pluie avec une visibilité normale."
+  },
+  {
+   "id": "R-013",
+   "lecon": "R-02",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "brouillard",
+    "voies": "simple",
+    "axe": "discontinue"
+   },
+   "q": "Je roule de jour dans ce brouillard épais. Pour être vu et mieux voir, j'allume :",
+   "r": [
+    [
+     "les feux de route",
+     0
+    ],
+    [
+     "le feu de brouillard arrière",
+     1
+    ],
+    [
+     "les feux de croisement",
+     1
+    ],
+    [
+     "les feux de brouillard avant",
+     1
+    ]
+   ],
+   "exp": "Croisement, brouillard avant et brouillard arrière conviennent tous dans un brouillard épais. Les feux de route sont à éviter : leur lumière se reflète sur les gouttelettes et masque la route."
+  },
+  {
+   "id": "R-014",
+   "lecon": "R-02",
+   "diff": 2,
+   "visuel": null,
+   "q": "Le risque d'aquaplanage augmente :",
+   "r": [
+    [
+     "avec la vitesse",
+     1
+    ],
+    [
+     "avec des pneus usés",
+     1
+    ],
+    [
+     "quand je ralentis",
+     0
+    ],
+    [
+     "avec des pneus sous-gonflés",
+     1
+    ]
+   ],
+   "exp": "Plus je roule vite, moins le pneu a le temps de chasser l'eau. Des sculptures usées ou une pression trop basse aggravent le phénomène, alors que ralentir le réduit."
+  },
+  {
+   "id": "R-015",
+   "lecon": "R-02",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "pluie",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant"
+     }
+    ]
+   },
+   "q": "Il commence à pleuvoir après trois semaines sans une goutte. En ce début de pluie, la chaussée est :",
+   "r": [
+    [
+     "encore presque aussi adhérente que sèche",
+     0
+    ],
+    [
+     "particulièrement glissante",
+     1
+    ]
+   ],
+   "exp": "Les premières gouttes se mélangent à la poussière, à la gomme et aux résidus gras et forment une pellicule très glissante. Une pluie durable finit par laver en partie la chaussée."
+  },
+  {
+   "id": "R-016",
+   "lecon": "R-02",
+   "diff": 3,
+   "visuel": {
+    "v": "dessus",
+    "voies": "double",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": 2,
+      "pos": 52,
+      "couleur": "bleu"
+     },
+     {
+      "id": "A",
+      "t": "camion",
+      "voie": 1,
+      "pos": 50,
+      "couleur": "blanc"
+     }
+    ]
+   },
+   "q": "Un vent fort souffle de la droite, du bas de l'image vers le haut. Quand j'aurai fini de dépasser le camion A, ma voiture risque d'être :",
+   "r": [
+    [
+     "poussée vers la droite",
+     0
+    ],
+    [
+     "freinée, sans changer de trajectoire",
+     0
+    ],
+    [
+     "poussée vers la gauche",
+     1
+    ]
+   ],
+   "exp": "Le camion me sert d'abri. En le quittant, je reçois d'un coup le vent qui vient de la droite et me pousse vers la gauche : je tiens le volant à deux mains et je me prépare à corriger en douceur."
+  },
+  {
+   "id": "R-017",
+   "lecon": "R-03",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "B58"
+    ]
+   },
+   "q": "Nous sommes en janvier. Pour entrer dans cette zone en voiture, je suis en règle si j'ai :",
+   "r": [
+    [
+     "deux pneus hiver à l'avant, le reste en pneus été",
+     0
+    ],
+    [
+     "quatre pneus hiver marqués 3PMSF",
+     1
+    ],
+    [
+     "des chaînes ou des chaussettes à neige pour deux roues motrices dans le coffre",
+     1
+    ],
+    [
+     "quatre pneus été avec plus de 1,6 mm de sculpture",
+     0
+    ]
+   ],
+   "exp": "Du 1er novembre au 31 mars, il faut soit quatre pneus hiver marqués 3PMSF, soit un dispositif amovible pour au moins deux roues motrices. Deux pneus hiver seuls ou des pneus été ne suffisent pas."
+  },
+  {
+   "id": "R-018",
+   "lecon": "R-03",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "lieu": "montagne",
+    "temps": "neige",
+    "voies": "simple",
+    "axe": "aucune",
+    "panneaux": [
+     "B26"
+    ]
+   },
+   "q": "Ma voiture a quatre pneus hiver et je n'ai pas encore posé les chaînes. À partir d'ici, je :",
+   "r": [
+    [
+     "peux continuer ainsi",
+     0
+    ],
+    [
+     "dois les monter sur au moins deux roues motrices",
+     1
+    ],
+    [
+     "dois les garder prêtes dans le coffre",
+     0
+    ]
+   ],
+   "exp": "Ce panneau rond bleu oblige à rouler avec des chaînes montées sur au moins deux roues motrices. Les pneus hiver ne suffiraient qu'avec un panonceau « pneus neige admis », absent ici."
+  },
+  {
+   "id": "R-019",
+   "lecon": "R-03",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "montagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "continue",
+    "virage": "droite",
+    "panneaux": [
+     "A16"
+    ]
+   },
+   "q": "Pour aborder cette longue descente, je :",
+   "r": [
+    [
+     "choisis un rapport inférieur",
+     1
+    ],
+    [
+     "passe au point mort pour économiser du carburant",
+     0
+    ],
+    [
+     "utilise le frein moteur",
+     1
+    ],
+    [
+     "garde le pied appuyé sur le frein du début à la fin",
+     0
+    ]
+   ],
+   "exp": "Un rapport inférieur fait travailler le frein moteur et ménage les freins, qui perdent leur efficacité en surchauffant. Au point mort, la voiture prend de la vitesse sans aucune retenue."
+  },
+  {
+   "id": "R-020",
+   "lecon": "R-03",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "montagne",
+    "temps": "jour",
+    "voies": "etroite",
+    "axe": "aucune",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "face"
+     }
+    ]
+   },
+   "q": "Je descends cette route étroite en forte pente et la voiture d'en face monte. Le croisement est difficile. Qui doit s'arrêter le premier ?",
+   "r": [
+    [
+     "Moi",
+     1
+    ],
+    [
+     "L'autre conducteur",
+     0
+    ]
+   ],
+   "exp": "Sur une route en forte pente, si le croisement est difficile, c'est le véhicule qui descend qui s'arrête le premier. Celui qui monte aurait plus de mal à repartir."
+  },
+  {
+   "id": "R-021",
+   "lecon": "R-03",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "lieu": "montagne",
+    "temps": "jour",
+    "voies": "etroite",
+    "axe": "aucune",
+    "vehicules": [
+     {
+      "t": "camion",
+      "ou": "face"
+     }
+    ]
+   },
+   "q": "Je monte cette route en voiture, sans remorque. Ce camion descend et nous ne pouvons pas nous croiser sans que l'un des deux recule. Qui doit reculer ?",
+   "r": [
+    [
+     "Le camion, car il descend",
+     0
+    ],
+    [
+     "Moi, car ma voiture est plus légère",
+     1
+    ]
+   ],
+   "exp": "Quand une marche arrière est indispensable, le véhicule le plus léger recule face au plus lourd, quel que soit le sens de la pente. Le critère de la descente ne sert qu'entre véhicules de même catégorie."
+  },
+  {
+   "id": "R-022",
+   "lecon": "R-03",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "neige",
+    "voies": "simple",
+    "axe": "aucune",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant-loin"
+     }
+    ]
+   },
+   "q": "Sur cette route, je :",
+   "r": [
+    [
+     "augmente nettement ma distance de sécurité",
+     1
+    ],
+    [
+     "démarre en accélérant fort pour ne pas patiner",
+     0
+    ],
+    [
+     "freine tôt et en douceur",
+     1
+    ],
+    [
+     "donne des coups de volant rapides pour garder la trajectoire",
+     0
+    ]
+   ],
+   "exp": "Sur la neige, l'adhérence est faible : je garde une grande distance et j'agis en douceur sur chaque commande. Une accélération franche ou un volant brusque font patiner ou déraper."
+  },
+  {
+   "id": "R-023",
+   "lecon": "R-03",
+   "diff": 2,
+   "visuel": null,
+   "q": "Par temps froid, le verglas apparaît en priorité :",
+   "r": [
+    [
+     "sur les ponts",
+     1
+    ],
+    [
+     "dans les sous-bois et les zones d'ombre",
+     1
+    ],
+    [
+     "sur les portions exposées au soleil de midi",
+     0
+    ]
+   ],
+   "exp": "L'air froid passe aussi sous le tablier des ponts, et l'ombre conserve l'humidité gelée. Les portions ensoleillées dégèlent les premières, d'où la surprise en passant de l'une à l'autre."
+  },
+  {
+   "id": "R-024",
+   "lecon": "R-03",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "neige",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "camion",
+      "ou": "devant",
+      "feux": "gyrophare",
+      "couleur": "jaune"
+     }
+    ],
+    "tableau": {
+     "vitesse": 35
+    }
+   },
+   "q": "Cet engin est en train de déneiger la route. Je peux le dépasser :",
+   "r": [
+    [
+     "Oui, s'il n'y a personne en face",
+     0
+    ],
+    [
+     "Non",
+     1
+    ]
+   ],
+   "exp": "Il est interdit de dépasser un engin de service hivernal en action sur une chaussée enneigée ou verglacée. Devant lui, la route n'est pas traitée : je reste derrière, à bonne distance."
+  },
+  {
+   "id": "R-025",
+   "lecon": "R-03",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "C26a"
+    ]
+   },
+   "q": "Dans une longue descente, cette voie est destinée :",
+   "r": [
+    [
+     "aux conducteurs qui veulent faire une pause",
+     0
+    ],
+    [
+     "à la pose des chaînes",
+     0
+    ],
+    [
+     "aux véhicules dont les freins ne répondent plus",
+     1
+    ],
+    [
+     "aux véhicules lents qui se laissent dépasser",
+     0
+    ]
+   ],
+   "exp": "C'est une voie de détresse : son revêtement meuble arrête un véhicule qui n'a plus de freins. Je n'y stationne jamais, car je bloquerais la seule issue d'un camion en perdition."
+  },
+  {
+   "id": "R-026",
+   "lecon": "R-04",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "continue",
+    "virage": "droite",
+    "panneaux": [
+     "A1a"
+    ],
+    "tableau": {
+     "vitesse": 80
+    }
+   },
+   "q": "Pour négocier ce virage, je ralentis surtout :",
+   "r": [
+    [
+     "avant d'y entrer",
+     1
+    ],
+    [
+     "au milieu de la courbe",
+     0
+    ],
+    [
+     "en sortie de courbe",
+     0
+    ]
+   ],
+   "exp": "Je freine en ligne droite, quand les pneus ont toute leur adhérence. Freiner dans la courbe leur demande de tourner et de ralentir à la fois, ce qui peut faire déraper la voiture."
+  },
+  {
+   "id": "R-027",
+   "lecon": "R-04",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "continue",
+    "virage": "gauche"
+   },
+   "q": "Si je prends ce virage deux fois plus vite, la force qui me pousse vers l'extérieur est :",
+   "r": [
+    [
+     "la même",
+     0
+    ],
+    [
+     "multipliée par 2",
+     0
+    ],
+    [
+     "multipliée par 4",
+     1
+    ]
+   ],
+   "exp": "Cette force varie avec le carré de la vitesse : deux fois plus vite, quatre fois plus de force. C'est pourquoi un petit excès de vitesse suffit parfois à sortir de la route."
+  },
+  {
+   "id": "R-028",
+   "lecon": "R-04",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "tracteur",
+      "ou": "devant"
+     }
+    ],
+    "tableau": {
+     "vitesse": 30
+    }
+   },
+   "q": "J'arrive au sommet d'une côte et je ne vois pas ce qu'il y a derrière. Je peux dépasser ce tracteur :",
+   "r": [
+    [
+     "Oui, la ligne est discontinue",
+     0
+    ],
+    [
+     "Oui, si je klaxonne avant",
+     0
+    ],
+    [
+     "Non",
+     1
+    ]
+   ],
+   "exp": "Sur une route à double sens, dépasser au sommet d'une côte sans visibilité est interdit, quelle que soit la ligne. La ligne discontinue autorise à la franchir, elle ne garantit pas que la voie est libre."
+  },
+  {
+   "id": "R-029",
+   "lecon": "R-04",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "C30"
+    ]
+   },
+   "q": "Ce panneau m'annonce :",
+   "r": [
+    [
+     "la fin de la voie de droite",
+     0
+    ],
+    [
+     "une portion aménagée pour faciliter les dépassements",
+     1
+    ],
+    [
+     "une route à trois voies réservée aux poids lourds",
+     0
+    ]
+   ],
+   "exp": "C'est un créneau de dépassement : une voie de plus dans mon sens pour doubler les véhicules lents, souvent en montée. Je l'attends au lieu de prendre des risques, et je me rabats avant qu'il se termine."
+  },
+  {
+   "id": "R-030",
+   "lecon": "R-04",
+   "diff": 1,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "A4"
+    ]
+   },
+   "q": "L'adhérence de mes pneus diminue avec :",
+   "r": [
+    [
+     "des feuilles mortes mouillées",
+     1
+    ],
+    [
+     "un marquage au sol humide",
+     1
+    ],
+    [
+     "des pneus usés",
+     1
+    ],
+    [
+     "une chaussée sèche et propre",
+     0
+    ]
+   ],
+   "exp": "Feuilles, peinture routière humide et pneus usés réduisent tous l'accroche entre le pneu et la route. Une chaussée sèche et propre offre au contraire la meilleure adhérence."
+  },
+  {
+   "id": "R-031",
+   "lecon": "R-04",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "montagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "continue",
+    "virage": "gauche"
+   },
+   "q": "Je ne vois pas la sortie de ce virage. Je :",
+   "r": [
+    [
+     "me rapproche de la ligne centrale pour mieux voir",
+     0
+    ],
+    [
+     "reste sur la partie droite de ma voie",
+     1
+    ],
+    [
+     "coupe la trajectoire pour moins sentir la force du virage",
+     0
+    ]
+   ],
+   "exp": "Un véhicule peut arriver en face, éventuellement en débordant de sa voie : je garde une marge à droite. Couper le virage ou serrer la ligne centrale m'expose à un choc frontal."
+  },
+  {
+   "id": "R-032",
+   "lecon": "R-04",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "panneaux": [
+     "A2b",
+     "B14:30"
+    ],
+    "tableau": {
+     "vitesse": 45
+    }
+   },
+   "q": "Pour franchir le ralentisseur, je :",
+   "r": [
+    [
+     "freine jusque sur la bosse",
+     0
+    ],
+    [
+     "ralentis avant, puis je relâche le frein pour passer",
+     1
+    ],
+    [
+     "accélère légèrement pour alléger l'avant",
+     0
+    ]
+   ],
+   "exp": "Je ramène ma vitesse à 30 km/h ou moins avant l'obstacle, puis je relâche le frein pour que la suspension absorbe la bosse. Freiner dessus écrase l'avant et augmente le choc."
+  },
+  {
+   "id": "R-033",
+   "lecon": "R-04",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "montagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "continue",
+    "vehicules": [
+     {
+      "t": "camion",
+      "ou": "devant",
+      "feux": "stop"
+     }
+    ],
+    "tableau": {
+     "vitesse": 0
+    }
+   },
+   "q": "Je suis à l'arrêt en montée derrière ce camion. Je laisse un espace plus grand que d'habitude, car :",
+   "r": [
+    [
+     "il peut reculer un peu en démarrant",
+     1
+    ],
+    [
+     "le Code impose 50 m entre deux véhicules arrêtés",
+     0
+    ],
+    [
+     "ses gaz d'échappement brouillent mes rétroviseurs",
+     0
+    ]
+   ],
+   "exp": "En côte, un véhicule lourd peut reculer légèrement au démarrage, et je dois aussi pouvoir me dégager s'il tombe en panne. Aucune distance de 50 m n'est imposée entre véhicules à l'arrêt."
+  },
+  {
+   "id": "R-034",
+   "lecon": "R-05",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "C111"
+    ]
+   },
+   "q": "À partir de ce panneau :",
+   "r": [
+    [
+     "je roule à 50 km/h au maximum",
+     0
+    ],
+    [
+     "j'allume mes feux de croisement",
+     1
+    ],
+    [
+     "je ne fais pas demi-tour",
+     1
+    ],
+    [
+     "je ne m'arrête que sur un emplacement prévu, en cas d'urgence",
+     1
+    ]
+   ],
+   "exp": "Ce panneau d'entrée de tunnel impose les feux de croisement et interdit le demi-tour ainsi que l'arrêt hors des emplacements d'urgence. Il ne fixe pas de vitesse : c'est un panneau de limitation qui le fait."
+  },
+  {
+   "id": "R-035",
+   "lecon": "R-05",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "tunnel",
+    "temps": "jour",
+    "voies": "double",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant",
+      "feux": "detresse"
+     },
+     {
+      "t": "camion",
+      "ou": "devant-loin",
+      "feux": "detresse"
+     }
+    ]
+   },
+   "q": "La circulation est bloquée et une fumée épaisse arrive vers nous. Je :",
+   "r": [
+    [
+     "coupe le moteur et laisse la clé dans la voiture",
+     1
+    ],
+    [
+     "fais demi-tour pour ressortir",
+     0
+    ],
+    [
+     "reste à l'abri, vitres fermées",
+     0
+    ],
+    [
+     "rejoins à pied l'issue de secours la plus proche",
+     1
+    ]
+   ],
+   "exp": "La fumée asphyxie en quelques minutes : je quitte la voiture et je sors par une issue de secours. La clé laissée à bord permet aux secours de déplacer le véhicule ; un demi-tour bloquerait leur passage."
+  },
+  {
+   "id": "R-036",
+   "lecon": "R-05",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "continue",
+    "feu": "rouge-clignotant",
+    "tableau": {
+     "vitesse": 40
+    }
+   },
+   "q": "Les barrières du passage à niveau sont encore levées. Je :",
+   "r": [
+    [
+     "passe rapidement avant qu'elles descendent",
+     0
+    ],
+    [
+     "m'arrête",
+     1
+    ],
+    [
+     "ralentis et passe si je ne vois pas de train",
+     0
+    ]
+   ],
+   "exp": "Le feu rouge clignotant impose l'arrêt absolu, quelle que soit la position des barrières : un train approche. S'engager, c'est risquer de se retrouver enfermé sur les voies."
+  },
+  {
+   "id": "R-037",
+   "lecon": "R-05",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "continue",
+    "panneaux": [
+     "G1"
+    ],
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant-loin",
+      "feux": "stop"
+     }
+    ]
+   },
+   "q": "La file est arrêtée juste après les voies et il n'y a pas la place pour ma voiture de l'autre côté. Je :",
+   "r": [
+    [
+     "avance sur les voies en gardant mes distances",
+     0
+    ],
+    [
+     "me place à cheval sur le premier rail",
+     0
+    ],
+    [
+     "attends avant le passage à niveau",
+     1
+    ]
+   ],
+   "exp": "Je ne m'engage que si je suis certain de pouvoir dégager les voies. Arrêté sur les rails, même un instant, je n'aurais aucune échappatoire à l'arrivée d'un train."
+  },
+  {
+   "id": "R-038",
+   "lecon": "R-05",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "J10"
+    ]
+   },
+   "q": "Cette balise à trois bandes rouges se trouve avant un passage à niveau. Il est à :",
+   "r": [
+    [
+     "150 m environ",
+     1
+    ],
+    [
+     "50 m environ",
+     0
+    ],
+    [
+     "300 m environ",
+     0
+    ]
+   ],
+   "exp": "Chaque bande vaut 50 m environ : trois bandes à 150 m, deux à 100 m, une à 50 m. Ce compte à rebours m'aide à ralentir progressivement."
+  },
+  {
+   "id": "R-039",
+   "lecon": "R-05",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "passage-niveau"
+   },
+   "q": "Ma voiture est en panne sur les voies et ne peut plus bouger. En premier, je :",
+   "r": [
+    [
+     "pose le triangle à 30 m",
+     0
+    ],
+    [
+     "fais descendre tout le monde et nous nous éloignons des rails",
+     1
+    ],
+    [
+     "cherche l'origine de la panne sous le capot",
+     0
+    ]
+   ],
+   "exp": "La vie des occupants passe avant la voiture : un train ne peut ni l'éviter ni s'arrêter à temps. Une fois à l'abri, j'utilise le téléphone du passage à niveau pour donner l'alerte."
+  },
+  {
+   "id": "R-040",
+   "lecon": "R-05",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "autoroute",
+    "temps": "jour",
+    "voies": "double",
+    "axe": "discontinue",
+    "travaux": true,
+    "panneaux": [
+     "AK5",
+     "B14:90"
+    ]
+   },
+   "q": "C'est dimanche et aucun ouvrier n'est présent.",
+   "g": [
+    "Je roule au maximum à :",
+    "En effet :"
+   ],
+   "r": [
+    [
+     "130 km/h",
+     0
+    ],
+    [
+     "90 km/h",
+     1
+    ],
+    [
+     "le chantier peut présenter des dangers même vide",
+     1
+    ],
+    [
+     "la limite n'est valable que pendant les heures de travail",
+     0
+    ]
+   ],
+   "exp": "La limitation affichée s'applique de jour comme de nuit, tant qu'elle est en place. Chaussée rétrécie, dénivelés et engins garés restent dangereux même sans ouvriers."
+  },
+  {
+   "id": "R-041",
+   "lecon": "R-05",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "tunnel",
+    "temps": "jour",
+    "voies": "double",
+    "maVoie": "droite",
+    "axe": "discontinue",
+    "portique": [
+     "R21-fleche",
+     "R21-croix"
+    ],
+    "retro": "vide"
+   },
+   "q": "Dans cette situation, je :",
+   "r": [
+    [
+     "m'arrête sous la croix rouge et j'attends",
+     0
+    ],
+    [
+     "continue en allumant mes feux de détresse",
+     0
+    ],
+    [
+     "passe sur la voie de gauche",
+     1
+    ]
+   ],
+   "exp": "La croix rouge interdit la voie de droite, la flèche verte ouvre celle de gauche : je change de voie après contrôle. M'arrêter dans le tunnel ou rester sur une voie fermée créerait un danger."
+  },
+  {
+   "id": "R-042",
+   "lecon": "R-06",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "aucune",
+    "panneaux": [
+     "B30"
+    ]
+   },
+   "q": "J'entre dans cette zone.",
+   "g": [
+    "Je roule au maximum à :",
+    "Dans une rue à sens unique de la zone, un cycliste peut arriver en face :"
+   ],
+   "r": [
+    [
+     "30 km/h",
+     1
+    ],
+    [
+     "20 km/h",
+     0
+    ],
+    [
+     "Oui, sauf indication contraire",
+     1
+    ],
+    [
+     "Non, jamais",
+     0
+    ]
+   ],
+   "exp": "Le panneau limite toute la zone à 30 km/h ; 20 km/h correspond à la zone de rencontre. Dans les zones 30, les rues à sens unique sont ouvertes aux cyclistes dans les deux sens, sauf panneau contraire."
+  },
+  {
+   "id": "R-043",
+   "lecon": "R-06",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "etroite",
+    "axe": "aucune",
+    "panneaux": [
+     "B52"
+    ],
+    "pietons": [
+     {
+      "qui": "poussette",
+      "ou": "trottoir"
+     }
+    ]
+   },
+   "q": "Dans cette zone :",
+   "r": [
+    [
+     "je roule à 20 km/h au maximum",
+     1
+    ],
+    [
+     "les piétons doivent rester sur le trottoir",
+     0
+    ],
+    [
+     "je peux stationner partout si je ne gêne pas",
+     0
+    ],
+    [
+     "les piétons sont prioritaires sur moi",
+     1
+    ]
+   ],
+   "exp": "En zone de rencontre, la vitesse est limitée à 20 km/h et les piétons, prioritaires, peuvent marcher sur la chaussée. Je ne stationne que sur les emplacements prévus."
+  },
+  {
+   "id": "R-044",
+   "lecon": "R-06",
+   "diff": 1,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "B54"
+    ]
+   },
+   "q": "Je cherche un raccourci et je n'ai aucune autorisation particulière. Je peux traverser cette zone en voiture à l'allure du pas :",
+   "r": [
+    [
+     "Oui",
+     0
+    ],
+    [
+     "Non",
+     1
+    ]
+   ],
+   "exp": "Ce panneau marque une aire piétonne : seuls certains véhicules autorisés, comme ceux des riverains ou des livreurs selon les règles locales, y entrent, au pas. Rouler lentement ne donne pas le droit d'y passer."
+  },
+  {
+   "id": "R-045",
+   "lecon": "R-06",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "double",
+    "axe": "discontinue",
+    "panneaux": [
+     "C107"
+    ]
+   },
+   "q": "Sur cette route, la circulation est interdite :",
+   "r": [
+    [
+     "aux poids lourds",
+     0
+    ],
+    [
+     "aux piétons",
+     1
+    ],
+    [
+     "aux motos",
+     0
+    ],
+    [
+     "aux cyclistes",
+     1
+    ]
+   ],
+   "exp": "Une route à accès réglementé exclut les piétons, les cyclistes, les cyclomoteurs et les tracteurs, comme l'autoroute. Les motos et les poids lourds y circulent normalement."
+  },
+  {
+   "id": "R-046",
+   "lecon": "R-06",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "lieu": "autoroute",
+    "temps": "jour",
+    "voies": "triple",
+    "maVoie": "gauche",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant-loin"
+     },
+     {
+      "t": "camion",
+      "ou": "droite"
+     }
+    ],
+    "tableau": {
+     "vitesse": 110
+    }
+   },
+   "q": "La circulation est fluide et le temps est sec. Sur la voie où je me trouve, je ne dois pas rouler à moins de :",
+   "r": [
+    [
+     "60 km/h",
+     0
+    ],
+    [
+     "80 km/h",
+     1
+    ],
+    [
+     "110 km/h",
+     0
+    ]
+   ],
+   "exp": "Sur la voie la plus à gauche d'une autoroute, la vitesse minimale est de 80 km/h quand la circulation est fluide et que l'adhérence et la visibilité sont bonnes. Elle évite les écarts de vitesse dangereux."
+  },
+  {
+   "id": "R-047",
+   "lecon": "R-06",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "panneaux": [
+     "EB10:Valbrune"
+    ],
+    "tableau": {
+     "vitesse": 80
+    }
+   },
+   "q": "Aucun autre panneau n'est visible.",
+   "g": [
+    "La vitesse maximale devient :",
+    "Cette limite s'applique :"
+   ],
+   "r": [
+    [
+     "70 km/h",
+     0
+    ],
+    [
+     "50 km/h",
+     1
+    ],
+    [
+     "à la hauteur du panneau",
+     1
+    ],
+    [
+     "aux premières maisons",
+     0
+    ]
+   ],
+   "exp": "L'entrée d'agglomération suffit à imposer 50 km/h, dès le panneau, même si les premières maisons sont plus loin. Je ralentis donc avant de l'atteindre."
+  },
+  {
+   "id": "R-048",
+   "lecon": "R-06",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "B56"
+    ]
+   },
+   "q": "Ce panneau signale l'entrée d'une zone :",
+   "r": [
+    [
+     "réservée aux véhicules électriques",
+     0
+    ],
+    [
+     "interdite à tous les véhicules à moteur",
+     0
+    ],
+    [
+     "dont l'accès dépend de la vignette Crit'Air",
+     1
+    ]
+   ],
+   "exp": "C'est une zone à faibles émissions : l'accès y est limité pour les véhicules les plus polluants, selon leur vignette. Les règles précises sont fixées localement et je les vérifie avant de partir."
+  },
+  {
+   "id": "R-049",
+   "lecon": "R-06",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "trois",
+    "maVoie": "droite",
+    "axe": "continue"
+   },
+   "q": "J'ai mon permis depuis dix ans, la route est sèche et aucune limitation n'est affichée. Sur cette portion, ma vitesse maximale est de :",
+   "r": [
+    [
+     "80 km/h",
+     0
+    ],
+    [
+     "90 km/h",
+     1
+    ],
+    [
+     "110 km/h",
+     0
+    ]
+   ],
+   "exp": "Deux voies sont affectées à mon sens, sans séparateur central : la limite y est de 90 km/h. Le sens inverse, qui n'a qu'une voie, reste à 80 km/h. Il faudrait un terre-plein central pour rouler à 110."
+  },
+  {
+   "id": "R-050",
+   "lecon": "R-06",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "pluie",
+    "voies": "double",
+    "axe": "discontinue"
+   },
+   "q": "Je ne suis pas en permis probatoire et aucune limitation n'est affichée. Sur cette route, je peux rouler au maximum à :",
+   "r": [
+    [
+     "110 km/h",
+     0
+    ],
+    [
+     "80 km/h",
+     0
+    ],
+    [
+     "90 km/h",
+     0
+    ],
+    [
+     "100 km/h",
+     1
+    ]
+   ],
+   "exp": "Les deux chaussées sont séparées par un terre-plein : 110 km/h par temps sec, 100 km/h quand il pleut. 80 km/h est la limite d'une route à double sens sans séparateur."
+  }
+ ]
+}

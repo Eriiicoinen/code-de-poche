@@ -1,0 +1,2289 @@
+{
+ "theme": "D",
+ "lecons": [
+  {
+   "id": "D-01",
+   "titre": "Permis B, points et période probatoire",
+   "min": 8,
+   "intro": "Ce que le permis B autorise, comment fonctionne le capital de points et pourquoi les premières années demandent une prudence particulière.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Que peut-on conduire avec le permis B ?"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Une voiture ou un utilitaire de **3,5 tonnes de PTAC au maximum** (PTAC : poids total autorisé en charge).",
+      "**9 places au maximum**, conducteur compris.",
+      "Une petite remorque, sous conditions (voir la leçon sur les remorques)."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Depuis 2024, on peut conduire seul avec le permis B **dès 17 ans**. Le titre lui-même se renouvelle tous les 15 ans : c'est une simple formalité administrative, sans nouvel examen."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "permis"
+     },
+     "legende": "Le permis se présente à chaque contrôle."
+    },
+    {
+     "t": "h",
+     "x": "Le capital de points"
+    },
+    {
+     "t": "p",
+     "x": "Un permis complet compte **12 points**. Un nouveau conducteur démarre avec **6 points** et entre en période probatoire. Sans infraction entraînant un retrait, le capital augmente à chaque anniversaire du permis."
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Formation suivie",
+      "Durée probatoire",
+      "Progression sans infraction"
+     ],
+     "lignes": [
+      [
+       "Classique ou supervisée",
+       "3 ans",
+       "6, 8, 10 puis 12 points"
+      ],
+      [
+       "Conduite accompagnée (AAC)",
+       "2 ans",
+       "6, 9 puis 12 points"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Une formation complémentaire facultative de 7 heures, suivie entre le 6e et le 12e mois de permis, raccourcit cette période à 2 ans, ou à 18 mois après une conduite accompagnée, si aucune infraction n'a entraîné de retrait de points."
+    },
+    {
+     "t": "h",
+     "x": "Les règles propres à la période probatoire"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Règle",
+      "Probatoire",
+      "Ensuite"
+     ],
+     "lignes": [
+      [
+       "Autoroute (130)",
+       "110 km/h",
+       "130 km/h"
+      ],
+      [
+       "Chaussées séparées par un terre-plein (110)",
+       "100 km/h",
+       "110 km/h"
+      ],
+      [
+       "Alcool : interdit dès",
+       "0,2 g/L",
+       "0,5 g/L"
+      ],
+      [
+       "Signe « A » à l'arrière",
+       "obligatoire",
+       "non"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "En probatoire, une infraction qui coûte **3 points ou plus** oblige à suivre un stage dans les 4 mois qui suivent la réception de la lettre recommandée (appelée 48N)."
+    },
+    {
+     "t": "h",
+     "x": "Perdre et récupérer des points"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**1 point perdu** : il revient après 6 mois sans nouvelle infraction.",
+      "**Tout le capital** : il est rétabli après 2 ans sans infraction, ou 3 ans pour les infractions les plus graves.",
+      "**Stage volontaire** : jusqu'à 4 points récupérés, une fois par an au maximum."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Quand le solde tombe à zéro, le permis est **invalidé** : une lettre recommandée l'annonce et il faut attendre au moins **6 mois** avant d'obtenir un nouveau permis. Votre solde se consulte gratuitement en ligne sur le service officiel de l'État."
+    },
+    {
+     "t": "astuce",
+     "x": "Avec 6 points au départ, il n'y a pas de marge : un stop non respecté coûte 4 points, l'alcool en coûte 6. Consultez votre solde une fois par an, comme on vérifie ses pneus."
+    }
+   ],
+   "retenir": [
+    "Permis B : 3,5 t de PTAC et 9 places au maximum.",
+    "Début : 6 points, puis +2 par an (+3 après une conduite accompagnée) sans infraction.",
+    "Probatoire : 3 ans, ou 2 ans après une conduite accompagnée.",
+    "Stage obligatoire dès 3 points perdus en une fois pendant la période probatoire.",
+    "Solde nul : permis invalidé, au moins 6 mois sans permis."
+   ]
+  },
+  {
+   "id": "D-02",
+   "titre": "Infractions et sanctions",
+   "min": 8,
+   "intro": "Contravention ou délit, amende, points, suspension : comprendre l'échelle des sanctions aide aussi à comprendre la gravité des risques.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Deux grandes familles"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Les contraventions** : infractions courantes, réglées le plus souvent par une amende forfaitaire, avec ou sans retrait de points.",
+      "**Les délits** : infractions graves, qui peuvent conduire devant un tribunal et mener à une peine de prison."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Quelques contraventions et leurs points"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Infraction",
+      "Points"
+     ],
+     "lignes": [
+      [
+       "Chevaucher une ligne continue",
+       "1"
+      ],
+      [
+       "Franchir une ligne continue",
+       "3"
+      ],
+      [
+       "Ceinture non portée par le conducteur",
+       "3"
+      ],
+      [
+       "Téléphone tenu en main",
+       "3"
+      ],
+      [
+       "Distance de sécurité non respectée",
+       "3"
+      ],
+      [
+       "Feu rouge, stop, refus de priorité, sens interdit",
+       "4"
+      ],
+      [
+       "Refus de priorité à un piéton",
+       "6"
+      ]
+     ]
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "ville",
+      "temps": "jour",
+      "voies": "simple",
+      "axe": "discontinue",
+      "passage": true,
+      "pietons": [
+       {
+        "qui": "adulte",
+        "ou": "traverse"
+       }
+      ],
+      "tableau": {
+       "vitesse": 30
+      }
+     },
+     "legende": "Ne pas céder le passage à un piéton coûte 6 points : autant que l'alcool."
+    },
+    {
+     "t": "h",
+     "x": "L'excès de vitesse"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Dépassement",
+      "Points"
+     ],
+     "lignes": [
+      [
+       "moins de 5 km/h",
+       "0"
+      ],
+      [
+       "de 5 à 19 km/h",
+       "1"
+      ],
+      [
+       "de 20 à 29 km/h",
+       "2"
+      ],
+      [
+       "de 30 à 39 km/h",
+       "3"
+      ],
+      [
+       "de 40 à 49 km/h",
+       "4"
+      ],
+      [
+       "50 km/h et plus",
+       "6, et c'est un délit"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Depuis le 29 décembre 2025, dépasser la limite de 50 km/h ou plus est un **délit dès la première fois**. L'amende forfaitaire des autres excès est de 68 € ou de 135 € selon l'importance de l'excès et le lieu. Une suspension du permis est possible à partir de 30 km/h d'excès."
+    },
+    {
+     "t": "h",
+     "x": "Les principaux délits routiers"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Alcool à partir de 0,8 g/L, usage de stupéfiants, refus de se soumettre aux contrôles.",
+      "Conduite sans permis ou sans assurance.",
+      "**Refus d'obtempérer** : ne pas s'arrêter quand les forces de l'ordre l'ordonnent.",
+      "**Délit de fuite** : partir après un accident pour échapper à ses responsabilités. Il est puni de 3 ans de prison et 75 000 € d'amende au maximum, avec 6 points retirés."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Depuis 2025, causer la mort en conduisant avec une circonstance aggravante (alcool, stupéfiants, très grand excès de vitesse…) s'appelle un **homicide routier** : 7 ans de prison et 100 000 € d'amende encourus, et jusqu'à 10 ans et 150 000 € avec plusieurs de ces circonstances."
+    },
+    {
+     "t": "h",
+     "x": "Quand on perd le droit de conduire"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Mesure",
+      "Ce qu'elle signifie"
+     ],
+     "lignes": [
+      [
+       "Rétention",
+       "le permis est retiré sur place, pour quelques jours au plus"
+      ],
+      [
+       "Suspension",
+       "interdiction de conduire temporaire (préfet ou juge)"
+      ],
+      [
+       "Annulation",
+       "décidée par un juge : il faut obtenir un nouveau permis"
+      ],
+      [
+       "Invalidation",
+       "plus aucun point : il faut obtenir un nouveau permis"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Payer une amende forfaitaire revient à **reconnaître l'infraction** : les points prévus sont alors retirés. Payer vite réduit souvent le montant, tarder l'augmente. Pour contester, il faut le faire dans les délais indiqués sur l'avis, **sans payer l'amende**."
+    },
+    {
+     "t": "astuce",
+     "x": "Repère de gravité : **1 point** pour un petit écart, **3 points** pour une règle de sécurité oubliée, **4 points** pour une priorité ou un feu, **6 points** quand une vie est directement mise en jeu."
+    }
+   ],
+   "retenir": [
+    "Contravention : amende, parfois des points. Délit : tribunal et prison possibles.",
+    "4 points : feu rouge, stop, refus de priorité. 6 points : piéton, alcool, stupéfiants.",
+    "50 km/h d'excès ou plus : délit dès la première fois.",
+    "Après un accident, partir sans s'identifier est un délit de fuite.",
+    "Suspension : temporaire. Annulation et invalidation : nouveau permis à obtenir."
+   ]
+  },
+  {
+   "id": "D-03",
+   "titre": "Documents, assurance et immatriculation",
+   "min": 7,
+   "intro": "Les papiers à présenter, l'assurance qui protège les autres, et les démarches quand on achète, vend ou déménage.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Les documents à présenter lors d'un contrôle"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Le **permis de conduire**. En France, sa version numérique dans l'application officielle France Identité est aussi acceptée.",
+      "Le **certificat d'immatriculation**, souvent appelé carte grise."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "L'**assurance** ne se prouve plus avec un papier : la vignette verte du pare-brise et la carte verte ont disparu depuis avril 2024. Les forces de l'ordre consultent un fichier à partir de la plaque."
+    },
+    {
+     "t": "h",
+     "x": "L'assurance : obligatoire pour tous les véhicules"
+    },
+    {
+     "t": "p",
+     "x": "Même un véhicule qui ne roule presque jamais doit être assuré. Le minimum légal est la **responsabilité civile**, dite « au tiers » : elle paie les dommages causés **aux autres**, y compris à vos passagers. Elle ne paie pas vos propres réparations si vous êtes responsable."
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Dommage, si je suis responsable",
+      "Au tiers",
+      "Tous risques"
+     ],
+     "lignes": [
+      [
+       "Voiture de l'autre conducteur",
+       "oui",
+       "oui"
+      ],
+      [
+       "Blessures de mes passagers",
+       "oui",
+       "oui"
+      ],
+      [
+       "Ma propre voiture",
+       "non",
+       "oui, selon le contrat"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Franchise** : la somme qui reste à votre charge après un sinistre.",
+      "**Bonus-malus** : la prime baisse sans accident responsable et augmente dans le cas contraire.",
+      "**Conducteur secondaire** : déclarez à l'assureur toute personne qui conduit régulièrement la voiture."
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "Rouler sans assurance est un **délit**, puni d'une amende pouvant atteindre 3 750 €. Surtout, le responsable d'un accident devra rembourser les sommes versées aux victimes, parfois pendant toute sa vie."
+    },
+    {
+     "t": "h",
+     "x": "Le certificat d'immatriculation"
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "carte-grise"
+     },
+     "legende": "Il identifie le véhicule et son titulaire."
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Situation",
+      "Démarche",
+      "Délai"
+     ],
+     "lignes": [
+      [
+       "J'achète une voiture d'occasion",
+       "la faire immatriculer à mon nom",
+       "1 mois"
+      ],
+      [
+       "Je déménage",
+       "modifier l'adresse",
+       "1 mois"
+      ],
+      [
+       "Je vends ma voiture",
+       "déclarer la cession",
+       "15 jours"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ces démarches se font en ligne auprès de l'administration ou avec l'aide d'un professionnel habilité. Pour vendre une voiture de plus de 4 ans à un particulier, il faut aussi un **contrôle technique de moins de 6 mois** et un certificat de situation administrative, qui montre que rien n'empêche la vente."
+    },
+    {
+     "t": "p",
+     "x": "Le **contrôle technique** est à passer dans les 6 mois qui précèdent les 4 ans du véhicule, puis tous les 2 ans. L'oublier coûte 135 €."
+    },
+    {
+     "t": "astuce",
+     "x": "Avant de prêter ou d'emprunter une voiture, vérifiez que le contrat couvre ce conducteur. Certains contrats excluent les conducteurs novices ou prévoient une franchise plus élevée."
+    }
+   ],
+   "retenir": [
+    "À présenter : permis et certificat d'immatriculation.",
+    "L'assurance se vérifie dans un fichier, sans vignette.",
+    "Au tiers : je couvre les autres, pas ma voiture si je suis responsable.",
+    "Achat ou déménagement : 1 mois. Vente : 15 jours.",
+    "Rouler sans assurance est un délit."
+   ]
+  },
+  {
+   "id": "D-04",
+   "titre": "Accident matériel et constat amiable",
+   "min": 7,
+   "intro": "De la tôle froissée, personne de blessé : voici comment protéger, échanger les informations et remplir un constat utile.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Les premiers gestes"
+    },
+    {
+     "t": "ol",
+     "x": [
+      "S'arrêter immédiatement : c'est obligatoire, même pour un petit choc.",
+      "Allumer les feux de détresse, enfiler le gilet, protéger la zone.",
+      "Vérifier que **personne n'est blessé**.",
+      "S'il n'y a que des dégâts matériels, photographier la position des véhicules, puis dégager la chaussée si c'est possible.",
+      "Remplir le constat en lieu sûr."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Sans blessé et sans désaccord grave, il n'est pas nécessaire d'appeler la police ou la gendarmerie. En revanche, **au moindre blessé**, même léger, on alerte les secours et les forces de l'ordre."
+    },
+    {
+     "t": "h",
+     "x": "Remplir le constat"
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "constat"
+     },
+     "legende": "Un seul constat pour deux véhicules, signé par les deux conducteurs."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Le recto** se remplit sur place, à deux : date, lieu, assurances, circonstances (cases à cocher), croquis, dégâts visibles, témoins.",
+      "**Le croquis** montre les voies, les panneaux, les sens de circulation et la position au moment du choc.",
+      "**Les observations** servent à noter un désaccord ou une précision.",
+      "**Le verso** est votre déclaration : chacun le remplit de son côté."
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "Relisez chaque case cochée avant de signer, y compris celles de l'autre. **Une fois signé par les deux conducteurs, le recto ne doit plus être modifié** : c'est sur lui que les assureurs décident des responsabilités."
+    },
+    {
+     "t": "h",
+     "x": "Envoyer le constat"
+    },
+    {
+     "t": "chiffre",
+     "n": "5",
+     "u": "jours ouvrés",
+     "x": "pour transmettre le constat à son assureur. Pour un vol, le délai est de 2 jours ouvrés."
+    },
+    {
+     "t": "p",
+     "x": "L'application officielle **e-constat auto** remplace le papier si l'accident a lieu en France, avec deux véhicules au plus, immatriculés et assurés en France, sans aucun blessé et si les deux conducteurs sont d'accord."
+    },
+    {
+     "t": "h",
+     "x": "Les cas particuliers"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Situation",
+      "Que faire ?"
+     ],
+     "lignes": [
+      [
+       "Plusieurs véhicules à la file",
+       "un constat avec celui de devant, un autre avec celui de derrière"
+      ],
+      [
+       "L'autre refuse de signer ou de remplir",
+       "noter sa plaque, les témoins, et le signaler dans les observations"
+      ],
+      [
+       "L'autre s'enfuit",
+       "noter la plaque, prévenir police ou gendarmerie"
+      ],
+      [
+       "Voiture garée heurtée, personne sur place",
+       "laisser ses coordonnées de façon visible"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Heurter un véhicule en stationnement et partir sans rien laisser peut constituer un **délit de fuite**, même si les dégâts paraissent légers."
+    },
+    {
+     "t": "astuce",
+     "x": "Gardez dans la boîte à gants un constat vierge, un stylo qui écrit et vos références d'assurance. Le jour où vous en aurez besoin, vous serez sous le coup de l'émotion."
+    }
+   ],
+   "retenir": [
+    "S'arrêter est toujours obligatoire après un accident.",
+    "Un blessé, même léger : on alerte les secours et les forces de l'ordre.",
+    "Recto à deux et signé sur place ; verso chacun de son côté.",
+    "On ne modifie plus rien sur le recto après les signatures.",
+    "Envoi à l'assureur sous 5 jours ouvrés."
+   ]
+  },
+  {
+   "id": "D-05",
+   "titre": "Charger, transporter, remorquer",
+   "min": 8,
+   "intro": "Une voiture chargée freine moins bien, tourne moins bien et consomme davantage. Quelques règles évitent de perdre son chargement ou le contrôle de sa remorque.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Bien charger sa voiture"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Les objets lourds **en bas et au plus près du dossier** de la banquette arrière.",
+      "Rien de lourd ni de dur sur la plage arrière : au freinage, l'objet devient un projectile.",
+      "Le chargement est arrimé, ne gêne ni les commandes ni la vue, et ne cache ni les feux ni la plaque.",
+      "Un animal voyage attaché, en caisse ou derrière une grille."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "La charge maximale se déduit du **PTAC**, inscrit sur le certificat d'immatriculation : le véhicule, ses occupants et ses bagages ne doivent pas le dépasser. En charge, adaptez la **pression des pneus** selon la notice et baissez le faisceau des phares pour ne pas éblouir."
+    },
+    {
+     "t": "h",
+     "x": "Quand le chargement dépasse"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Côté",
+      "Règle"
+     ],
+     "lignes": [
+      [
+       "À l'avant",
+       "aucun dépassement"
+      ],
+      [
+       "À l'arrière",
+       "3 m au maximum"
+      ],
+      [
+       "À l'arrière, plus de 1 m",
+       "à signaler par un dispositif réfléchissant, et un feu rouge la nuit"
+      ],
+      [
+       "Largeur totale",
+       "2,55 m au maximum"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Sur le toit"
+    },
+    {
+     "t": "p",
+     "x": "Un coffre ou des barres de toit rehaussent le centre de gravité. La voiture penche davantage en virage, craint plus le **vent latéral** et consomme plus. Respectez la charge de toit indiquée par le constructeur, resserrez les fixations après quelques kilomètres et **notez la nouvelle hauteur** du véhicule."
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "B12:2,2 m",
+      "A24",
+      "B9i"
+     ],
+     "legende": "À surveiller avec un coffre de toit, une caravane ou une remorque."
+    },
+    {
+     "t": "h",
+     "x": "Quel permis pour tracter ?"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Remorque",
+      "Total des PTAC",
+      "Permis"
+     ],
+     "lignes": [
+      [
+       "750 kg de PTAC ou moins",
+       "peu importe",
+       "B"
+      ],
+      [
+       "plus de 750 kg",
+       "3 500 kg ou moins",
+       "B"
+      ],
+      [
+       "plus de 750 kg",
+       "de 3 500 à 4 250 kg",
+       "B + formation B96"
+      ],
+      [
+       "plus de 750 kg",
+       "plus de 4 250 kg",
+       "BE"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "On additionne le PTAC de la voiture et celui de la remorque, **même si la remorque est vide** : ce sont les poids maximaux autorisés qui comptent. Le constructeur fixe aussi un poids à ne pas dépasser pour l'ensemble."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "remorque"
+     },
+     "legende": "Plaque : celle de la voiture si le PTAC de la remorque est de 500 kg ou moins, la sienne au-delà."
+    },
+    {
+     "t": "h",
+     "x": "Conduire avec une remorque"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Avant de partir : attelage verrouillé, câble de sécurité, prise électrique branchée, feux vérifiés, pneus gonflés.",
+      "En route : distances de sécurité allongées, virages pris plus large, dépassements plus longs.",
+      "Si la caravane masque la vue, des rétroviseurs supplémentaires sont nécessaires.",
+      "En marche arrière, la remorque part du côté opposé au volant : allez très lentement, avec une aide extérieure."
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "Si la remorque se met à **osciller**, ne freinez pas brutalement et n'accélérez pas : lâchez l'accélérateur, tenez le volant droit et laissez la vitesse baisser."
+    },
+    {
+     "t": "astuce",
+     "x": "Répartissez la charge de la remorque **autour de l'essieu**, avec un léger appui vers l'avant. Trop de poids à l'arrière soulève l'attelage et provoque le balancement."
+    }
+   ],
+   "retenir": [
+    "Lourd en bas, contre le dossier arrière.",
+    "À l'arrière : 3 m au maximum, à signaler au-delà de 1 m. À l'avant : rien ne dépasse.",
+    "Coffre de toit : attention au vent et à la hauteur.",
+    "Remorque de 750 kg ou moins : le permis B suffit.",
+    "Au-delà : B jusqu'à 3 500 kg de PTAC cumulés, B96 jusqu'à 4 250 kg, BE ensuite."
+   ]
+  },
+  {
+   "id": "D-06",
+   "titre": "Du code à l'examen de conduite",
+   "min": 7,
+   "intro": "Inscription, épreuve du code, choix de la formation, examen pratique : le parcours complet, étape par étape.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "S'inscrire"
+    },
+    {
+     "t": "ol",
+     "x": [
+      "Obtenir un numéro de dossier, le **NEPH**, sur le site officiel de l'administration, seul ou avec son auto-école.",
+      "Fournir l'attestation de sécurité routière (ASSR 2 ou ASR) si l'on a moins de 21 ans.",
+      "Réserver une place d'examen du code chez un opérateur agréé, au plus tard la veille. Le passage coûte **30 €**."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "L'examen du code est accessible dès **15 ans** en conduite accompagnée et dès **16 ans** dans les autres cas."
+    },
+    {
+     "t": "h",
+     "x": "L'épreuve du code"
+    },
+    {
+     "t": "chiffre",
+     "n": "35 / 40",
+     "u": "",
+     "x": "bonnes réponses au minimum. Une question peut avoir une ou plusieurs bonnes réponses."
+    },
+    {
+     "t": "p",
+     "x": "Le jour venu, présentez-vous en avance avec votre **convocation** et une **pièce d'identité**. Les questions portent sur dix thèmes, de la circulation aux premiers secours. Le code réussi reste valable **5 ans** et pour **5 épreuves pratiques**."
+    },
+    {
+     "t": "h",
+     "x": "Choisir sa formation à la conduite"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Critère",
+      "Accompagnée (AAC)",
+      "Supervisée"
+     ],
+     "lignes": [
+      [
+       "Âge",
+       "dès 15 ans",
+       "dès 18 ans"
+      ],
+      [
+       "Formation en auto-école",
+       "20 h au moins (13 h en boîte automatique)",
+       "20 h au moins (13 h en boîte automatique)"
+      ],
+      [
+       "Minimum avec l'accompagnateur",
+       "1 an et 3 000 km",
+       "pas de minimum"
+      ],
+      [
+       "Période probatoire",
+       "2 ans",
+       "3 ans"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "L'**accompagnateur** a le permis B depuis au moins 5 ans sans interruption et l'accord de son assureur. L'élève respecte les limites de vitesse réduites des conducteurs novices, un signe distinctif est placé à l'arrière du véhicule, et la conduite accompagnée est interdite à l'étranger."
+    },
+    {
+     "t": "h",
+     "x": "L'examen pratique"
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "ville",
+      "temps": "jour",
+      "voies": "simple",
+      "axe": "discontinue",
+      "panneaux": [
+       "B14:30"
+      ],
+      "passage": true,
+      "tableau": {
+       "vitesse": 28
+      }
+     },
+     "legende": "L'examinateur observe surtout vos prises d'information et votre adaptation au contexte."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Durée : **32 minutes**, dont au moins 25 minutes de conduite.",
+      "Un test de vue possible au début.",
+      "Un **freinage précis** et une **manœuvre en marche arrière**.",
+      "Trois questions : une vérification du véhicule, une question de sécurité routière, une question de premiers secours.",
+      "Un moment de conduite autonome vers une destination donnée."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Il faut au moins **20 points** et aucune faute éliminatoire, comme ne pas respecter un stop, franchir une ligne continue ou rouler à gauche. Le résultat se consulte en ligne dès le lendemain."
+    },
+    {
+     "t": "p",
+     "x": "En cas de réussite, le certificat d'examen (**CEPC**), présenté avec une pièce d'identité, sert de permis pendant **4 mois**, en France uniquement. Pensez à demander le titre définitif sans attendre et à poser le signe « A » à l'arrière."
+    },
+    {
+     "t": "astuce",
+     "x": "Le jour de l'examen, une petite erreur corrigée calmement n'est pas un échec. Reprenez votre souffle et concentrez-vous sur la situation suivante, pas sur la précédente."
+    }
+   ],
+   "retenir": [
+    "Code : 35 bonnes réponses sur 40, valable 5 ans et pour 5 épreuves pratiques.",
+    "Convocation et pièce d'identité le jour J.",
+    "Conduite accompagnée : dès 15 ans, 1 an et 3 000 km au minimum.",
+    "Épreuve pratique : 32 minutes, 20 points au moins et aucune faute éliminatoire.",
+    "Le certificat provisoire permet de conduire 4 mois, en France."
+   ]
+  }
+ ],
+ "astuces": [
+  {
+   "id": "D-a01",
+   "genre": "memo",
+   "titre": "6 + 2 + 2 + 2 = 12",
+   "x": "Permis classique : 6 points, puis 2 de plus chaque année sans infraction pendant 3 ans. Après une conduite accompagnée : 6 + 3 + 3, en 2 ans seulement."
+  },
+  {
+   "id": "D-a02",
+   "genre": "memo",
+   "titre": "L'échelle 1, 3, 4, 6",
+   "x": "**1** : je mords la ligne. **3** : je la franchis, téléphone, ceinture. **4** : feu, stop, priorité. **6** : piéton, alcool, stupéfiants."
+  },
+  {
+   "id": "D-a03",
+   "genre": "piege",
+   "titre": "Chevaucher ou franchir ?",
+   "x": "Chevaucher une ligne continue, c'est rouler dessus : 1 point. La franchir, c'est passer de l'autre côté : 3 points. L'examen joue sur ce mot."
+  },
+  {
+   "id": "D-a04",
+   "genre": "piege",
+   "titre": "Suspension, annulation, invalidation",
+   "x": "**Suspension** : le permis revient à la fin. **Annulation** : un juge le supprime. **Invalidation** : plus de points. Dans les deux derniers cas, il faut un nouveau permis."
+  },
+  {
+   "id": "D-a05",
+   "genre": "chiffre",
+   "titre": "Les délais à connaître",
+   "x": "**2 jours ouvrés** : vol. **5 jours ouvrés** : constat. **15 jours** : déclarer une vente. **1 mois** : immatriculer à son nom ou changer d'adresse."
+  },
+  {
+   "id": "D-a06",
+   "genre": "memo",
+   "titre": "Tiers = les autres",
+   "x": "L'assurance au tiers paie pour les autres. Si vous êtes responsable, votre propre voiture reste à votre charge."
+  },
+  {
+   "id": "D-a07",
+   "genre": "piege",
+   "titre": "La vignette n'existe plus",
+   "x": "Une réponse qui parle de vignette d'assurance sur le pare-brise ou de carte verte obligatoire est dépassée depuis avril 2024."
+  },
+  {
+   "id": "D-a08",
+   "genre": "methode",
+   "titre": "Le constat en trois temps",
+   "x": "**Photos** avant de bouger les véhicules, **relecture** de chaque case avant de signer, **envoi** sous 5 jours ouvrés."
+  },
+  {
+   "id": "D-a09",
+   "genre": "methode",
+   "titre": "Remorque : le bon calcul",
+   "x": "Première question : le PTAC de la remorque dépasse-t-il 750 kg ? Si non, permis B. Si oui, additionnez les deux PTAC et comparez à 3 500 puis 4 250 kg."
+  },
+  {
+   "id": "D-a10",
+   "genre": "chiffre",
+   "titre": "1 et 3 à l'arrière",
+   "x": "Un chargement qui dépasse à l'arrière se signale **au-delà de 1 m** et ne dépasse jamais **3 m**. À l'avant, c'est toujours zéro."
+  }
+ ],
+ "cartes": [
+  {
+   "id": "D-c01",
+   "r": "Combien de points à l'obtention du permis ?",
+   "v": "6 points."
+  },
+  {
+   "id": "D-c02",
+   "r": "Durée de la période probatoire ?",
+   "v": "3 ans, ou 2 ans après une conduite accompagnée."
+  },
+  {
+   "id": "D-c03",
+   "r": "Vitesse maximale en probatoire sur une autoroute limitée à 130 ?",
+   "v": "110 km/h."
+  },
+  {
+   "id": "D-c04",
+   "r": "Stage volontaire : combien de points au maximum ?",
+   "v": "4 points, une fois par an."
+  },
+  {
+   "id": "D-c05",
+   "r": "Points retirés pour un feu rouge ou un stop non respecté ?",
+   "v": "4 points."
+  },
+  {
+   "id": "D-c06",
+   "r": "Points retirés pour un refus de priorité à un piéton ?",
+   "v": "6 points."
+  },
+  {
+   "id": "D-c07",
+   "r": "Excès de vitesse de 50 km/h ou plus : contravention ou délit ?",
+   "v": "Un délit, dès la première fois, avec 6 points."
+  },
+  {
+   "id": "D-c08",
+   "r": "Que couvre l'assurance au tiers ?",
+   "v": "Les dommages causés aux autres."
+  },
+  {
+   "id": "D-c09",
+   "r": "Délai pour envoyer un constat amiable ?",
+   "v": "5 jours ouvrés."
+  },
+  {
+   "id": "D-c10",
+   "r": "Peut-on corriger le recto du constat après signature ?",
+   "v": "Non, il ne doit plus être modifié."
+  },
+  {
+   "id": "D-c11",
+   "r": "Délai pour changer l'adresse du certificat d'immatriculation ?",
+   "v": "1 mois."
+  },
+  {
+   "id": "D-c12",
+   "r": "Dépassement maximal d'un chargement à l'arrière ?",
+   "v": "3 m, à signaler dès que l'on dépasse 1 m."
+  },
+  {
+   "id": "D-c13",
+   "r": "Remorque de 700 kg de PTAC : quel permis ?",
+   "v": "Le permis B suffit."
+  },
+  {
+   "id": "D-c14",
+   "r": "Combien de bonnes réponses pour réussir le code ?",
+   "v": "35 sur 40."
+  },
+  {
+   "id": "D-c15",
+   "r": "Conduite accompagnée : quel minimum ?",
+   "v": "1 an et 3 000 km."
+  }
+ ],
+ "questions": [
+  {
+   "id": "D-001",
+   "lecon": "D-01",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "permis"
+   },
+   "q": "Je viens d'obtenir mon premier permis de conduire. Il est doté de :",
+   "r": [
+    [
+     "12 points",
+     0
+    ],
+    [
+     "6 points",
+     1
+    ],
+    [
+     "8 points",
+     0
+    ]
+   ],
+   "exp": "Tout nouveau conducteur commence avec 6 points. Il atteint 12 points à la fin de la période probatoire, s'il ne commet pas d'infraction entraînant un retrait."
+  },
+  {
+   "id": "D-002",
+   "lecon": "D-01",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "permis"
+   },
+   "q": "J'ai suivi une formation classique, sans conduite accompagnée. Un an après mon permis, sans aucune infraction, j'ai :",
+   "r": [
+    [
+     "7 points",
+     0
+    ],
+    [
+     "12 points",
+     0
+    ],
+    [
+     "8 points",
+     1
+    ]
+   ],
+   "exp": "Sans infraction, on gagne 2 points par an : 6, puis 8, 10 et 12. Après une conduite accompagnée, on gagne 3 points par an."
+  },
+  {
+   "id": "D-003",
+   "lecon": "D-01",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "autoroute",
+    "temps": "jour",
+    "voies": "double",
+    "axe": "discontinue",
+    "panneaux": [
+     "C207"
+    ],
+    "tableau": {
+     "vitesse": 105
+    }
+   },
+   "q": "Je suis en période probatoire. Sur cette autoroute limitée à 130 km/h par temps sec, ma vitesse maximale est de :",
+   "r": [
+    [
+     "110 km/h",
+     1
+    ],
+    [
+     "130 km/h",
+     0
+    ],
+    [
+     "100 km/h",
+     0
+    ]
+   ],
+   "exp": "Pendant la période probatoire, l'autoroute est limitée à 110 km/h. La limite de 100 km/h s'applique aux routes à deux chaussées séparées par un terre-plein central."
+  },
+  {
+   "id": "D-004",
+   "lecon": "D-01",
+   "diff": 1,
+   "visuel": null,
+   "q": "Pendant la période probatoire, je place le signe « A » :",
+   "r": [
+    [
+     "Sur le pare-brise",
+     0
+    ],
+    [
+     "À l'arrière du véhicule",
+     1
+    ],
+    [
+     "Sur une portière",
+     0
+    ]
+   ],
+   "exp": "Le signe « A » se pose à l'arrière, où il est visible des conducteurs qui suivent. Il les invite à garder leurs distances et à être patients."
+  },
+  {
+   "id": "D-005",
+   "lecon": "D-01",
+   "diff": 3,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "AB4"
+    ]
+   },
+   "q": "J'ai mon permis depuis 3 mois et 6 points. Je ne marque pas l'arrêt à ce panneau et je suis verbalisé :",
+   "r": [
+    [
+     "Je perds 4 points",
+     1
+    ],
+    [
+     "Mon permis est invalidé",
+     0
+    ],
+    [
+     "Je dois suivre un stage",
+     1
+    ],
+    [
+     "Je ne perds aucun point la première fois",
+     0
+    ]
+   ],
+   "exp": "Un stop non respecté coûte 4 points : il en reste 2, le permis est donc toujours valable. En probatoire, une perte de 3 points ou plus en une fois rend le stage obligatoire."
+  },
+  {
+   "id": "D-006",
+   "lecon": "D-01",
+   "diff": 2,
+   "visuel": null,
+   "q": "J'ai obtenu mon permis après une conduite accompagnée. Ma période probatoire dure :",
+   "r": [
+    [
+     "1 an",
+     0
+    ],
+    [
+     "3 ans",
+     0
+    ],
+    [
+     "2 ans",
+     1
+    ]
+   ],
+   "exp": "La conduite accompagnée réduit la période probatoire de 3 à 2 ans. L'expérience acquise pendant au moins 3 000 km explique cet avantage."
+  },
+  {
+   "id": "D-007",
+   "lecon": "D-01",
+   "diff": 2,
+   "visuel": null,
+   "q": "Je veux récupérer des points avec un stage volontaire :",
+   "g": [
+    "Je peux récupérer au maximum :",
+    "Je peux en bénéficier au plus :"
+   ],
+   "r": [
+    [
+     "4 points",
+     1
+    ],
+    [
+     "12 points",
+     0
+    ],
+    [
+     "Une fois par mois",
+     0
+    ],
+    [
+     "Une fois par an",
+     1
+    ]
+   ],
+   "exp": "Un stage volontaire rend 4 points au plus, sans dépasser le maximum du permis, et on ne peut en suivre qu'un par an."
+  },
+  {
+   "id": "D-008",
+   "lecon": "D-01",
+   "diff": 2,
+   "visuel": null,
+   "q": "Avec le permis B, je peux conduire :",
+   "r": [
+    [
+     "Un utilitaire de 5 tonnes de PTAC",
+     0
+    ],
+    [
+     "Un utilitaire de 3,5 tonnes de PTAC",
+     1
+    ],
+    [
+     "Un minibus de 12 places",
+     0
+    ]
+   ],
+   "exp": "Le permis B est limité à 3,5 tonnes de PTAC et à 9 places, conducteur compris. Au-delà, il faut un autre permis."
+  },
+  {
+   "id": "D-009",
+   "lecon": "D-01",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "permis"
+   },
+   "q": "Je reçois la lettre recommandée m'informant que mon solde de points est nul :",
+   "r": [
+    [
+     "Je n'ai plus le droit de conduire",
+     1
+    ],
+    [
+     "Je peux conduire en attendant un stage",
+     0
+    ],
+    [
+     "Je devrai attendre au moins 6 mois avant d'avoir un nouveau permis",
+     1
+    ],
+    [
+     "Mes points reviennent tout seuls après quelques semaines",
+     0
+    ]
+   ],
+   "exp": "Avec un solde nul, le permis est invalidé et il est trop tard pour un stage. Il faut rendre son permis et attendre au moins 6 mois avant d'en obtenir un nouveau."
+  },
+  {
+   "id": "D-010",
+   "lecon": "D-02",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "continue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant",
+      "couleur": "gris"
+     }
+    ],
+    "tableau": {
+     "vitesse": 75
+    }
+   },
+   "q": "Je franchis complètement cette ligne pour dépasser la voiture. Je risque un retrait de :",
+   "r": [
+    [
+     "1 point",
+     0
+    ],
+    [
+     "3 points",
+     1
+    ],
+    [
+     "6 points",
+     0
+    ]
+   ],
+   "exp": "Franchir une ligne continue coûte 3 points. Rouler dessus sans la franchir, c'est la chevaucher, et cela coûte 1 point."
+  },
+  {
+   "id": "D-011",
+   "lecon": "D-02",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "passage": true,
+    "pietons": [
+     {
+      "qui": "adulte",
+      "ou": "traverse"
+     }
+    ],
+    "tableau": {
+     "vitesse": 30
+    }
+   },
+   "q": "Si je ne laisse pas passer ce piéton, je risque un retrait de :",
+   "r": [
+    [
+     "2 points",
+     0
+    ],
+    [
+     "4 points",
+     0
+    ],
+    [
+     "6 points",
+     1
+    ]
+   ],
+   "exp": "Le refus de priorité à un piéton coûte 6 points et 135 €. Un refus de priorité à un véhicule en coûte 4 : le piéton, sans protection, est mieux défendu par la loi."
+  },
+  {
+   "id": "D-012",
+   "lecon": "D-02",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "feu": "rouge",
+    "intersection": true,
+    "tableau": {
+     "vitesse": 35
+    }
+   },
+   "q": "Je franchis ce feu. Je risque :",
+   "g": [
+    "Une amende forfaitaire de :",
+    "Un retrait de :"
+   ],
+   "r": [
+    [
+     "135 €",
+     1
+    ],
+    [
+     "35 €",
+     0
+    ],
+    [
+     "2 points",
+     0
+    ],
+    [
+     "4 points",
+     1
+    ]
+   ],
+   "exp": "Ne pas s'arrêter au feu rouge coûte 135 € et 4 points. C'est la même sanction que pour un stop non respecté."
+  },
+  {
+   "id": "D-013",
+   "lecon": "D-02",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "B14:80"
+    ]
+   },
+   "q": "La vitesse retenue contre moi dépasse de 55 km/h cette limite. C'est la première fois que cela m'arrive :",
+   "r": [
+    [
+     "C'est une contravention, le délit ne concerne que la récidive",
+     0
+    ],
+    [
+     "C'est un délit, avec 6 points de retrait",
+     1
+    ],
+    [
+     "C'est une contravention, avec 4 points de retrait",
+     0
+    ]
+   ],
+   "exp": "Depuis le 29 décembre 2025, un excès de 50 km/h ou plus est un délit dès la première fois. Il entraîne 6 points de retrait et peut mener à une peine de prison."
+  },
+  {
+   "id": "D-014",
+   "lecon": "D-02",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "permis"
+   },
+   "q": "Mon permis est suspendu pour 3 mois :",
+   "r": [
+    [
+     "Je ne dois pas conduire ma voiture pendant ces 3 mois",
+     1
+    ],
+    [
+     "Je peux conduire sur de petits trajets",
+     0
+    ],
+    [
+     "Je dois forcément repasser l'examen de conduite",
+     0
+    ]
+   ],
+   "exp": "La suspension est temporaire mais totale : conduire malgré elle est un délit. C'est l'annulation ou l'invalidation qui oblige à obtenir un nouveau permis."
+  },
+  {
+   "id": "D-015",
+   "lecon": "D-02",
+   "diff": 2,
+   "visuel": {
+    "v": "dessus",
+    "voies": "simple",
+    "axe": "discontinue",
+    "trottoir": true,
+    "parking": "creneau",
+    "vehicules": [
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 45,
+      "couleur": "bleu"
+     },
+     {
+      "id": "A",
+      "t": "voiture",
+      "voie": "place",
+      "pos": 55,
+      "couleur": "gris"
+     }
+    ]
+   },
+   "q": "En manœuvrant, j'ai abîmé la voiture A. Son conducteur est absent :",
+   "r": [
+    [
+     "Je pars, car les dégâts sont légers",
+     0
+    ],
+    [
+     "Je laisse mes coordonnées de façon visible",
+     1
+    ],
+    [
+     "J'attends que son conducteur me retrouve",
+     0
+    ]
+   ],
+   "exp": "Même sans témoin et pour une simple rayure, il faut permettre au propriétaire de vous identifier. Partir sans rien laisser peut constituer un délit de fuite."
+  },
+  {
+   "id": "D-016",
+   "lecon": "D-02",
+   "diff": 3,
+   "visuel": null,
+   "q": "Je paie l'amende forfaitaire que j'ai reçue pour un excès de vitesse de 25 km/h :",
+   "r": [
+    [
+     "Je garde tous mes points",
+     0
+    ],
+    [
+     "Je peux encore contester l'infraction ensuite",
+     0
+    ],
+    [
+     "Je reconnais l'infraction et je perds les points prévus",
+     1
+    ]
+   ],
+   "exp": "Le paiement vaut reconnaissance de l'infraction et entraîne le retrait des points, 2 dans ce cas. Pour contester, il faut le faire avant, sans payer, dans le délai indiqué."
+  },
+  {
+   "id": "D-017",
+   "lecon": "D-02",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "police",
+      "ou": "gare-droite"
+     }
+    ],
+    "agent": "face",
+    "tableau": {
+     "vitesse": 30
+    }
+   },
+   "q": "L'agent m'ordonne de m'arrêter. Si je continue ma route :",
+   "r": [
+    [
+     "Je risque seulement une contravention de stationnement",
+     0
+    ],
+    [
+     "Je suis en règle si je n'ai commis aucune infraction",
+     0
+    ],
+    [
+     "Je commets un délit",
+     1
+    ]
+   ],
+   "exp": "Ne pas s'arrêter volontairement est un refus d'obtempérer : un délit, même si l'on n'a rien à se reprocher par ailleurs. On s'arrête en sécurité, dès que possible."
+  },
+  {
+   "id": "D-018",
+   "lecon": "D-03",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "carte-grise"
+   },
+   "q": "Lors d'un contrôle routier, je dois pouvoir présenter :",
+   "r": [
+    [
+     "Mon permis de conduire",
+     1
+    ],
+    [
+     "La facture d'achat de la voiture",
+     0
+    ],
+    [
+     "Le certificat d'immatriculation",
+     1
+    ],
+    [
+     "La vignette d'assurance sur le pare-brise",
+     0
+    ]
+   ],
+   "exp": "Le permis et le certificat d'immatriculation sont demandés. La vignette d'assurance a été supprimée en avril 2024, et la facture ne concerne pas les forces de l'ordre."
+  },
+  {
+   "id": "D-019",
+   "lecon": "D-03",
+   "diff": 1,
+   "visuel": null,
+   "q": "L'assurance minimale obligatoire pour ma voiture est :",
+   "r": [
+    [
+     "L'assurance tous risques",
+     0
+    ],
+    [
+     "La responsabilité civile, dite « au tiers »",
+     1
+    ],
+    [
+     "L'assurance contre le vol",
+     0
+    ]
+   ],
+   "exp": "Seule la responsabilité civile est imposée par la loi : elle garantit l'indemnisation des victimes. Les autres garanties sont facultatives."
+  },
+  {
+   "id": "D-020",
+   "lecon": "D-03",
+   "diff": 3,
+   "visuel": {
+    "v": "dessus",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 46,
+      "couleur": "bleu"
+     },
+     {
+      "id": "A",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 64,
+      "couleur": "rouge",
+      "stop": true
+     }
+    ]
+   },
+   "q": "Je suis assuré seulement au tiers. Je heurte la voiture A et je suis responsable. Mon assurance prend en charge :",
+   "r": [
+    [
+     "Les réparations de la voiture A",
+     1
+    ],
+    [
+     "Les réparations de ma voiture",
+     0
+    ],
+    [
+     "Les blessures de mes passagers",
+     1
+    ]
+   ],
+   "exp": "L'assurance au tiers paie les dommages causés aux autres, passagers compris. Les réparations du véhicule du responsable ne sont couvertes que par une assurance plus complète."
+  },
+  {
+   "id": "D-021",
+   "lecon": "D-03",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "police",
+      "ou": "gare-droite"
+     }
+    ],
+    "agent": "face"
+   },
+   "q": "Aujourd'hui, les forces de l'ordre vérifient que ma voiture est assurée :",
+   "r": [
+    [
+     "En consultant un fichier avec l'immatriculation",
+     1
+    ],
+    [
+     "En regardant la vignette verte du pare-brise",
+     0
+    ],
+    [
+     "En téléphonant à mon garagiste",
+     0
+    ]
+   ],
+   "exp": "Depuis le 1er avril 2024, la vignette et la carte verte ont disparu : la plaque suffit pour vérifier l'assurance dans un fichier."
+  },
+  {
+   "id": "D-022",
+   "lecon": "D-03",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "carte-grise"
+   },
+   "q": "Je déménage. Pour modifier l'adresse sur le certificat d'immatriculation, j'ai :",
+   "r": [
+    [
+     "6 mois",
+     0
+    ],
+    [
+     "1 an",
+     0
+    ],
+    [
+     "1 mois",
+     1
+    ]
+   ],
+   "exp": "Le changement d'adresse se déclare dans le mois. Sans cette mise à jour, vous risquez une amende et vos courriers officiels peuvent se perdre."
+  },
+  {
+   "id": "D-023",
+   "lecon": "D-03",
+   "diff": 2,
+   "visuel": null,
+   "q": "Je vends ma voiture à un particulier. Je dois déclarer la vente à l'administration :",
+   "r": [
+    [
+     "Dans les 15 jours",
+     1
+    ],
+    [
+     "Dans les 6 mois",
+     0
+    ],
+    [
+     "Jamais : c'est à l'acheteur de tout faire",
+     0
+    ]
+   ],
+   "exp": "Le vendeur déclare la cession sous 15 jours. C'est aussi une protection : sans déclaration, il pourrait recevoir les amendes du nouveau conducteur."
+  },
+  {
+   "id": "D-024",
+   "lecon": "D-03",
+   "diff": 2,
+   "visuel": null,
+   "q": "Je conduis une voiture non assurée et je provoque un accident :",
+   "r": [
+    [
+     "Je devrai rembourser les indemnités versées aux victimes",
+     1
+    ],
+    [
+     "Je risque seulement un avertissement",
+     0
+    ],
+    [
+     "L'assurance de l'autre conducteur paie tout à ma place",
+     0
+    ]
+   ],
+   "exp": "Rouler sans assurance est un délit. Un fonds de garantie indemnise les victimes, puis réclame les sommes au responsable, parfois durant des années."
+  },
+  {
+   "id": "D-025",
+   "lecon": "D-03",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "permis"
+   },
+   "q": "Un ami me propose de conduire sa voiture. Avant d'accepter, je vérifie :",
+   "r": [
+    [
+     "Seulement qu'il reste du carburant",
+     0
+    ],
+    [
+     "Que son contrat d'assurance couvre un autre conducteur",
+     1
+    ],
+    [
+     "Que la voiture a moins de 4 ans",
+     0
+    ]
+   ],
+   "exp": "Certains contrats excluent les autres conducteurs ou les novices, ou appliquent une franchise élevée. Mieux vaut le savoir avant un accident."
+  },
+  {
+   "id": "D-026",
+   "lecon": "D-04",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "constat"
+   },
+   "q": "Après un accident matériel, je dispose, pour envoyer le constat à mon assureur, de :",
+   "r": [
+    [
+     "24 heures",
+     0
+    ],
+    [
+     "5 jours ouvrés",
+     1
+    ],
+    [
+     "1 mois",
+     0
+    ]
+   ],
+   "exp": "Le délai est de 5 jours ouvrés pour un accident. Il est plus court en cas de vol : 2 jours ouvrés."
+  },
+  {
+   "id": "D-027",
+   "lecon": "D-04",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "constat"
+   },
+   "q": "Nous venons de remplir un constat amiable sur papier :",
+   "g": [
+    "Le recto, signé par les deux :",
+    "Le verso :"
+   ],
+   "r": [
+    [
+     "Peut être corrigé chez moi",
+     0
+    ],
+    [
+     "Ne doit plus être modifié",
+     1
+    ],
+    [
+     "Se remplit chacun de son côté",
+     1
+    ],
+    [
+     "Se remplit et se signe à deux",
+     0
+    ]
+   ],
+   "exp": "Le recto engage les deux conducteurs : toute modification après signature est interdite. Le verso est la déclaration personnelle de chacun à son assureur."
+  },
+  {
+   "id": "D-028",
+   "lecon": "D-04",
+   "diff": 2,
+   "visuel": null,
+   "q": "L'autre conducteur ne raconte pas l'accident comme moi. Sur le constat :",
+   "r": [
+    [
+     "Je signe quand même : mon assureur rectifiera",
+     0
+    ],
+    [
+     "J'écris mon désaccord dans la case « observations »",
+     1
+    ],
+    [
+     "Je remplis un second recto une fois rentré chez moi",
+     0
+    ]
+   ],
+   "exp": "La case « observations » est prévue pour cela. L'assureur s'appuie sur le recto signé : il ne pourra pas deviner ce qui n'y figure pas."
+  },
+  {
+   "id": "D-029",
+   "lecon": "D-04",
+   "diff": 2,
+   "visuel": {
+    "v": "dessus",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 40,
+      "couleur": "bleu"
+     },
+     {
+      "id": "A",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 57,
+      "couleur": "noir"
+     }
+    ]
+   },
+   "q": "Le conducteur A et moi nous sommes accrochés. Il refuse de remplir le constat :",
+   "r": [
+    [
+     "Je note son numéro d'immatriculation",
+     1
+    ],
+    [
+     "Je l'empêche de partir par la force",
+     0
+    ],
+    [
+     "Je cherche des témoins",
+     1
+    ],
+    [
+     "Je renonce à prévenir mon assureur",
+     0
+    ]
+   ],
+   "exp": "La plaque et les témoins permettront à l'assureur d'agir. On remplit sa partie du constat en signalant le refus dans les observations, puis on l'envoie dans les délais."
+  },
+  {
+   "id": "D-030",
+   "lecon": "D-04",
+   "diff": 2,
+   "visuel": {
+    "v": "dessus",
+    "voies": "simple",
+    "axe": "discontinue",
+    "trottoir": true,
+    "vehicules": [
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 46,
+      "couleur": "bleu",
+      "stop": true
+     },
+     {
+      "id": "A",
+      "t": "voiture",
+      "voie": "face",
+      "pos": 58,
+      "couleur": "blanc",
+      "stop": true
+     }
+    ]
+   },
+   "q": "Ma voiture et une autre se sont accrochées. Personne n'est blessé, les deux véhicules roulent encore mais gênent la circulation :",
+   "r": [
+    [
+     "Je dois attendre la police sans rien déplacer",
+     0
+    ],
+    [
+     "Je remplis le constat au milieu de la chaussée",
+     0
+    ],
+    [
+     "Je photographie la scène puis je dégage la chaussée",
+     1
+    ]
+   ],
+   "exp": "Sans blessé, la présence de la police n'est pas nécessaire. Les photos gardent une trace des positions, et dégager la chaussée évite un second accident."
+  },
+  {
+   "id": "D-031",
+   "lecon": "D-04",
+   "diff": 3,
+   "visuel": {
+    "v": "icone",
+    "code": "constat"
+   },
+   "q": "Après un choc, mon passager se plaint du cou :",
+   "r": [
+    [
+     "J'appelle les secours",
+     1
+    ],
+    [
+     "Je me contente de l'application e-constat auto",
+     0
+    ],
+    [
+     "Je fais prévenir la police ou la gendarmerie",
+     1
+    ]
+   ],
+   "exp": "Une douleur du cou est une blessure possible : il faut alerter et éviter de le faire bouger. L'e-constat est réservé aux accidents sans aucun blessé."
+  },
+  {
+   "id": "D-032",
+   "lecon": "D-04",
+   "diff": 3,
+   "visuel": {
+    "v": "dessus",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "id": "A",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 72,
+      "couleur": "rouge",
+      "stop": true
+     },
+     {
+      "id": "Moi",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 52,
+      "couleur": "bleu",
+      "stop": true
+     },
+     {
+      "id": "B",
+      "t": "voiture",
+      "voie": 1,
+      "pos": 32,
+      "couleur": "gris"
+     }
+    ]
+   },
+   "q": "Le véhicule B m'a percuté et m'a projeté contre le véhicule A. Personne n'est blessé. Je remplis :",
+   "r": [
+    [
+     "Un seul constat pour les trois véhicules",
+     0
+    ],
+    [
+     "Un constat avec A et un autre avec B",
+     1
+    ],
+    [
+     "Un constat avec B uniquement",
+     0
+    ]
+   ],
+   "exp": "Un constat ne concerne que deux véhicules. Dans un choc en chaîne, on en remplit un avec le véhicule de devant et un autre avec celui de derrière."
+  },
+  {
+   "id": "D-033",
+   "lecon": "D-05",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "chargement"
+   },
+   "q": "Mon chargement dépasse de 1,50 m à l'arrière de la voiture :",
+   "r": [
+    [
+     "C'est interdit : rien ne doit dépasser",
+     0
+    ],
+    [
+     "C'est permis, à condition de le signaler",
+     1
+    ],
+    [
+     "C'est permis sans précaution particulière",
+     0
+    ]
+   ],
+   "exp": "À l'arrière, un chargement peut dépasser de 3 m au maximum. Au-delà de 1 m, il doit être signalé par un dispositif réfléchissant, complété par un feu rouge la nuit."
+  },
+  {
+   "id": "D-034",
+   "lecon": "D-05",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "chargement"
+   },
+   "q": "Je transporte une échelle sur le toit. À l'avant de la voiture, elle peut dépasser de :",
+   "r": [
+    [
+     "0 m : aucun dépassement n'est permis",
+     1
+    ],
+    [
+     "1 m",
+     0
+    ],
+    [
+     "3 m",
+     0
+    ]
+   ],
+   "exp": "Un chargement ne doit jamais dépasser à l'avant du véhicule. La tolérance de 3 m n'existe qu'à l'arrière."
+  },
+  {
+   "id": "D-035",
+   "lecon": "D-05",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "remorque"
+   },
+   "q": "Le PTAC de ma voiture est de 1 900 kg et celui de ma remorque de 1 200 kg. Pour conduire cet ensemble :",
+   "r": [
+    [
+     "Il me faut le permis BE",
+     0
+    ],
+    [
+     "Il me faut la formation B96",
+     0
+    ],
+    [
+     "Le permis B suffit",
+     1
+    ]
+   ],
+   "exp": "La remorque dépasse 750 kg, on additionne donc les PTAC : 1 900 + 1 200 = 3 100 kg. Le total reste inférieur à 3 500 kg : le permis B suffit."
+  },
+  {
+   "id": "D-036",
+   "lecon": "D-05",
+   "diff": 3,
+   "visuel": {
+    "v": "icone",
+    "code": "remorque"
+   },
+   "q": "Le PTAC de ma voiture est de 2 300 kg et celui de ma caravane de 1 500 kg. Pour conduire cet ensemble, il me faut au moins :",
+   "r": [
+    [
+     "Le permis B seul",
+     0
+    ],
+    [
+     "Le permis B et la formation B96",
+     1
+    ],
+    [
+     "Le permis BE",
+     0
+    ]
+   ],
+   "exp": "2 300 + 1 500 = 3 800 kg : on dépasse 3 500 kg sans dépasser 4 250 kg. La formation B96 est donc nécessaire, et le permis BE ne l'est qu'au-delà de 4 250 kg."
+  },
+  {
+   "id": "D-037",
+   "lecon": "D-05",
+   "diff": 2,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "B9i"
+    ]
+   },
+   "q": "Je tracte une caravane de 1 200 kg de PTAC. Je peux m'engager sur cette route :",
+   "r": [
+    [
+     "Oui",
+     0
+    ],
+    [
+     "Non",
+     1
+    ]
+   ],
+   "exp": "Ce panneau interdit l'accès aux véhicules qui tractent une caravane ou une remorque de plus de 250 kg. Une voiture seule peut passer."
+  },
+  {
+   "id": "D-038",
+   "lecon": "D-05",
+   "diff": 1,
+   "visuel": null,
+   "q": "Je charge mon coffre avant de partir en vacances. Je place les objets les plus lourds :",
+   "r": [
+    [
+     "Sur la plage arrière",
+     0
+    ],
+    [
+     "En hauteur, au-dessus des sacs",
+     0
+    ],
+    [
+     "Au fond du coffre, contre le dossier arrière",
+     1
+    ]
+   ],
+   "exp": "Placés bas et contre le dossier, les objets lourds gênent moins la tenue de route et ne deviennent pas des projectiles au freinage."
+  },
+  {
+   "id": "D-039",
+   "lecon": "D-05",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "coffre-toit"
+   },
+   "q": "J'installe un coffre de toit chargé sur ma voiture :",
+   "r": [
+    [
+     "Elle est plus sensible au vent latéral",
+     1
+    ],
+    [
+     "Elle tient mieux la route",
+     0
+    ],
+    [
+     "Elle consomme davantage",
+     1
+    ],
+    [
+     "Je dois tenir compte de sa nouvelle hauteur",
+     1
+    ]
+   ],
+   "exp": "Le coffre augmente la prise au vent et relève le centre de gravité : la voiture penche plus et consomme plus. La hauteur compte à l'entrée des parkings et sous les ponts."
+  },
+  {
+   "id": "D-040",
+   "lecon": "D-06",
+   "diff": 1,
+   "visuel": null,
+   "q": "Pour réussir l'examen théorique du code, je dois obtenir au moins :",
+   "r": [
+    [
+     "30 bonnes réponses sur 40",
+     0
+    ],
+    [
+     "35 bonnes réponses sur 40",
+     1
+    ],
+    [
+     "38 bonnes réponses sur 40",
+     0
+    ]
+   ],
+   "exp": "Il faut 35 bonnes réponses sur 40, soit 5 erreurs au plus. Une question à plusieurs bonnes réponses n'est réussie que si toutes sont cochées."
+  },
+  {
+   "id": "D-041",
+   "lecon": "D-06",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "permis"
+   },
+   "q": "Je viens de réussir l'examen du code. Ma réussite :",
+   "g": [
+    "Reste valable :",
+    "Me permet de passer l'épreuve de conduite :"
+   ],
+   "r": [
+    [
+     "1 an",
+     0
+    ],
+    [
+     "5 ans",
+     1
+    ],
+    [
+     "5 fois au maximum",
+     1
+    ],
+    [
+     "Une seule fois",
+     0
+    ]
+   ],
+   "exp": "Le code reste valable 5 ans et permet de se présenter à 5 épreuves pratiques. Au-delà, il faut le repasser."
+  },
+  {
+   "id": "D-042",
+   "lecon": "D-06",
+   "diff": 1,
+   "visuel": null,
+   "q": "En conduite accompagnée (AAC), je peux m'inscrire et passer le code à partir de :",
+   "r": [
+    [
+     "15 ans",
+     1
+    ],
+    [
+     "16 ans",
+     0
+    ],
+    [
+     "17 ans",
+     0
+    ]
+   ],
+   "exp": "La conduite accompagnée est ouverte dès 15 ans. L'âge de 16 ans concerne le code dans les autres filières, et 17 ans l'épreuve pratique du permis B."
+  },
+  {
+   "id": "D-043",
+   "lecon": "D-06",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "tracteur",
+      "ou": "devant-loin"
+     }
+    ],
+    "tableau": {
+     "vitesse": 70
+    }
+   },
+   "q": "En conduite accompagnée (AAC), avant l'épreuve pratique, je dois avoir conduit avec mon accompagnateur pendant au moins :",
+   "g": [
+    "En durée :",
+    "En distance :"
+   ],
+   "r": [
+    [
+     "6 mois",
+     0
+    ],
+    [
+     "1 an",
+     1
+    ],
+    [
+     "3 000 km",
+     1
+    ],
+    [
+     "1 000 km",
+     0
+    ]
+   ],
+   "exp": "La phase accompagnée dure au moins un an et 3 000 km. Cette expérience variée fait baisser le risque d'accident après le permis."
+  },
+  {
+   "id": "D-044",
+   "lecon": "D-06",
+   "diff": 1,
+   "visuel": null,
+   "q": "Le jour de l'examen du code, je dois présenter :",
+   "r": [
+    [
+     "Ma convocation",
+     1
+    ],
+    [
+     "Mon livre de code",
+     0
+    ],
+    [
+     "Une pièce d'identité",
+     1
+    ]
+   ],
+   "exp": "La convocation et la pièce d'identité permettent de vérifier que vous êtes bien inscrit. Aucun document ne peut être consulté pendant l'épreuve."
+  },
+  {
+   "id": "D-045",
+   "lecon": "D-06",
+   "diff": 3,
+   "visuel": {
+    "v": "icone",
+    "code": "permis"
+   },
+   "q": "J'ai réussi l'épreuve pratique et j'ai téléchargé mon certificat d'examen (CEPC) :",
+   "r": [
+    [
+     "Il me permet de conduire en France pendant 4 mois",
+     1
+    ],
+    [
+     "Il me permet de conduire dans toute l'Europe",
+     0
+    ],
+    [
+     "Je le présente avec une pièce d'identité",
+     1
+    ]
+   ],
+   "exp": "Le certificat remplace le permis pendant 4 mois, avec une pièce d'identité, mais uniquement en France. Il faut demander le titre définitif sans attendre."
+  }
+ ]
+}

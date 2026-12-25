@@ -1,0 +1,1246 @@
+{
+ "theme": "A",
+ "lecons": [
+  {
+   "id": "A-01",
+   "titre": "Protéger et baliser",
+   "min": 7,
+   "intro": "Le premier geste qui sauve n'est pas un soin : c'est d'éviter un second accident. Protéger passe toujours avant tout le reste.",
+   "blocs": [
+    {
+     "t": "p",
+     "x": "Devant un accident, on agit toujours dans le même ordre : **Protéger, Alerter, Secourir**. Sauter une étape met en danger les victimes, les témoins et vous-même."
+    },
+    {
+     "t": "p",
+     "x": "Porter assistance à une personne en danger est une **obligation légale**. On ne vous demande pas de prendre des risques ni d'être médecin : prévenir les secours, c'est déjà aider."
+    },
+    {
+     "t": "h",
+     "x": "S'arrêter sans aggraver la situation"
+    },
+    {
+     "t": "ol",
+     "x": [
+      "Ralentir en prévenant les véhicules qui suivent avec les **feux de détresse**.",
+      "Se garer à l'écart, sans gêner l'arrivée des secours, et couper le moteur.",
+      "Enfiler le **gilet haute visibilité avant de sortir** du véhicule.",
+      "Faire sortir les passagers du côté opposé à la circulation et les mettre **derrière la glissière** ou loin de la chaussée."
+     ]
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "triangle-gilet"
+     },
+     "legende": "Le gilet se range dans l'habitacle, à portée de main, et non dans le coffre."
+    },
+    {
+     "t": "h",
+     "x": "Baliser"
+    },
+    {
+     "t": "chiffre",
+     "n": "30",
+     "u": "m au moins",
+     "x": "entre le triangle et le véhicule ou l'obstacle. Il doit être visible à 100 m environ : avant un virage ou un sommet de côte, on le place plus tôt."
+    },
+    {
+     "t": "p",
+     "x": "Posez le triangle si vous pouvez le faire sans danger, en marchant sur l'accotement, face aux véhicules. D'autres témoins peuvent avertir la circulation de chaque côté, bien en amont et hors de la chaussée."
+    },
+    {
+     "t": "attention",
+     "x": "**Sur autoroute, on ne pose pas le triangle** : marcher près des voies est trop dangereux. Feux de détresse, gilet, tout le monde derrière la glissière, puis appel des secours."
+    },
+    {
+     "t": "h",
+     "x": "Rendre la zone plus sûre"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Couper le contact des véhicules accidentés et serrer leur frein à main.",
+      "Interdire de fumer : du carburant a pu se répandre.",
+      "La nuit, éclairer la zone sans éblouir les autres conducteurs.",
+      "Éloigner les curieux.",
+      "Véhicule électrique ou hybride : ne pas toucher aux câbles orange ni à une batterie abîmée, et le signaler aux secours."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Quand les secours sont déjà sur place"
+    },
+    {
+     "t": "p",
+     "x": "Ne vous arrêtez pas pour regarder et ne filmez pas. Ralentissez, changez de voie si possible, laissez de l'espace aux intervenants et suivez leurs indications."
+    },
+    {
+     "t": "astuce",
+     "x": "Retenez la règle **P-A-S** : Protéger, Alerter, Secourir. Elle avance pas à pas, toujours dans cet ordre."
+    }
+   ],
+   "retenir": [
+    "Toujours dans l'ordre : Protéger, Alerter, Secourir.",
+    "Feux de détresse et gilet avant de sortir.",
+    "Triangle à 30 m au moins, visible à 100 m, sauf sur autoroute.",
+    "Passagers derrière la glissière.",
+    "Contact coupé, pas de cigarette, curieux éloignés."
+   ]
+  },
+  {
+   "id": "A-02",
+   "titre": "Alerter les secours",
+   "min": 6,
+   "intro": "Une alerte claire fait gagner de précieuses minutes. Quel numéro composer, quoi dire, et quand raccrocher ?",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Les numéros d'urgence"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Numéro",
+      "Service",
+      "Quand ?"
+     ],
+     "lignes": [
+      [
+       "15",
+       "SAMU",
+       "urgence médicale, malaise"
+      ],
+      [
+       "18",
+       "Sapeurs-pompiers",
+       "accident, incendie, secours"
+      ],
+      [
+       "17",
+       "Police, gendarmerie",
+       "danger, agression, délit"
+      ],
+      [
+       "112",
+       "Urgences",
+       "partout dans l'Union européenne"
+      ],
+      [
+       "114",
+       "Urgences par SMS, application ou visio",
+       "personne sourde, malentendante, ou qui ne peut pas parler"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Tous ces appels sont **gratuits**. Les services communiquent entre eux : si vous hésitez, composez le **112** et l'on vous orientera."
+    },
+    {
+     "t": "h",
+     "x": "Que faut-il dire ?"
+    },
+    {
+     "t": "ol",
+     "x": [
+      "**Où** : commune, route, numéro, sens de circulation, point de repère.",
+      "**Quoi** : accident, malaise, incendie, nombre et type de véhicules.",
+      "**Combien** de victimes, et dans quel état : parlent-elles, respirent-elles, saignent-elles ?",
+      "**Quels dangers** : feu, fuite de carburant, personne coincée, matière dangereuse.",
+      "**Ce qui a déjà été fait**."
+     ]
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "alerter"
+     },
+     "legende": "Restez calme, parlez lentement et répondez aux questions."
+    },
+    {
+     "t": "attention",
+     "x": "**Ne raccrochez pas le premier.** L'opérateur peut avoir besoin d'une précision ou vous guider dans les gestes à faire. Mettez le haut-parleur pour garder les mains libres."
+    },
+    {
+     "t": "h",
+     "x": "Sur autoroute"
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "borne-appel"
+     },
+     "legende": "Une borne orange est installée tous les 2 km environ."
+    },
+    {
+     "t": "p",
+     "x": "La borne d'appel d'urgence a deux avantages : elle est gratuite et **elle indique automatiquement votre position**. Rejoignez-la en marchant derrière la glissière. Si elle est trop loin ou difficile d'accès, appelez le 112 en donnant l'autoroute, le sens et le dernier point kilométrique vu."
+    },
+    {
+     "t": "h",
+     "x": "Le bouton SOS de la voiture"
+    },
+    {
+     "t": "p",
+     "x": "Les voitures récentes sont équipées d'un système d'appel d'urgence relié au 112. Il se déclenche **tout seul lors d'un choc grave**, ou en appuyant sur le bouton SOS, et transmet la position du véhicule. On peut aussi s'en servir pour signaler un accident dont on est témoin."
+    },
+    {
+     "t": "astuce",
+     "x": "Si une autre personne appelle à votre place, demandez-lui de **revenir confirmer** que l'alerte est passée. Désignez-la clairement : « Vous, avec la veste rouge, appelez le 18 »."
+    }
+   ],
+   "retenir": [
+    "15 SAMU, 18 pompiers, 17 police, 112 en Europe, 114 par SMS.",
+    "Dire : où, quoi, combien de victimes, leur état, les dangers.",
+    "On raccroche seulement quand l'opérateur le demande.",
+    "Sur autoroute, la borne orange localise l'appel.",
+    "Le bouton SOS prévient les secours et transmet la position."
+   ]
+  },
+  {
+   "id": "A-03",
+   "titre": "Examiner et secourir",
+   "min": 9,
+   "intro": "Une fois la zone protégée et les secours prévenus, quelques gestes simples peuvent sauver une vie. Une formation d'une journée aux premiers secours permet de les pratiquer pour de vrai.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Regarder dans l'ordre"
+    },
+    {
+     "t": "ol",
+     "x": [
+      "**Saigne-t-elle abondamment ?** On arrête le saignement tout de suite.",
+      "**Répond-elle ?** « Vous m'entendez ? Serrez-moi la main. »",
+      "**Respire-t-elle ?** Tête basculée doucement en arrière, menton relevé, on regarde le ventre et la poitrine pendant 10 secondes au plus."
+     ]
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Constat",
+      "Geste principal"
+     ],
+     "lignes": [
+      [
+       "Saignement abondant",
+       "appuyer fortement"
+      ],
+      [
+       "Répond, mais se sent mal",
+       "mettre au repos, avis médical (15)"
+      ],
+      [
+       "Ne répond pas, respire",
+       "protéger la respiration (voir plus bas)"
+      ],
+      [
+       "Ne répond pas, ne respire pas",
+       "massage cardiaque et défibrillateur"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Hémorragie : appuyer"
+    },
+    {
+     "t": "p",
+     "x": "**Appuyez directement et fortement sur la plaie**, avec un tissu propre si possible et une main protégée (gant, sac plastique). Allongez la personne et maintenez l'appui jusqu'à l'arrivée des secours. Si l'appui est impossible ou ne suffit pas **sur un bras ou une jambe**, posez un garrot entre le cœur et la plaie, jamais sur une articulation."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "garrot"
+     },
+     "legende": "Notez l'heure de pose. Le garrot reste visible et ne se desserre pas : seul un médecin l'enlève."
+    },
+    {
+     "t": "h",
+     "x": "Elle ne répond pas mais respire"
+    },
+    {
+     "t": "p",
+     "x": "Le risque est l'étouffement : la langue retombe et les liquides s'accumulent. Après un **malaise, sans choc ni chute**, tournez-la sur le côté, en **position latérale de sécurité (PLS)**, bouche ouverte vers le sol. Alertez et surveillez sa respiration en permanence."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "pls"
+     },
+     "legende": "PLS : position stable sur le côté, tête en arrière, bouche ouverte vers le sol."
+    },
+    {
+     "t": "attention",
+     "x": "**Après un choc**, la colonne vertébrale peut être touchée. Laissez la personne sur le dos, bougez-la le moins possible, surveillez sa respiration et suivez les consignes des secours. **Si elle vomit, ou si les secours le demandent, tournez-la sur le côté** en gardant la tête, le cou et le dos alignés."
+    },
+    {
+     "t": "h",
+     "x": "Elle ne répond pas et ne respire pas"
+    },
+    {
+     "t": "p",
+     "x": "C'est un arrêt cardiaque. Une respiration très lente et bruyante compte comme une absence de respiration. Faites alerter et apporter un défibrillateur, puis commencez : mains au centre de la poitrine, bras tendus, **30 compressions puis 2 insufflations**. Si vous ne pouvez pas faire le bouche-à-bouche, massez sans arrêt."
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Massage chez l'adulte",
+      "Repère"
+     ],
+     "lignes": [
+      [
+       "Rythme",
+       "100 à 120 compressions par minute"
+      ],
+      [
+       "Profondeur",
+       "5 à 6 cm"
+      ],
+      [
+       "Relais, si vous êtes plusieurs",
+       "toutes les 2 minutes"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Le **défibrillateur (DAE)** peut être utilisé par tout le monde. Allumez-le et suivez la voix : il analyse le cœur et ne délivre un choc que si c'est utile. Personne ne touche la victime pendant l'analyse et le choc."
+    },
+    {
+     "t": "p",
+     "x": "**Brûlure** : faites couler de l'eau tempérée (15 à 25 °C) au moins 10 minutes, idéalement 20. Retirez les vêtements qui ne collent pas à la peau ; ni glace, ni corps gras. **Malaise** : une douleur dans la poitrine, un visage déformé, un bras faible ou des difficultés à parler imposent d'appeler le 15 immédiatement."
+    }
+   ],
+   "retenir": [
+    "Saignement abondant : appuyer fort, garrot sur un membre si cela ne suffit pas.",
+    "Inconscient qui respire après un malaise : PLS et surveillance.",
+    "Après un choc : bouger le moins possible, sur le côté si la personne vomit.",
+    "Ne respire pas : 100 à 120 compressions par minute, 5 à 6 cm, et défibrillateur.",
+    "Brûlure : eau tempérée, au moins 10 minutes."
+   ]
+  },
+  {
+   "id": "A-04",
+   "titre": "Ce qu'il ne faut jamais faire et cas particuliers",
+   "min": 7,
+   "intro": "Vouloir bien faire peut aggraver une blessure. Voici les erreurs classiques, puis les bons réflexes face à un motard, un feu, un tunnel ou une panne sur autoroute.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Les gestes interdits"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Déplacer un blessé**, sauf danger immédiat que l'on ne peut pas supprimer : incendie, noyade, risque d'être percuté.",
+      "**Retirer le casque** d'un motard.",
+      "**Donner à boire, à manger ou un médicament**, même si la personne le demande : elle peut s'étouffer ou devoir être opérée.",
+      "**Retirer un objet planté** dans une plaie : il limite peut-être le saignement.",
+      "**Redresser un membre** déformé ou asseoir de force un blessé."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "À la place : on **couvre** la personne, on lui **parle** calmement, on lui demande de ne pas bouger la tête et on surveille son état jusqu'à l'arrivée des secours. Si son état s'aggrave, on les rappelle."
+    },
+    {
+     "t": "h",
+     "x": "Le motard à terre"
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "casque-motard"
+     },
+     "legende": "Le casque reste en place : le retirer peut aggraver une lésion du cou."
+    },
+    {
+     "t": "p",
+     "x": "Relevez doucement la visière pour lui parler et surveiller sa respiration. Demandez-lui de ne pas bouger. S'il ne respire pas, dites-le aussitôt aux secours au téléphone : ils vous guideront geste par geste."
+    },
+    {
+     "t": "h",
+     "x": "Le véhicule en feu"
+    },
+    {
+     "t": "ol",
+     "x": [
+      "S'arrêter, couper le contact, faire sortir et **éloigner tout le monde**.",
+      "Appeler le **18 ou le 112**.",
+      "N'utiliser un extincteur que sur un départ de feu, à distance, en visant la base des flammes."
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "N'ouvrez pas le capot en grand : l'arrivée d'air ferait grandir le feu. Si les flammes ou la fumée gagnent, abandonnez le véhicule et tout ce qu'il contient."
+    },
+    {
+     "t": "h",
+     "x": "Dans un tunnel"
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "tunnel-securite"
+     },
+     "legende": "Repérez les issues de secours, les niches et les téléphones dès l'entrée."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Panne** : feux de détresse, rejoindre si possible la sortie ou un emplacement d'arrêt d'urgence, puis utiliser le téléphone de secours du tunnel, qui vous localise.",
+      "**Fumée ou incendie** : arrêter le moteur, **laisser la clé sur place** et quitter le tunnel à pied par l'issue de secours la plus proche.",
+      "Ne jamais faire demi-tour, et ne revenir au véhicule que si les autorités l'autorisent."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Sur autoroute et au passage à niveau"
+    },
+    {
+     "t": "p",
+     "x": "**Autoroute** : arrêt le plus à droite possible sur la bande d'arrêt d'urgence ou un refuge, feux de détresse, gilet, tout le monde derrière la glissière et borne orange ou 112. On ne répare rien sur place et on ne traverse jamais les voies."
+    },
+    {
+     "t": "p",
+     "x": "**Véhicule bloqué sur un passage à niveau** : faites sortir tous les occupants immédiatement, éloignez-vous des voies et prévenez avec le **téléphone du passage à niveau**, relié directement au gestionnaire de la voie ferrée."
+    }
+   ],
+   "retenir": [
+    "On ne déplace pas un blessé, sauf danger immédiat impossible à supprimer.",
+    "Le casque du motard reste en place.",
+    "Rien à boire, rien à manger.",
+    "Fumée dans un tunnel : moteur arrêté, clé laissée, sortie à pied.",
+    "Passage à niveau : on évacue d'abord, on téléphone ensuite."
+   ]
+  }
+ ],
+ "astuces": [
+  {
+   "id": "A-a01",
+   "genre": "memo",
+   "titre": "P-A-S",
+   "x": "**P**rotéger, **A**lerter, **S**ecourir. Quand une question demande la première action, cherchez celle qui protège."
+  },
+  {
+   "id": "A-a02",
+   "genre": "memo",
+   "titre": "15, 17, 18, 112, 114",
+   "x": "**15** pour la santé, **17** pour la police, **18** pour les pompiers. **112** partout en Europe. **114** quand on ne peut ni entendre ni parler."
+  },
+  {
+   "id": "A-a03",
+   "genre": "piege",
+   "titre": "Le triangle sur autoroute",
+   "x": "La réponse qui propose de poser le triangle sur l'autoroute est un piège. On se met à l'abri derrière la glissière et on appelle."
+  },
+  {
+   "id": "A-a04",
+   "genre": "piege",
+   "titre": "Le blessé a soif",
+   "x": "Même conscient, même s'il insiste : on ne lui donne rien à boire. On le couvre et on lui parle."
+  },
+  {
+   "id": "A-a05",
+   "genre": "chiffre",
+   "titre": "30 – 2 – 100 à 120",
+   "x": "**30** compressions, **2** insufflations, **100 à 120** par minute, à **5 ou 6 cm** de profondeur chez l'adulte."
+  },
+  {
+   "id": "A-a06",
+   "genre": "methode",
+   "titre": "Respire ou ne respire pas ?",
+   "x": "Face à une personne qui ne répond pas, cherchez dans la question ce mot-clé. **Respire** : on protège sa respiration et on surveille. **Ne respire pas** : massage et défibrillateur."
+  }
+ ],
+ "cartes": [
+  {
+   "id": "A-c01",
+   "r": "Dans quel ordre agir devant un accident ?",
+   "v": "Protéger, Alerter, Secourir."
+  },
+  {
+   "id": "A-c02",
+   "r": "À quelle distance placer le triangle ?",
+   "v": "À 30 m au moins, visible à 100 m environ. Pas sur autoroute."
+  },
+  {
+   "id": "A-c03",
+   "r": "Quel numéro dans toute l'Union européenne ?",
+   "v": "Le 112."
+  },
+  {
+   "id": "A-c04",
+   "r": "Quel numéro par SMS pour une personne sourde ?",
+   "v": "Le 114."
+  },
+  {
+   "id": "A-c05",
+   "r": "Quand raccrocher avec les secours ?",
+   "v": "Seulement quand l'opérateur le demande."
+  },
+  {
+   "id": "A-c06",
+   "r": "Saignement abondant au bras : premier geste ?",
+   "v": "Appuyer fortement et directement sur la plaie."
+  },
+  {
+   "id": "A-c07",
+   "r": "Inconscient qui respire après un malaise sans choc ?",
+   "v": "Position latérale de sécurité, alerte et surveillance."
+  },
+  {
+   "id": "A-c08",
+   "r": "Rythme du massage cardiaque ?",
+   "v": "100 à 120 compressions par minute."
+  },
+  {
+   "id": "A-c09",
+   "r": "Motard à terre : que faire de son casque ?",
+   "v": "Le laisser en place."
+  },
+  {
+   "id": "A-c10",
+   "r": "Fumée dans un tunnel ?",
+   "v": "Arrêter le moteur, laisser la clé et sortir à pied par l'issue de secours."
+  }
+ ],
+ "questions": [
+  {
+   "id": "A-001",
+   "lecon": "A-01",
+   "diff": 1,
+   "visuel": null,
+   "q": "J'arrive le premier sur un accident. J'agis dans l'ordre suivant :",
+   "r": [
+    [
+     "Secourir, alerter, protéger",
+     0
+    ],
+    [
+     "Protéger, alerter, secourir",
+     1
+    ],
+    [
+     "Alerter, secourir, protéger",
+     0
+    ]
+   ],
+   "exp": "On protège d'abord la zone pour éviter un second accident, puis on alerte et enfin on secourt. Se précipiter vers les blessés expose tout le monde à être percuté."
+  },
+  {
+   "id": "A-002",
+   "lecon": "A-01",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "triangle-gilet"
+   },
+   "q": "Ma voiture est immobilisée au bord d'une route. Avant d'en sortir :",
+   "r": [
+    [
+     "J'allume les feux de détresse",
+     1
+    ],
+    [
+     "J'ouvre le capot",
+     0
+    ],
+    [
+     "J'enfile le gilet haute visibilité",
+     1
+    ]
+   ],
+   "exp": "Les feux de détresse préviennent les autres, et le gilet doit être porté avant de poser le pied dehors. C'est pour cela qu'il se range dans l'habitacle."
+  },
+  {
+   "id": "A-003",
+   "lecon": "A-01",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant-loin",
+      "feux": "detresse",
+      "couleur": "blanc"
+     }
+    ]
+   },
+   "q": "La voiture blanche est en panne. Sur cette route, le triangle se place en amont, à une distance d'au moins :",
+   "r": [
+    [
+     "5 m",
+     0
+    ],
+    [
+     "10 m",
+     0
+    ],
+    [
+     "30 m",
+     1
+    ]
+   ],
+   "exp": "Le triangle se place à 30 m au moins et doit être visible à 100 m environ. À 5 ou 10 m, les conducteurs n'auraient pas le temps de ralentir."
+  },
+  {
+   "id": "A-004",
+   "lecon": "A-01",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "triangle-gilet"
+   },
+   "q": "Ma voiture est en panne sur la bande d'arrêt d'urgence d'une autoroute :",
+   "r": [
+    [
+     "Je pose le triangle 30 m derrière ma voiture",
+     0
+    ],
+    [
+     "Je fais passer mes passagers derrière la glissière",
+     1
+    ],
+    [
+     "Nous attendons assis dans la voiture",
+     0
+    ],
+    [
+     "J'appelle avec la borne orange ou le 112",
+     1
+    ]
+   ],
+   "exp": "À pied au bord des voies ou assis dans la voiture, on risque d'être percuté. Sur autoroute, on ne pose pas le triangle : on se met à l'abri et on appelle."
+  },
+  {
+   "id": "A-005",
+   "lecon": "A-01",
+   "diff": 2,
+   "visuel": null,
+   "q": "Un véhicule accidenté a encore son moteur en marche. Si je peux l'approcher sans danger :",
+   "r": [
+    [
+     "Je laisse le moteur tourner pour le chauffage",
+     0
+    ],
+    [
+     "Je coupe le contact",
+     1
+    ],
+    [
+     "Je déplace le véhicule pour libérer la route",
+     0
+    ]
+   ],
+   "exp": "Couper le contact réduit le risque d'incendie. Déplacer un véhicule accidenté peut aggraver l'état d'une victime coincée ou créer un nouveau danger."
+  },
+  {
+   "id": "A-006",
+   "lecon": "A-01",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "ambulance",
+      "ou": "gare-droite",
+      "feux": "gyrophare"
+     },
+     {
+      "t": "police",
+      "ou": "face",
+      "feux": "gyrophare"
+     }
+    ],
+    "tableau": {
+     "vitesse": 40
+    }
+   },
+   "q": "Les secours sont déjà présents sur un accident :",
+   "r": [
+    [
+     "Je ralentis et je poursuis ma route avec prudence",
+     1
+    ],
+    [
+     "Je m'arrête pour regarder",
+     0
+    ],
+    [
+     "Je filme la scène pour témoigner",
+     0
+    ]
+   ],
+   "exp": "S'arrêter sans être utile gêne les secours et crée un nouveau risque de collision. On ralentit, on laisse de l'espace et on suit les indications."
+  },
+  {
+   "id": "A-007",
+   "lecon": "A-01",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "passage-niveau"
+   },
+   "q": "Ma voiture est bloquée sur les voies d'un passage à niveau :",
+   "r": [
+    [
+     "Je reste au volant pour essayer de redémarrer",
+     0
+    ],
+    [
+     "Je pose le triangle avant de faire sortir mes passagers",
+     0
+    ],
+    [
+     "Je fais sortir tout le monde, puis j'utilise le téléphone du passage à niveau",
+     1
+    ]
+   ],
+   "exp": "Un train ne peut pas s'arrêter à temps : on évacue d'abord, on s'éloigne des voies, puis on appelle. Le téléphone du passage à niveau est relié au gestionnaire ferroviaire."
+  },
+  {
+   "id": "A-008",
+   "lecon": "A-02",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "alerter"
+   },
+   "q": "En voyage dans un autre pays de l'Union européenne, j'appelle les secours en composant :",
+   "r": [
+    [
+     "Le 15",
+     0
+    ],
+    [
+     "Le 17",
+     0
+    ],
+    [
+     "Le 112",
+     1
+    ]
+   ],
+   "exp": "Le 112 fonctionne dans toute l'Union européenne, gratuitement. Le 15 et le 17 sont des numéros français."
+  },
+  {
+   "id": "A-009",
+   "lecon": "A-02",
+   "diff": 2,
+   "visuel": null,
+   "q": "Une personne sourde est témoin d'un accident. Pour joindre les secours, elle peut envoyer un SMS au :",
+   "r": [
+    [
+     "114",
+     1
+    ],
+    [
+     "112",
+     0
+    ],
+    [
+     "18",
+     0
+    ]
+   ],
+   "exp": "Le 114 reçoit les SMS et les messages de son application, puis prévient le service adapté. Il sert aussi à toute personne pour qui parler est dangereux."
+  },
+  {
+   "id": "A-010",
+   "lecon": "A-02",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "borne-appel"
+   },
+   "q": "Sur autoroute, l'intérêt de cet équipement est :",
+   "r": [
+    [
+     "Qu'il permet de me localiser",
+     1
+    ],
+    [
+     "Qu'il me met en relation avec mon assureur",
+     0
+    ],
+    [
+     "Qu'il prévient automatiquement ma famille",
+     0
+    ]
+   ],
+   "exp": "La borne met en relation gratuitement avec un service d'urgence et indique sa position. On la rejoint en marchant derrière la glissière."
+  },
+  {
+   "id": "A-011",
+   "lecon": "A-02",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "proteger"
+   },
+   "q": "Lors de mon appel aux secours, je dois indiquer :",
+   "r": [
+    [
+     "Le lieu précis de l'accident",
+     1
+    ],
+    [
+     "Le nom du conducteur que je crois responsable",
+     0
+    ],
+    [
+     "Le nombre de victimes et leur état",
+     1
+    ]
+   ],
+   "exp": "Le lieu, la nature de l'accident, les victimes et les dangers permettent d'envoyer les bons moyens. La responsabilité sera étudiée plus tard et ne concerne pas l'alerte."
+  },
+  {
+   "id": "A-012",
+   "lecon": "A-02",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "alerter"
+   },
+   "q": "J'ai donné toutes les informations aux secours. Je raccroche :",
+   "r": [
+    [
+     "Dès que j'ai fini de parler",
+     0
+    ],
+    [
+     "Quand l'opérateur me le demande",
+     1
+    ],
+    [
+     "Au bout d'une minute, pour libérer la ligne",
+     0
+    ]
+   ],
+   "exp": "L'opérateur peut avoir besoin d'une précision ou vous guider dans les gestes. Raccrocher trop tôt peut retarder les secours."
+  },
+  {
+   "id": "A-013",
+   "lecon": "A-02",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "poste-conduite"
+   },
+   "q": "Le système d'appel d'urgence d'une voiture récente (bouton SOS) :",
+   "r": [
+    [
+     "Sert à signaler un embouteillage",
+     0
+    ],
+    [
+     "Peut appeler tout seul après un choc grave",
+     1
+    ],
+    [
+     "Transmet la position du véhicule",
+     1
+    ],
+    [
+     "Remplace le constat amiable",
+     0
+    ]
+   ],
+   "exp": "Il appelle les secours automatiquement en cas de choc grave, ou quand on appuie sur le bouton, et transmet la position. Il est réservé aux urgences."
+  },
+  {
+   "id": "A-014",
+   "lecon": "A-03",
+   "diff": 1,
+   "visuel": null,
+   "q": "Un blessé saigne abondamment du bras. Mon premier geste est :",
+   "r": [
+    [
+     "De passer la plaie sous l'eau",
+     0
+    ],
+    [
+     "D'appuyer fortement sur la plaie",
+     1
+    ],
+    [
+     "De lui faire lever les deux bras",
+     0
+    ]
+   ],
+   "exp": "Seul un appui direct et continu arrête le saignement. Rincer la plaie fait perdre du temps et n'arrête pas une hémorragie."
+  },
+  {
+   "id": "A-015",
+   "lecon": "A-03",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "garrot"
+   },
+   "q": "Je pose un garrot :",
+   "r": [
+    [
+     "Sur toute plaie qui saigne",
+     0
+    ],
+    [
+     "Au cou ou au ventre si besoin",
+     0
+    ],
+    [
+     "Sur un bras ou une jambe, si l'appui direct est impossible ou insuffisant",
+     1
+    ]
+   ],
+   "exp": "L'appui direct est toujours le premier choix. Le garrot est réservé aux membres, quand cet appui ne peut pas être fait ou n'arrête pas le saignement."
+  },
+  {
+   "id": "A-016",
+   "lecon": "A-03",
+   "diff": 3,
+   "visuel": null,
+   "q": "Après avoir posé un garrot sur une jambe :",
+   "r": [
+    [
+     "Je note l'heure de la pose",
+     1
+    ],
+    [
+     "Je le desserre toutes les 10 minutes",
+     0
+    ],
+    [
+     "Je le laisse serré jusqu'à la prise en charge médicale",
+     1
+    ]
+   ],
+   "exp": "L'heure de pose est utile au médecin. Desserrer le garrot fait repartir le saignement et peut provoquer un malaise grave : seul un médecin l'enlève."
+  },
+  {
+   "id": "A-017",
+   "lecon": "A-03",
+   "diff": 2,
+   "visuel": null,
+   "q": "Mon passager a fait un malaise, sans choc ni chute. Il ne répond pas mais respire normalement :",
+   "r": [
+    [
+     "Je l'assois et je lui donne de l'eau",
+     0
+    ],
+    [
+     "Je l'allonge sur le côté, en position latérale de sécurité",
+     1
+    ],
+    [
+     "Je commence un massage cardiaque",
+     0
+    ]
+   ],
+   "exp": "Sur le côté, la langue et les liquides ne bloquent pas la respiration. L'eau peut l'étouffer, et le massage est réservé à une personne qui ne respire pas."
+  },
+  {
+   "id": "A-018",
+   "lecon": "A-03",
+   "diff": 1,
+   "visuel": null,
+   "q": "Une personne ne répond pas et ne respire pas. Les secours sont prévenus :",
+   "r": [
+    [
+     "J'attends leur arrivée sans la toucher",
+     0
+    ],
+    [
+     "Je la mets en position latérale de sécurité",
+     0
+    ],
+    [
+     "Je commence un massage cardiaque et je demande un défibrillateur",
+     1
+    ]
+   ],
+   "exp": "Sans massage, le cerveau manque d'oxygène en quelques minutes. La position latérale de sécurité ne convient qu'à une personne qui respire."
+  },
+  {
+   "id": "A-019",
+   "lecon": "A-03",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "massage"
+   },
+   "q": "Chez un adulte, je réalise le massage cardiaque avec :",
+   "g": [
+    "Un rythme de :",
+    "Une profondeur de :"
+   ],
+   "r": [
+    [
+     "40 à 60 compressions par minute",
+     0
+    ],
+    [
+     "100 à 120 compressions par minute",
+     1
+    ],
+    [
+     "5 à 6 cm",
+     1
+    ],
+    [
+     "1 à 2 cm",
+     0
+    ]
+   ],
+   "exp": "Il faut masser vite et fort : 100 à 120 compressions par minute, en enfonçant le thorax de 5 à 6 cm. Un massage lent ou léger ne fait pas circuler le sang."
+  },
+  {
+   "id": "A-020",
+   "lecon": "A-03",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "dae"
+   },
+   "q": "Cet appareil :",
+   "r": [
+    [
+     "Est réservé aux médecins et aux pompiers",
+     0
+    ],
+    [
+     "Peut être utilisé par tout le monde",
+     1
+    ],
+    [
+     "Exige un diplôme de secouriste",
+     0
+    ]
+   ],
+   "exp": "Le défibrillateur analyse lui-même le cœur et ne délivre un choc que si c'est nécessaire. Il n'exige aucune formation : il suffit de suivre ses indications."
+  },
+  {
+   "id": "A-021",
+   "lecon": "A-03",
+   "diff": 2,
+   "visuel": null,
+   "q": "Une personne vient de se brûler la main avec un moteur chaud :",
+   "r": [
+    [
+     "J'applique un corps gras",
+     0
+    ],
+    [
+     "Je pose de la glace sur la brûlure",
+     0
+    ],
+    [
+     "Je fais couler de l'eau tempérée pendant au moins 10 minutes",
+     1
+    ]
+   ],
+   "exp": "L'eau tempérée refroidit la peau et limite l'étendue de la brûlure. La glace peut aggraver la lésion, et un corps gras retient la chaleur."
+  },
+  {
+   "id": "A-022",
+   "lecon": "A-03",
+   "diff": 2,
+   "visuel": null,
+   "q": "Mon passager a soudain un côté du visage déformé et du mal à parler :",
+   "r": [
+    [
+     "Je le laisse dormir : cela va passer",
+     0
+    ],
+    [
+     "J'appelle le 15 immédiatement",
+     1
+    ],
+    [
+     "Je lui donne à boire et je finis le trajet",
+     0
+    ]
+   ],
+   "exp": "Ces signes évoquent un accident vasculaire cérébral. Chaque minute compte, même si les signes disparaissent, et boire pourrait l'étouffer."
+  },
+  {
+   "id": "A-023",
+   "lecon": "A-04",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "casque-motard"
+   },
+   "q": "Un motard accidenté est au sol, conscient :",
+   "r": [
+    [
+     "Je lui parle et je le couvre",
+     1
+    ],
+    [
+     "Je retire son casque pour qu'il respire mieux",
+     0
+    ],
+    [
+     "Je lui demande de ne pas bouger",
+     1
+    ],
+    [
+     "Je l'aide à se relever",
+     0
+    ]
+   ],
+   "exp": "Retirer le casque ou relever le blessé peut aggraver une lésion du cou. On le rassure, on le protège du froid et on attend les secours."
+  },
+  {
+   "id": "A-024",
+   "lecon": "A-04",
+   "diff": 1,
+   "visuel": null,
+   "q": "Un blessé conscient me réclame à boire :",
+   "r": [
+    [
+     "Je lui donne un peu d'eau",
+     0
+    ],
+    [
+     "Je ne lui donne rien",
+     1
+    ],
+    [
+     "Je lui donne une boisson sucrée",
+     0
+    ]
+   ],
+   "exp": "Il pourrait s'étouffer ou devoir être opéré en urgence. On ne donne ni boisson ni nourriture, sauf si les secours le demandent."
+  },
+  {
+   "id": "A-025",
+   "lecon": "A-04",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "obstacle": "vehicule-panne",
+    "tableau": {
+     "vitesse": 0
+    }
+   },
+   "q": "Je déplace un blessé de la route uniquement si :",
+   "r": [
+    [
+     "Il court un danger immédiat que je ne peux pas supprimer",
+     1
+    ],
+    [
+     "Il gêne la circulation",
+     0
+    ],
+    [
+     "Il me dit avoir froid",
+     0
+    ]
+   ],
+   "exp": "Bouger un blessé peut aggraver ses lésions. On ne le fait que pour le soustraire à un danger réel et immédiat, comme un incendie. Contre le froid, on le couvre."
+  },
+  {
+   "id": "A-026",
+   "lecon": "A-04",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "extincteur"
+   },
+   "q": "De la fumée et des flammes sortent du capot de ma voiture arrêtée :",
+   "r": [
+    [
+     "J'éloigne tous les occupants",
+     1
+    ],
+    [
+     "J'ouvre le capot en grand pour voir le feu",
+     0
+    ],
+    [
+     "J'appelle le 18 ou le 112",
+     1
+    ]
+   ],
+   "exp": "On met d'abord les personnes à l'abri, puis on alerte. Ouvrir le capot apporte de l'air et peut faire grandir brusquement les flammes."
+  },
+  {
+   "id": "A-027",
+   "lecon": "A-04",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "tunnel-securite"
+   },
+   "q": "Je suis arrêté dans un tunnel et je vois de la fumée devant moi :",
+   "r": [
+    [
+     "Je fais demi-tour avec ma voiture",
+     0
+    ],
+    [
+     "Je reste à l'abri, vitres fermées",
+     0
+    ],
+    [
+     "J'arrête le moteur et je laisse la clé sur place",
+     1
+    ],
+    [
+     "Je sors à pied par l'issue de secours",
+     1
+    ]
+   ],
+   "exp": "La fumée envahit vite un tunnel et peut asphyxier : on évacue à pied sans attendre. La clé laissée sur place permet aux secours de déplacer le véhicule, et un demi-tour bloquerait leur passage."
+  },
+  {
+   "id": "A-028",
+   "lecon": "A-04",
+   "diff": 3,
+   "visuel": null,
+   "q": "Après un choc, une personne ne répond pas mais respire, allongée sur le dos. Elle se met à vomir :",
+   "r": [
+    [
+     "Je la laisse sur le dos",
+     0
+    ],
+    [
+     "Je la tourne sur le côté en gardant tête, cou et dos alignés",
+     1
+    ],
+    [
+     "Je l'assois contre un arbre",
+     0
+    ]
+   ],
+   "exp": "Après un choc, on évite de bouger la victime. Mais si elle vomit, l'étouffement devient le danger le plus urgent : on la tourne sur le côté en bloc, si possible avec de l'aide."
+  }
+ ]
+}

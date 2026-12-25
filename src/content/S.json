@@ -1,0 +1,1263 @@
+{
+ "theme": "S",
+ "lecons": [
+  {
+   "id": "S-01",
+   "titre": "La sécurité passive : protéger pendant le choc",
+   "min": 4,
+   "intro": "Quand l'accident n'a pas pu être évité, ceinture, airbag, appui-tête et carrosserie travaillent ensemble en une fraction de seconde.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Active ou passive ?"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "",
+      "Sécurité active",
+      "Sécurité passive"
+     ],
+     "lignes": [
+      [
+       "Quand ?",
+       "**Avant** l'accident",
+       "**Pendant** le choc"
+      ],
+      [
+       "But",
+       "L'éviter",
+       "Limiter les blessures"
+      ],
+      [
+       "Exemples",
+       "Freins, pneus, ABS, ESP, feux",
+       "Ceinture, airbag, appui-tête, carrosserie"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "La ceinture, première des protections"
+    },
+    {
+     "t": "p",
+     "x": "Elle retient le corps sur le siège, répartit l'effort sur l'épaule et le bassin, et évite l'éjection. Au moment du choc, un **prétensionneur** la resserre, puis un **limiteur d'effort** lui laisse un peu de souplesse pour ménager la poitrine."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "ceinture"
+     },
+     "legende": "Obligatoire à toutes les places équipées, même pour cent mètres, même en ville."
+    },
+    {
+     "t": "h",
+     "x": "L'airbag, un complément"
+    },
+    {
+     "t": "p",
+     "x": "Il se gonfle plus vite qu'un clin d'œil et amortit la tête et la poitrine. Il est prévu pour une personne **attachée et bien assise** : sans ceinture, le corps arrive trop tôt et trop près, et l'airbag peut blesser."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Garder au moins **25 cm** entre la poitrine et le centre du volant.",
+      "Ne rien poser sur le cache de l'airbag.",
+      "Passager avant : jamais les pieds sur la planche de bord.",
+      "Siège enfant dos à la route à l'avant : airbag passager désactivé."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "L'appui-tête et la carrosserie"
+    },
+    {
+     "t": "p",
+     "x": "En cas de choc par l'arrière, l'**appui-tête** arrête la tête et limite le « coup du lapin ». L'avant et l'arrière de la voiture sont des **zones déformables** : elles s'écrasent exprès pour absorber l'énergie. Au milieu, l'habitacle reste rigide, comme une cage de protection."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "appui-tete"
+     },
+     "legende": "Bien réglé, il se trouve derrière la tête et non derrière la nuque."
+    },
+    {
+     "t": "attention",
+     "x": "Après un choc violent, on fait contrôler et remplacer les ceintures qui étaient bouclées, les airbags déclenchés et le siège enfant, même s'ils paraissent intacts."
+    }
+   ],
+   "retenir": [
+    "Sécurité active : éviter l'accident. Sécurité passive : limiter les blessures.",
+    "L'airbag complète la ceinture, il ne la remplace jamais.",
+    "Au moins 25 cm entre la poitrine et le volant.",
+    "L'appui-tête protège la nuque lors d'un choc arrière.",
+    "Après un choc violent : ceintures et siège enfant à remplacer."
+   ]
+  },
+  {
+   "id": "S-02",
+   "titre": "La sécurité active et les aides à la conduite",
+   "min": 5,
+   "intro": "Les aides électroniques corrigent, alertent, parfois freinent à votre place. Mais aucune ne conduit pour vous.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Les aides de base"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Sigle",
+      "Ce qu'elle fait",
+      "Sa limite"
+     ],
+     "lignes": [
+      [
+       "ABS",
+       "Empêche le blocage des roues : je peux diriger en freinant fort",
+       "Ne raccourcit pas toujours l'arrêt, surtout sur neige ou gravier"
+      ],
+      [
+       "AFU",
+       "Donne toute la force de freinage si j'appuie vite",
+       "Il faut appuyer franchement"
+      ],
+      [
+       "ESP",
+       "Freine une roue pour garder la trajectoire",
+       "Impuissant si je vais beaucoup trop vite"
+      ]
+     ]
+    },
+    {
+     "t": "astuce",
+     "x": "Freinage d'urgence avec ABS : on appuie **fort** et on **garde** le pied enfoncé. La pédale vibre ? C'est l'ABS qui travaille, on ne relâche pas."
+    },
+    {
+     "t": "h",
+     "x": "Régulateur ou limiteur ?"
+    },
+    {
+     "t": "voyants",
+     "codes": [
+      "regulateur",
+      "limiteur"
+     ]
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "",
+      "Régulateur",
+      "Limiteur"
+     ],
+     "lignes": [
+      [
+       "Rôle",
+       "Maintient la vitesse choisie",
+       "Empêche de la dépasser"
+      ],
+      [
+       "Pied droit",
+       "Peut quitter l'accélérateur",
+       "Reste sur l'accélérateur"
+      ],
+      [
+       "Où ?",
+       "Route dégagée, trafic fluide",
+       "Partout, utile en ville"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "Pas de régulateur sous forte pluie, sur neige, en trafic dense ou sur route sinueuse. Sur une flaque, il peut accélérer au mauvais moment, et le pied est loin du frein."
+    },
+    {
+     "t": "h",
+     "x": "Les aides plus récentes"
+    },
+    {
+     "t": "p",
+     "x": "Les voitures neuves vendues depuis juillet 2024 doivent en posséder plusieurs : freinage automatique d'urgence, aide au maintien dans la voie, alerte en cas de somnolence, adaptation intelligente de la vitesse, qui signale un dépassement de la limite."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Régulateur adaptatif** : garde aussi un écart avec le véhicule qui précède.",
+      "**Maintien dans la voie** : lit les lignes au sol et corrige légèrement la direction.",
+      "**Freinage automatique d'urgence** : freine si je ne réagis pas, sans garantir l'arrêt à temps.",
+      "**Alerte d'angle mort** : avertit, mais ne remplace pas le coup d'œil direct."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Pourquoi le conducteur reste responsable"
+    },
+    {
+     "t": "p",
+     "x": "Une caméra sale, un soleil bas, du brouillard, un marquage effacé, un piéton masqué : le système peut se tromper ou s'arrêter sans prévenir. On garde donc **les mains sur le volant, les yeux sur la route** et ses distances de sécurité. En cas d'accident ou d'infraction, c'est le conducteur qui répond de ses actes."
+    },
+    {
+     "t": "p",
+     "x": "**eCall**, l'appel d'urgence automatique, équipe les modèles homologués depuis fin mars 2018. Quand un choc grave est détecté, il appelle le **112** et envoie la position de la voiture. Un bouton SOS permet aussi d'appeler à la main, pour soi ou pour d'autres."
+    }
+   ],
+   "retenir": [
+    "ABS : les roues ne se bloquent pas, la direction reste efficace.",
+    "Avec l'ABS, on appuie fort et on ne relâche pas.",
+    "Régulateur : maintient. Limiteur : plafonne.",
+    "Pluie forte, neige, trafic dense : pas de régulateur.",
+    "Les aides assistent, le conducteur reste responsable.",
+    "eCall appelle le 112 et transmet la position."
+   ]
+  },
+  {
+   "id": "S-03",
+   "titre": "Les sièges enfants",
+   "min": 5,
+   "intro": "Un enfant n'est pas un adulte en petit : sa tête est lourde, son cou fragile, son bassin peu formé. Il lui faut un équipement à sa taille.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Pourquoi la ceinture seule ne suffit pas"
+    },
+    {
+     "t": "p",
+     "x": "Conçue pour un adulte, la ceinture passe sur le **cou** et le **ventre** d'un enfant. En cas de choc, elle peut le blesser gravement ou le laisser glisser dessous. Avant **10 ans**, un dispositif homologué, adapté à la taille et au poids, est donc obligatoire, sauf cas particuliers."
+    },
+    {
+     "t": "h",
+     "x": "Trois étapes"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Étape",
+      "Dispositif",
+      "Installation"
+     ],
+     "lignes": [
+      [
+       "Bébé",
+       "Coque ou siège à harnais",
+       "**Dos à la route**, au moins jusqu'à 15 mois en i-Size"
+      ],
+      [
+       "Jeune enfant",
+       "Siège à harnais",
+       "Dos à la route le plus longtemps possible"
+      ],
+      [
+       "Enfant plus grand",
+       "Rehausseur, de préférence avec dossier",
+       "Ceinture de la voiture bien guidée"
+      ]
+     ]
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "siege-bebe"
+     },
+     "legende": "Dos à la route, le siège soutient toute la tête et le dos du bébé en cas de choc frontal."
+    },
+    {
+     "t": "astuce",
+     "x": "On ne change pas de siège « pour faire grand ». On passe au suivant quand la taille ou le poids limite est atteint."
+    },
+    {
+     "t": "h",
+     "x": "Les normes"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**R129, dite i-Size** : classement selon la **taille**, dos à la route au moins jusqu'à 15 mois.",
+      "**R44** : ancienne norme, classement selon le **poids**. Seules les versions R44-03 et R44-04 restent autorisées.",
+      "**Isofix** : points d'ancrage fixés à la carrosserie, qui réduisent les erreurs de montage."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Les erreurs qui annulent la protection"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Harnais trop lâche : il doit être plaqué contre le corps, sans être vrillé.",
+      "Manteau épais gardé dessous : il s'écrase au moment du choc et crée du jeu.",
+      "Siège d'occasion au passé inconnu : après un accident, il ne protège plus.",
+      "Siège dos à la route à l'avant avec airbag actif."
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "Tenir un bébé dans ses bras ne le protège pas : à 50 km/h, personne n'a la force de le retenir."
+    },
+    {
+     "t": "h",
+     "x": "Les cas particuliers"
+    },
+    {
+     "t": "p",
+     "x": "Le dispositif n'est pas exigé dans un **taxi** ou un transport en commun, ni quand la taille de l'enfant lui permet de porter correctement la ceinture, ni sur certificat médical. La ceinture reste obligatoire dès qu'elle est adaptée à sa morphologie. Bonne pratique : garder le rehausseur, y compris en taxi."
+    }
+   ],
+   "retenir": [
+    "Avant 10 ans : dispositif homologué adapté à la taille et au poids.",
+    "i-Size : dos à la route au moins jusqu'à 15 mois.",
+    "R129 ou R44-03 / R44-04 : à vérifier sur l'étiquette.",
+    "Harnais serré, sans manteau épais.",
+    "Jamais de siège ayant subi un accident."
+   ]
+  },
+  {
+   "id": "S-04",
+   "titre": "Ce qui se passe lors d'un choc",
+   "min": 4,
+   "intro": "Une voiture qui roule stocke de l'énergie. En cas de choc, cette énergie doit aller quelque part : autant que ce ne soit pas dans les passagers.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "La vitesse compte double... et même plus"
+    },
+    {
+     "t": "p",
+     "x": "L'énergie d'un véhicule augmente avec le **carré** de la vitesse. Vitesse multipliée par 2 : énergie multipliée par **4**. Vitesse multipliée par 3 : énergie multipliée par **9**. La distance de freinage suit la même règle."
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Choc à",
+      "Comme une chute de"
+     ],
+     "lignes": [
+      [
+       "50 km/h",
+       "10 m environ"
+      ],
+      [
+       "90 km/h",
+       "32 m environ"
+      ],
+      [
+       "130 km/h",
+       "66 m environ"
+      ]
+     ]
+    },
+    {
+     "t": "outil",
+     "id": "distance-arret"
+    },
+    {
+     "t": "h",
+     "x": "Trois chocs en un"
+    },
+    {
+     "t": "ol",
+     "x": [
+      "La **voiture** heurte l'obstacle et s'écrase.",
+      "Les **occupants** continuent à la vitesse d'origine, jusqu'à ce que la ceinture les retienne.",
+      "Les **organes** continuent dans le corps et heurtent les parois."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Un passager arrière non attaché ne s'arrête pas avec la voiture : il s'écrase contre le siège avant, et peut tuer la personne qui s'y trouve."
+    },
+    {
+     "t": "h",
+     "x": "Les objets deviennent des projectiles"
+    },
+    {
+     "t": "chiffre",
+     "n": "50",
+     "u": "km/h",
+     "x": "Dans un choc à cette vitesse, un objet non attaché peut frapper avec une force de plus de vingt fois son poids. Une valise de 10 kg cogne comme une charge de plus de 200 kg."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "chargement"
+     },
+     "legende": "Les objets lourds au fond du coffre, en bas, contre le dossier des sièges."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Rien de lourd ni de dur sur la plage arrière.",
+      "Animal attaché, en caisse ou derrière une grille.",
+      "Charge répartie, sans dépasser le poids maximal autorisé (PTAC).",
+      "Coffre de toit : le moins lourd possible, car il élève le centre de gravité."
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "Un chargement ne dépasse jamais à l'avant. À l'arrière, il ne dépasse pas de plus de 3 m, et il est **signalé** dès qu'il dépasse de plus de 1 m."
+    },
+    {
+     "t": "p",
+     "x": "Un piéton ou un cycliste n'a ni ceinture ni carrosserie. C'est tout l'intérêt de rouler moins vite en ville : à 30 km/h au lieu de 50, l'énergie du choc est presque **trois fois plus faible**."
+    }
+   ],
+   "retenir": [
+    "Vitesse doublée : énergie et distance de freinage multipliées par 4.",
+    "Choc à 50 km/h : comme une chute de 10 m environ.",
+    "Un passager non attaché met les autres en danger.",
+    "Objets lourds : en bas, au fond du coffre, attachés.",
+    "Chargement dépassant de plus de 1 m à l'arrière : à signaler."
+   ]
+  }
+ ],
+ "astuces": [
+  {
+   "id": "S-a01",
+   "genre": "memo",
+   "titre": "Active avant, passive pendant",
+   "x": "Sécurité **A**ctive : j'**A**gis pour éviter l'accident (freins, pneus, ABS). Sécurité **P**assive : elle me **P**rotège pendant le choc (ceinture, airbag)."
+  },
+  {
+   "id": "S-a02",
+   "genre": "piege",
+   "titre": "L'ABS ne freine pas plus court",
+   "x": "Son vrai rôle : garder la **direction** pendant un freinage fort. Sur neige ou gravier, la distance peut même être plus longue."
+  },
+  {
+   "id": "S-a03",
+   "genre": "methode",
+   "titre": "RÉgulateur ou LImiteur",
+   "x": "**RÉ**gulateur : je peux **RE**tirer mon pied. **LI**miteur : il fixe une **LI**mite, mon pied reste en place."
+  },
+  {
+   "id": "S-a04",
+   "genre": "chiffre",
+   "titre": "Doubler, c'est quadrupler",
+   "x": "Vitesse x 2 : énergie x 4 et distance de freinage x 4. À l'examen, si la vitesse double, pensez « quatre »."
+  },
+  {
+   "id": "S-a05",
+   "genre": "piege",
+   "titre": "Les aides et la responsabilité",
+   "x": "Dès qu'une réponse laisse entendre que la voiture « s'occupe de tout », elle est fausse. Mains sur le volant, yeux sur la route."
+  },
+  {
+   "id": "S-a06",
+   "genre": "chiffre",
+   "titre": "15 mois, 10 ans",
+   "x": "**15 mois** : dos à la route au minimum avec un siège i-Size. **10 ans** : fin de l'obligation du dispositif enfant."
+  },
+  {
+   "id": "S-a07",
+   "genre": "methode",
+   "titre": "Le test du manteau",
+   "x": "Installez l'enfant avec son manteau, serrez le harnais, puis ôtez le manteau sans toucher aux sangles : le jeu qui apparaît montre le danger."
+  }
+ ],
+ "cartes": [
+  {
+   "id": "S-c01",
+   "r": "Citer trois éléments de sécurité passive.",
+   "v": "Ceinture, airbag, appui-tête (et zones déformables)"
+  },
+  {
+   "id": "S-c02",
+   "r": "Rôle principal de l'ABS ?",
+   "v": "Éviter le blocage des roues pour garder la direction"
+  },
+  {
+   "id": "S-c03",
+   "r": "Rôle de l'ESP ?",
+   "v": "Aider à conserver la trajectoire en cas de dérapage"
+  },
+  {
+   "id": "S-c04",
+   "r": "Régulateur ou limiteur : lequel permet de lever le pied droit ?",
+   "v": "Le régulateur"
+  },
+  {
+   "id": "S-c05",
+   "r": "Quel numéro l'eCall appelle-t-il ?",
+   "v": "Le 112"
+  },
+  {
+   "id": "S-c06",
+   "r": "Siège i-Size : dos à la route jusqu'à quand au minimum ?",
+   "v": "15 mois"
+  },
+  {
+   "id": "S-c07",
+   "r": "La vitesse double : que devient l'énergie du choc ?",
+   "v": "Elle est multipliée par 4"
+  },
+  {
+   "id": "S-c08",
+   "r": "Choc à 50 km/h : équivalent à une chute de quelle hauteur ?",
+   "v": "Environ 10 m"
+  }
+ ],
+ "questions": [
+  {
+   "id": "S-001",
+   "lecon": "S-01",
+   "diff": 1,
+   "visuel": null,
+   "q": "Pour protéger les occupants pendant le choc, la voiture dispose :",
+   "r": [
+    [
+     "De l'airbag",
+     1
+    ],
+    [
+     "De l'ABS",
+     0
+    ],
+    [
+     "De la ceinture",
+     1
+    ],
+    [
+     "De l'ESP",
+     0
+    ]
+   ],
+   "exp": "Airbag et ceinture agissent pendant le choc : c'est la sécurité passive. L'ABS et l'ESP aident à éviter l'accident : c'est la sécurité active."
+  },
+  {
+   "id": "S-002",
+   "lecon": "S-01",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "airbag"
+   },
+   "q": "Ma voiture est équipée d'airbags.",
+   "g": [
+    "Le port de la ceinture :",
+    "Entre ma poitrine et le volant, je garde :"
+   ],
+   "r": [
+    [
+     "Devient facultatif à l'avant",
+     0
+    ],
+    [
+     "Reste obligatoire",
+     1
+    ],
+    [
+     "10 cm au maximum",
+     0
+    ],
+    [
+     "25 cm au minimum",
+     1
+    ]
+   ],
+   "exp": "L'airbag est conçu pour une personne attachée. Trop près du volant, je le recevrais en plein gonflage : au moins 25 cm sont nécessaires."
+  },
+  {
+   "id": "S-003",
+   "lecon": "S-01",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "appui-tete"
+   },
+   "q": "Lors d'un choc par l'arrière, un appui-tête bien réglé :",
+   "r": [
+    [
+     "Limite le mouvement brutal de la tête vers l'arrière",
+     1
+    ],
+    [
+     "Remplace la ceinture",
+     0
+    ],
+    [
+     "Ne sert qu'au confort",
+     0
+    ]
+   ],
+   "exp": "Il retient la tête et limite le « coup du lapin », une lésion du cou fréquente même à faible vitesse. La ceinture reste indispensable."
+  },
+  {
+   "id": "S-004",
+   "lecon": "S-01",
+   "diff": 2,
+   "visuel": null,
+   "q": "En cas de choc, l'avant de ma voiture se déforme :",
+   "r": [
+    [
+     "C'est le signe d'une voiture mal construite",
+     0
+    ],
+    [
+     "C'est prévu, pour absorber une partie de l'énergie",
+     1
+    ],
+    [
+     "C'est prévu, pour réduire le coût des réparations",
+     0
+    ]
+   ],
+   "exp": "Les zones avant et arrière s'écrasent exprès pour ralentir plus doucement l'habitacle, qui reste rigide autour des occupants."
+  },
+  {
+   "id": "S-005",
+   "lecon": "S-01",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "airbag"
+   },
+   "q": "Ma passagère avant a bouclé sa ceinture et pose les pieds sur la planche de bord :",
+   "r": [
+    [
+     "C'est sans risque, puisqu'elle est attachée",
+     0
+    ],
+    [
+     "C'est sans risque à vitesse de ville",
+     0
+    ],
+    [
+     "L'airbag pourrait la blesser gravement",
+     1
+    ]
+   ],
+   "exp": "L'airbag se gonfle avec une grande violence et projetterait ses jambes vers son visage et son bassin. Il peut se déclencher dès un choc en ville."
+  },
+  {
+   "id": "S-006",
+   "lecon": "S-01",
+   "diff": 3,
+   "visuel": null,
+   "q": "Après un choc frontal violent, sans blessé, je fais remplacer :",
+   "r": [
+    [
+     "Les ceintures qui étaient bouclées",
+     1
+    ],
+    [
+     "Le siège enfant qui était installé",
+     1
+    ],
+    [
+     "Rien, si tout paraît en bon état",
+     0
+    ]
+   ],
+   "exp": "Ils ont encaissé une force énorme et peuvent être affaiblis sans trace visible. Au choc suivant, ils ne protégeraient plus."
+  },
+  {
+   "id": "S-007",
+   "lecon": "S-01",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "ceinture"
+   },
+   "q": "Je suis enceinte de sept mois et je conduis :",
+   "r": [
+    [
+     "Je ne suis plus obligée de m'attacher",
+     0
+    ],
+    [
+     "Je m'attache, la sangle basse passe sous le ventre",
+     1
+    ],
+    [
+     "Je m'attache, la sangle basse passe au milieu du ventre",
+     0
+    ]
+   ],
+   "exp": "La ceinture protège la mère et l'enfant. La sangle basse s'appuie sur les hanches, sous le ventre ; sur le ventre, elle serait dangereuse. La grossesse ne dispense pas de la porter."
+  },
+  {
+   "id": "S-008",
+   "lecon": "S-02",
+   "diff": 1,
+   "visuel": {
+    "v": "voyant",
+    "codes": [
+     "abs"
+    ]
+   },
+   "q": "Lors d'un freinage d'urgence, ce système sert surtout à :",
+   "r": [
+    [
+     "M'arrêter toujours plus court, sur toutes les chaussées",
+     0
+    ],
+    [
+     "Garder le contrôle de la direction",
+     1
+    ],
+    [
+     "Freiner à ma place si je suis distrait",
+     0
+    ]
+   ],
+   "exp": "L'ABS empêche les roues de se bloquer : je peux encore éviter l'obstacle en tournant le volant. Sur neige ou gravier, la distance d'arrêt peut être plus longue."
+  },
+  {
+   "id": "S-009",
+   "lecon": "S-02",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "obstacle": "arbre",
+    "tableau": {
+     "vitesse": 80
+    }
+   },
+   "q": "Je freine à fond, ma voiture a l'ABS. La pédale de frein se met à vibrer :",
+   "r": [
+    [
+     "Je garde le pied enfoncé",
+     1
+    ],
+    [
+     "Je relâche : les freins sont en panne",
+     0
+    ],
+    [
+     "Je freine par petits coups répétés",
+     0
+    ]
+   ],
+   "exp": "Les vibrations montrent que l'ABS travaille. Relâcher ou pomper allonge la distance d'arrêt : je maintiens la pression et je dirige la voiture."
+  },
+  {
+   "id": "S-010",
+   "lecon": "S-02",
+   "diff": 2,
+   "visuel": {
+    "v": "voyant",
+    "codes": [
+     "esp"
+    ]
+   },
+   "q": "Dans un virage humide, ce voyant orange clignote :",
+   "r": [
+    [
+     "Le système est en panne",
+     0
+    ],
+    [
+     "Je peux accélérer, le système me protège",
+     0
+    ],
+    [
+     "Le système corrige une perte d'adhérence : je ralentis",
+     1
+    ]
+   ],
+   "exp": "Clignotant, il indique que l'ESP agit. C'est un avertissement : je roule trop vite pour l'adhérence disponible. Allumé en continu, il signalerait une désactivation ou une panne."
+  },
+  {
+   "id": "S-011",
+   "lecon": "S-02",
+   "diff": 2,
+   "visuel": {
+    "v": "voyant",
+    "codes": [
+     "regulateur",
+     "limiteur"
+    ]
+   },
+   "q": "Régulateur et limiteur de vitesse.",
+   "g": [
+    "Le régulateur :",
+    "Le limiteur :"
+   ],
+   "r": [
+    [
+     "Maintient la vitesse sans que j'accélère",
+     1
+    ],
+    [
+     "M'oblige à garder le pied sur l'accélérateur",
+     0
+    ],
+    [
+     "Maintient la vitesse sans que j'accélère",
+     0
+    ],
+    [
+     "M'empêche de dépasser la vitesse choisie",
+     1
+    ]
+   ],
+   "exp": "Le régulateur maintient l'allure, même pied levé. Avec le limiteur, j'accélère moi-même, mais la voiture ne dépasse pas la vitesse réglée."
+  },
+  {
+   "id": "S-012",
+   "lecon": "S-02",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "autoroute",
+    "temps": "pluie",
+    "voies": "double",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant-loin",
+      "couleur": "gris"
+     }
+    ],
+    "tableau": {
+     "vitesse": 110,
+     "voyants": [
+      "regulateur"
+     ]
+    }
+   },
+   "q": "Il se met à pleuvoir très fort :",
+   "r": [
+    [
+     "Je désactive le régulateur et je ralentis",
+     1
+    ],
+    [
+     "Je garde le régulateur : il s'adapte à la pluie",
+     0
+    ],
+    [
+     "Je garde cette allure, elle est autorisée par temps de pluie",
+     0
+    ]
+   ],
+   "exp": "110 km/h est un maximum, pas une vitesse conseillée. En cas d'aquaplanage, le régulateur pourrait accélérer, et mon pied serait loin du frein."
+  },
+  {
+   "id": "S-013",
+   "lecon": "S-02",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "lieu": "autoroute",
+    "temps": "jour",
+    "voies": "triple",
+    "maVoie": "droite",
+    "axe": "discontinue",
+    "tableau": {
+     "vitesse": 120
+    }
+   },
+   "q": "J'ai activé l'aide au maintien dans la voie :",
+   "r": [
+    [
+     "Je garde les mains sur le volant",
+     1
+    ],
+    [
+     "Je peux lire un message pendant une ligne droite",
+     0
+    ],
+    [
+     "Elle peut se tromper si le marquage est effacé",
+     1
+    ],
+    [
+     "En cas d'accident, le constructeur est responsable à ma place",
+     0
+    ]
+   ],
+   "exp": "Cette aide lit les lignes au sol : lignes effacées, travaux ou pluie peuvent la tromper. Je conduis toujours, et je reste responsable."
+  },
+  {
+   "id": "S-014",
+   "lecon": "S-02",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "camion",
+      "ou": "devant",
+      "couleur": "blanc"
+     }
+    ],
+    "tableau": {
+     "vitesse": 70
+    }
+   },
+   "q": "Ma voiture possède un freinage automatique d'urgence :",
+   "r": [
+    [
+     "Je peux réduire ma distance de sécurité",
+     0
+    ],
+    [
+     "Je garde au moins deux secondes d'écart",
+     1
+    ],
+    [
+     "Je peux quitter la route des yeux un instant",
+     0
+    ]
+   ],
+   "exp": "Ce système agit en dernier recours et n'évite pas tous les chocs. L'écart d'au moins deux secondes reste obligatoire et me laisse le temps de réagir."
+  },
+  {
+   "id": "S-015",
+   "lecon": "S-02",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "alerter"
+   },
+   "q": "Après un choc grave, le système eCall de ma voiture :",
+   "r": [
+    [
+     "Prévient uniquement mon assureur",
+     0
+    ],
+    [
+     "Appelle le 112 et transmet ma position",
+     1
+    ],
+    [
+     "Me dispense de protéger les lieux de l'accident",
+     0
+    ]
+   ],
+   "exp": "L'appel part automatiquement vers le 112, ou à la main avec le bouton SOS. Il reste indispensable de protéger la zone et de secourir selon ses moyens."
+  },
+  {
+   "id": "S-016",
+   "lecon": "S-03",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "siege-enfant"
+   },
+   "q": "Sauf cas particuliers, un dispositif homologué est obligatoire pour les enfants de moins de :",
+   "r": [
+    [
+     "6 ans",
+     0
+    ],
+    [
+     "12 ans",
+     0
+    ],
+    [
+     "10 ans",
+     1
+    ]
+   ],
+   "exp": "Avant 10 ans, il faut un dispositif adapté à la taille et au poids. Ensuite, la ceinture reste obligatoire, comme pour tous les passagers."
+  },
+  {
+   "id": "S-017",
+   "lecon": "S-03",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "siege-bebe"
+   },
+   "q": "Dans un siège homologué i-Size (R129), un enfant voyage dos à la route au moins jusqu'à :",
+   "r": [
+    [
+     "15 mois",
+     1
+    ],
+    [
+     "9 mois",
+     0
+    ],
+    [
+     "6 mois",
+     0
+    ]
+   ],
+   "exp": "Le cou d'un bébé est trop fragile pour supporter un choc frontal face à la route. 15 mois est un minimum : plus longtemps, c'est encore mieux."
+  },
+  {
+   "id": "S-018",
+   "lecon": "S-03",
+   "diff": 3,
+   "visuel": {
+    "v": "icone",
+    "code": "siege-enfant"
+   },
+   "q": "On me propose un siège auto d'occasion. Je l'accepte seulement si :",
+   "r": [
+    [
+     "Il porte une étiquette R129, R44-03 ou R44-04",
+     1
+    ],
+    [
+     "Il est de la même marque que ma voiture",
+     0
+    ],
+    [
+     "Je suis sûr qu'il n'a subi aucun accident",
+     1
+    ]
+   ],
+   "exp": "L'étiquette prouve qu'il est encore autorisé. Un siège accidenté peut être fragilisé sans que cela se voie. La marque de la voiture ne joue aucun rôle."
+  },
+  {
+   "id": "S-019",
+   "lecon": "S-03",
+   "diff": 2,
+   "visuel": null,
+   "q": "En hiver, mon enfant porte un manteau épais. Avant de serrer son harnais :",
+   "r": [
+    [
+     "Je lui laisse le manteau et je serre plus fort",
+     0
+    ],
+    [
+     "Je lui laisse le manteau, sans trop serrer",
+     0
+    ],
+    [
+     "Je lui retire le manteau",
+     1
+    ]
+   ],
+   "exp": "Au moment du choc, le manteau s'écrase et laisse un espace entre le corps et les sangles. Le harnais doit être plaqué au corps ; une couverture par-dessus tient chaud sans danger."
+  },
+  {
+   "id": "S-020",
+   "lecon": "S-03",
+   "diff": 2,
+   "visuel": {
+    "v": "voyant",
+    "codes": [
+     "airbag"
+    ]
+   },
+   "q": "Un siège-bébé dos à la route est installé à l'avant, airbag passager activé. En cas de choc :",
+   "r": [
+    [
+     "L'airbag protège le dos du bébé",
+     0
+    ],
+    [
+     "L'airbag projette le siège violemment vers l'arrière",
+     1
+    ],
+    [
+     "L'airbag ne se déclenche pas à cette place",
+     0
+    ]
+   ],
+   "exp": "Le dossier du siège se trouve tout près de l'airbag et reçoit toute sa force. C'est pourquoi l'airbag doit être désactivé avant l'installation."
+  },
+  {
+   "id": "S-021",
+   "lecon": "S-03",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "siege-enfant"
+   },
+   "q": "Pour un enfant de 6 ans, le rehausseur sert avant tout à :",
+   "r": [
+    [
+     "Bien placer la ceinture sur l'épaule et les hanches",
+     1
+    ],
+    [
+     "Lui permettre de voir la route",
+     0
+    ],
+    [
+     "Remplacer la ceinture",
+     0
+    ]
+   ],
+   "exp": "Sans rehausseur, la sangle passe sur le cou et sur le ventre, zones fragiles. Le rehausseur ne retient pas l'enfant : c'est la ceinture qui le fait."
+  },
+  {
+   "id": "S-022",
+   "lecon": "S-03",
+   "diff": 3,
+   "visuel": null,
+   "q": "Je prends un taxi avec mon fils de 5 ans. Le dispositif pour enfant :",
+   "r": [
+    [
+     "Est obligatoire, comme dans ma voiture",
+     0
+    ],
+    [
+     "N'est pas obligatoire, mais reste conseillé",
+     1
+    ],
+    [
+     "Est interdit dans un taxi",
+     0
+    ]
+   ],
+   "exp": "Les taxis et les transports en commun font partie des exceptions. Le danger, lui, est le même : emporter son rehausseur est une bonne habitude."
+  },
+  {
+   "id": "S-023",
+   "lecon": "S-04",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "distance-arret"
+   },
+   "q": "Ma vitesse passe de 50 à 100 km/h. L'énergie que ma voiture devrait absorber en cas de choc est multipliée par :",
+   "r": [
+    [
+     "2",
+     0
+    ],
+    [
+     "4",
+     1
+    ],
+    [
+     "3",
+     0
+    ]
+   ],
+   "exp": "L'énergie varie avec le carré de la vitesse : 2 x 2 = 4. La distance de freinage est elle aussi multipliée par 4."
+  },
+  {
+   "id": "S-024",
+   "lecon": "S-04",
+   "diff": 2,
+   "visuel": null,
+   "q": "Heurter un mur à 50 km/h, c'est comme tomber d'une hauteur d'environ :",
+   "r": [
+    [
+     "1 m",
+     0
+    ],
+    [
+     "3 m",
+     0
+    ],
+    [
+     "10 m",
+     1
+    ]
+   ],
+   "exp": "Environ 10 m, soit le troisième étage. Personne ne peut se retenir avec les bras à cette vitesse : la ceinture est vitale, même en ville."
+  },
+  {
+   "id": "S-025",
+   "lecon": "S-04",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "chargement"
+   },
+   "q": "Je transporte une caisse à outils lourde. Je la place :",
+   "r": [
+    [
+     "Sur la plage arrière, à portée de main",
+     0
+    ],
+    [
+     "Au fond du coffre, contre le dossier des sièges",
+     1
+    ],
+    [
+     "Sur le siège arrière, sans l'attacher",
+     0
+    ]
+   ],
+   "exp": "En bas et contre le dossier, elle ne prend pas d'élan. Sur la plage ou le siège, elle deviendrait un projectile au premier choc ou freinage violent."
+  },
+  {
+   "id": "S-026",
+   "lecon": "S-04",
+   "diff": 2,
+   "visuel": null,
+   "q": "Mon chien voyage avec moi en voiture :",
+   "r": [
+    [
+     "Il peut rester libre, s'il est calme",
+     0
+    ],
+    [
+     "Il peut rester sur mes genoux, en ville",
+     0
+    ],
+    [
+     "Je l'attache ou je l'installe dans une caisse ou derrière une grille",
+     1
+    ]
+   ],
+   "exp": "Libre, il peut gêner la conduite et, en cas de choc, être projeté sur les occupants. Sur les genoux, il bloque mes gestes et se trouve devant l'airbag."
+  },
+  {
+   "id": "S-027",
+   "lecon": "S-04",
+   "diff": 3,
+   "visuel": {
+    "v": "icone",
+    "code": "ceinture"
+   },
+   "q": "Choc frontal à 50 km/h. À l'arrière, un passager n'est pas attaché :",
+   "r": [
+    [
+     "Il continue d'avancer jusqu'à heurter un obstacle",
+     1
+    ],
+    [
+     "Il est bien retenu par le dossier du siège avant",
+     0
+    ],
+    [
+     "Il peut écraser la personne assise devant lui",
+     1
+    ]
+   ],
+   "exp": "La voiture s'arrête, pas lui. Le dossier avant ne le retient pas : il peut céder, et l'occupant du siège avant reçoit tout son poids multiplié par le choc."
+  },
+  {
+   "id": "S-028",
+   "lecon": "S-04",
+   "diff": 3,
+   "visuel": {
+    "v": "icone",
+    "code": "chargement"
+   },
+   "q": "De jour, des planches bien attachées dépassent de 1,50 m à l'arrière de ma voiture :",
+   "r": [
+    [
+     "C'est autorisé, à condition de signaler l'extrémité",
+     1
+    ],
+    [
+     "C'est autorisé sans signalisation, puisqu'il fait jour",
+     0
+    ],
+    [
+     "C'est interdit : rien ne doit dépasser à l'arrière",
+     0
+    ]
+   ],
+   "exp": "À l'arrière, un chargement peut dépasser jusqu'à 3 m, mais il faut le signaler au-delà de 1 m, de jour comme de nuit. À l'avant, aucun dépassement n'est permis."
+  }
+ ]
+}

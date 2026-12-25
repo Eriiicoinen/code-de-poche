@@ -1,0 +1,2397 @@
+{
+ "theme": "C",
+ "lecons": [
+  {
+   "id": "C-01",
+   "titre": "L'alcool au volant",
+   "min": 8,
+   "intro": "L'alcool dégrade la conduite dès les premières gorgées, bien avant que l'on se sente ivre. Les seuils légaux, les effets et surtout les bons réflexes pour rentrer sans prendre le volant.",
+   "blocs": [
+    {
+     "t": "p",
+     "x": "L'alcool passe très vite dans le sang, puis dans le cerveau. Il ne rend pas la conduite « un peu moins bonne » : il touche en même temps la vue, les réflexes et le jugement. En 2025, **36 % des personnes tuées** sur les routes de métropole l'ont été dans un accident impliquant au moins un conducteur sous l'emprise de l'alcool, de stupéfiants ou des deux."
+    },
+    {
+     "t": "h",
+     "x": "Les seuils à connaître"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Conducteur",
+      "Sang",
+      "Air expiré"
+     ],
+     "lignes": [
+      [
+       "Permis hors période probatoire",
+       "interdit dès 0,5 g/L",
+       "0,25 mg/L"
+      ],
+      [
+       "Permis probatoire, élève, conduite accompagnée",
+       "interdit dès 0,2 g/L",
+       "0,10 mg/L"
+      ],
+      [
+       "Véhicule soumis à l'éthylotest antidémarrage (EAD)",
+       "interdit dès 0,2 g/L",
+       "0,10 mg/L"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Le seuil de 0,2 g/L peut être atteint **dès le premier verre**. En période probatoire et pendant l'apprentissage, retenez donc une règle simple : **zéro alcool**. L'accompagnateur d'un élève peut lui aussi être contrôlé."
+    },
+    {
+     "t": "h",
+     "x": "Ce que l'alcool change dans la conduite"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**La vue** : le champ de vision se rétrécit, les distances et les vitesses sont mal évaluées, l'éblouissement dure plus longtemps.",
+      "**Les réflexes** : le temps de réaction s'allonge, les gestes deviennent imprécis.",
+      "**Le jugement** : on se sent sûr de soi, on accepte des risques que l'on refuserait à jeun. C'est l'effet le plus trompeur.",
+      "**La vigilance** : après l'euphorie vient la somnolence, surtout la nuit."
+     ]
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "alcool"
+     },
+     "legende": "Servis en dose de bar, tous les verres contiennent à peu près autant d'alcool : environ 10 g d'alcool pur."
+    },
+    {
+     "t": "p",
+     "x": "Un ballon de vin, un demi de bière et une dose de whisky se valent : le verre est plus petit quand la boisson est plus forte. À la maison, les doses sont souvent bien plus généreuses. L'alcoolémie monte ensuite pendant une demi-heure environ à jeun, et pendant une heure environ au cours d'un repas."
+    },
+    {
+     "t": "attention",
+     "x": "Aucun calcul ne permet de savoir si l'on peut conduire. Le poids, le sexe, la fatigue, le repas, les médicaments et la taille réelle des verres changent tout. **Une estimation ne remplace pas un éthylotest, et le plus sûr est de ne pas conduire après avoir bu.**"
+    },
+    {
+     "t": "h",
+     "x": "L'élimination : seul le temps agit"
+    },
+    {
+     "t": "p",
+     "x": "Le foie élimine l'alcool lentement, de l'ordre de 0,10 à 0,15 g/L par heure, avec de fortes différences d'une personne à l'autre. **Rien n'accélère ce rythme** : ni café, ni eau, ni douche froide, ni sport, ni repas pris après coup. Après une soirée arrosée, on peut donc être encore au-dessus de la limite **le lendemain matin**, même en ayant dormi."
+    },
+    {
+     "t": "h",
+     "x": "Contrôle et sanctions"
+    },
+    {
+     "t": "p",
+     "x": "Le dépistage se fait en soufflant dans un éthylotest. S'il est positif, le taux est mesuré avec un éthylomètre ou par une prise de sang. Le contrôle peut avoir lieu à tout moment, même sans infraction ni accident."
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Situation",
+      "Nature",
+      "Sanctions"
+     ],
+     "lignes": [
+      [
+       "De 0,2 à moins de 0,5 g/L en probatoire",
+       "contravention",
+       "135 € et 6 points"
+      ],
+      [
+       "De 0,5 à moins de 0,8 g/L",
+       "contravention",
+       "135 € et 6 points"
+      ],
+      [
+       "0,8 g/L ou plus",
+       "délit",
+       "jusqu'à 3 ans de prison, 9 000 €, 6 points"
+      ],
+      [
+       "Refus de se soumettre au contrôle",
+       "délit",
+       "jusqu'à 3 ans de prison, 9 000 €, 6 points"
+      ]
+     ]
+    },
+    {
+     "t": "astuce",
+     "x": "Décidez du retour **avant** le premier verre : conducteur désigné qui ne boit pas du tout, transports, taxi ou VTC, nuit sur place. Une fois l'alcool consommé, c'est lui qui décide à votre place."
+    }
+   ],
+   "retenir": [
+    "0,5 g/L de sang (0,25 mg/L d'air) ; 0,2 g/L (0,10 mg/L) en probatoire et en apprentissage.",
+    "0,2 g/L, c'est zéro verre.",
+    "Un verre de bar en vaut un autre : environ 10 g d'alcool pur.",
+    "Seul le temps élimine l'alcool, et il en reste souvent le lendemain matin.",
+    "Dès 0,8 g/L, c'est un délit. Le retrait est de 6 points dans tous les cas."
+   ]
+  },
+  {
+   "id": "C-02",
+   "titre": "Stupéfiants et protoxyde d'azote",
+   "min": 7,
+   "intro": "Pour les drogues, il n'existe aucun seuil toléré : consommer ou conduire, il faut choisir. Cette leçon fait aussi le point sur le « gaz hilarant ».",
+   "blocs": [
+    {
+     "t": "p",
+     "x": "Cannabis, cocaïne, ecstasy, amphétamines, héroïne : conduire après avoir fait usage de stupéfiants est **interdit quelle que soit la quantité**. La loi ne demande pas de prouver que le conducteur est « défoncé » : la présence du produit suffit."
+    },
+    {
+     "t": "h",
+     "x": "Des effets différents, un même danger"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Produit",
+      "Effets",
+      "Au volant"
+     ],
+     "lignes": [
+      [
+       "Cannabis",
+       "détente, somnolence, attention réduite",
+       "réactions lentes, trajectoire flottante"
+      ],
+      [
+       "Cocaïne, amphétamines",
+       "excitation, excès de confiance",
+       "vitesse, agressivité, puis épuisement brutal"
+      ],
+      [
+       "Ecstasy (MDMA)",
+       "euphorie, vision troublée",
+       "éblouissement, mauvaise lecture des dangers"
+      ],
+      [
+       "Héroïne, opiacés",
+       "ralentissement, endormissement",
+       "perte de contrôle"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Le produit reste détectable **bien après la disparition des effets ressentis** : plusieurs heures, parfois plusieurs jours. Se sentir en forme le lendemain ne garantit donc rien."
+    },
+    {
+     "t": "attention",
+     "x": "Certains produits au CBD contiennent des traces de THC, la substance active du cannabis. Elles peuvent rendre un test positif, et l'infraction est alors constituée même si le produit a été acheté légalement."
+    },
+    {
+     "t": "h",
+     "x": "Comment se passe le contrôle ?"
+    },
+    {
+     "t": "ol",
+     "x": [
+      "Un prélèvement de salive, avec un test rapide, au bord de la route.",
+      "Si le test est positif, une analyse de confirmation, salivaire ou sanguine.",
+      "En attendant, le permis peut être retenu et le véhicule immobilisé."
+     ]
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "ville",
+      "temps": "nuit",
+      "voies": "simple",
+      "axe": "discontinue",
+      "vehicules": [
+       {
+        "t": "police",
+        "ou": "gare-droite",
+        "feux": "gyrophare"
+       }
+      ],
+      "agent": "face"
+     },
+     "legende": "Un contrôle peut avoir lieu partout, de jour comme de nuit."
+    },
+    {
+     "t": "h",
+     "x": "Les sanctions"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Infraction",
+      "Peine maximale",
+      "Points"
+     ],
+     "lignes": [
+      [
+       "Conduite après usage de stupéfiants",
+       "3 ans de prison, 9 000 €",
+       "6"
+      ],
+      [
+       "Stupéfiants et alcool ensemble",
+       "5 ans de prison, 15 000 €",
+       "9"
+      ],
+      [
+       "Refus du dépistage",
+       "3 ans de prison, 9 000 €",
+       "6"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Le mélange avec l'alcool est particulièrement dangereux : les effets **se renforcent**, même quand chaque dose paraît faible. En cas d'accident mortel, la conduite sous stupéfiants ou sous alcool fait partie des circonstances de l'**homicide routier**, puni de 7 ans de prison et 100 000 € d'amende, et de 10 ans et 150 000 € si plusieurs circonstances aggravantes s'ajoutent."
+    },
+    {
+     "t": "h",
+     "x": "Le protoxyde d'azote"
+    },
+    {
+     "t": "p",
+     "x": "Ce gaz, vendu à l'origine pour les siphons de cuisine, est parfois inhalé pour provoquer un fou rire. L'effet est bref mais brutal : **vertiges, perte d'équilibre, vision et gestes perturbés, perte de connaissance** possible. À répétition, il peut provoquer de graves atteintes des nerfs, avec des troubles de la marche."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Inhaler ce gaz au volant, même « juste au feu rouge », expose à perdre le contrôle en quelques secondes.",
+      "Les tests salivaires habituels ne le détectent pas, mais ce n'est pas une permission : depuis août 2026, l'inhaler hors usage médical est un délit, y compris pour un passager.",
+      "Une bonbonne qui roule dans l'habitacle peut aussi se bloquer sous une pédale."
+     ]
+    },
+    {
+     "t": "astuce",
+     "x": "Le bon réflexe est le même que pour l'alcool : celui qui conduit ne consomme rien. Si votre conducteur a consommé, ne montez pas et trouvez une autre solution."
+    }
+   ],
+   "retenir": [
+    "Stupéfiants : aucune quantité n'est tolérée.",
+    "Le dépistage est salivaire ; le produit se détecte longtemps après les effets.",
+    "6 points, et jusqu'à 9 points avec l'alcool en plus.",
+    "Le protoxyde d'azote peut faire perdre l'équilibre et la connaissance en quelques secondes.",
+    "Refuser le contrôle est un délit."
+   ]
+  },
+  {
+   "id": "C-03",
+   "titre": "Médicaments, fatigue et somnolence",
+   "min": 8,
+   "intro": "Un comprimé contre le rhume ou une nuit trop courte peuvent suffire à provoquer un accident. Apprenez à lire les pictogrammes et à reconnaître les signaux de votre corps.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Les trois pictogrammes des médicaments"
+    },
+    {
+     "t": "p",
+     "x": "Certains médicaments portent sur leur boîte un triangle de couleur avec une voiture. Il y a trois niveaux, du moins au plus dangereux."
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Niveau",
+      "Couleur",
+      "Ce qu'il faut faire"
+     ],
+     "lignes": [
+      [
+       "1",
+       "jaune",
+       "Soyez prudent : lire la notice avant de conduire"
+      ],
+      [
+       "2",
+       "orange",
+       "Soyez très prudent : demander l'avis d'un médecin ou d'un pharmacien"
+      ],
+      [
+       "3",
+       "rouge",
+       "Danger : ne pas conduire"
+      ]
+     ]
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "medicaments"
+     },
+     "legende": "Le pictogramme se trouve sur la boîte. Pensez à le chercher aussi sur les médicaments vendus sans ordonnance."
+    },
+    {
+     "t": "p",
+     "x": "Les produits les plus concernés sont les somnifères, les tranquillisants, certains antidépresseurs, des antidouleurs puissants, mais aussi des traitements courants **contre l'allergie, la toux ou le mal des transports**. Ils peuvent causer somnolence, vertiges ou vision trouble. L'alcool aggrave ces effets."
+    },
+    {
+     "t": "attention",
+     "x": "N'arrêtez jamais un traitement de vous-même pour pouvoir conduire : la maladie non soignée peut être tout aussi dangereuse. Demandez à votre médecin s'il existe une autre solution, et ne conduisez pas en attendant."
+    },
+    {
+     "t": "h",
+     "x": "Fatigue et somnolence : deux choses différentes"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**La fatigue** s'installe peu à peu : yeux qui piquent, dos raide, besoin de bouger, attention qui baisse. Une pause permet de récupérer.",
+      "**La somnolence** est l'envie de dormir : bâillements, paupières lourdes, tête qui tombe. Une simple pause ne suffit plus, **il faut dormir**."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Le danger extrême est le **micro-sommeil** : une à quatre secondes d'endormissement, parfois les yeux ouverts, sans s'en rendre compte. À 130 km/h, la voiture parcourt environ 36 m par seconde, sans conducteur."
+    },
+    {
+     "t": "chiffre",
+     "n": "17",
+     "u": "h",
+     "x": "sans dormir dégradent la vigilance à peu près autant qu'une alcoolémie de 0,5 g/L."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "autoroute",
+      "temps": "nuit",
+      "voies": "double",
+      "axe": "discontinue",
+      "vehicules": [
+       {
+        "t": "camion",
+        "ou": "devant-loin"
+       }
+      ],
+      "tableau": {
+       "vitesse": 130
+      }
+     },
+     "legende": "Nuit, ligne droite, peu de circulation : la monotonie favorise l'endormissement."
+    },
+    {
+     "t": "p",
+     "x": "Les heures les plus risquées sont le **milieu de la nuit** et le **début d'après-midi**. Un départ après une journée de travail, un repas copieux ou une voiture surchauffée augmentent encore le risque."
+    },
+    {
+     "t": "h",
+     "x": "Que faire ?"
+    },
+    {
+     "t": "ol",
+     "x": [
+      "Dormir normalement la veille d'un long trajet.",
+      "S'arrêter **au moins toutes les 2 heures**, sortir, marcher, boire de l'eau.",
+      "Au premier signe de somnolence, s'arrêter dans un lieu sûr dès que possible et faire une sieste d'une quinzaine de minutes.",
+      "Passer le volant à un conducteur reposé, s'il y en a un."
+     ]
+    },
+    {
+     "t": "astuce",
+     "x": "Ouvrir la vitre, monter le son ou mâcher un chewing-gum ne réveille pas. Un café aide un court moment, mais ne remplace pas le sommeil."
+    }
+   ],
+   "retenir": [
+    "Jaune : je lis la notice. Orange : je demande conseil. Rouge : je ne conduis pas.",
+    "Un médicament sans ordonnance peut aussi endormir.",
+    "Une pause au moins toutes les 2 heures.",
+    "Somnolence : seule une sieste est efficace.",
+    "On n'interrompt pas un traitement sans avis médical."
+   ]
+  },
+  {
+   "id": "C-04",
+   "titre": "Vue, perception et temps de réaction",
+   "min": 8,
+   "intro": "Conduire, c'est voir, comprendre, décider, agir. Chaque étape prend du temps, et la voiture avance pendant ce temps-là.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Bien voir : une condition du permis"
+    },
+    {
+     "t": "p",
+     "x": "L'essentiel des informations utiles à la conduite arrive par les yeux. Pour le permis B, il faut une acuité d'au moins **5/10 avec les deux yeux ensemble**, lunettes ou lentilles comprises. Si une correction est nécessaire, elle est inscrite sur le permis sous forme de code : la porter devient alors **obligatoire**, même pour un petit trajet."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "lunettes"
+     },
+     "legende": "La vue baisse lentement, sans que l'on s'en aperçoive : un contrôle régulier est utile à tout âge."
+    },
+    {
+     "t": "h",
+     "x": "Le champ visuel se rétrécit avec la vitesse"
+    },
+    {
+     "t": "p",
+     "x": "À l'arrêt, on perçoit environ 180° autour de soi. Plus on roule vite, plus le regard se concentre sur un tunnel étroit devant la voiture. Un enfant sur le trottoir ou une moto sur le côté peuvent alors passer inaperçus."
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Vitesse",
+      "Champ utile (ordre de grandeur)"
+     ],
+     "lignes": [
+      [
+       "40 km/h",
+       "environ 100°"
+      ],
+      [
+       "70 km/h",
+       "environ 75°"
+      ],
+      [
+       "100 km/h",
+       "environ 45°"
+      ],
+      [
+       "130 km/h",
+       "environ 30°"
+      ]
+     ]
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "champ-visuel"
+     },
+     "legende": "Rouler vite, c'est voir moins large."
+    },
+    {
+     "t": "p",
+     "x": "L'alcool, les stupéfiants, la fatigue et le téléphone rétrécissent eux aussi ce que l'on remarque. Même l'œil bien ouvert, un cerveau occupé peut **regarder sans voir**."
+    },
+    {
+     "t": "h",
+     "x": "Du danger à la réaction"
+    },
+    {
+     "t": "ol",
+     "x": [
+      "**Percevoir** : l'œil capte un mouvement au bord de la route.",
+      "**Identifier et prévoir** : c'est un ballon, un enfant le suit peut-être.",
+      "**Décider** : freiner plutôt qu'éviter.",
+      "**Agir** : le pied quitte l'accélérateur et appuie sur le frein."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Pour un conducteur en forme et attentif, l'ensemble prend environ **1 seconde**. Avec la fatigue, l'alcool ou un écran, comptez 2 secondes ou davantage. Tant que le pied n'est pas sur le frein, la voiture ne ralentit pas."
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Vitesse",
+      "Parcouru en 1 s",
+      "Parcouru en 2 s"
+     ],
+     "lignes": [
+      [
+       "50 km/h",
+       "environ 15 m",
+       "environ 30 m"
+      ],
+      [
+       "90 km/h",
+       "environ 27 m",
+       "environ 54 m"
+      ],
+      [
+       "130 km/h",
+       "environ 39 m",
+       "environ 78 m"
+      ]
+     ]
+    },
+    {
+     "t": "outil",
+     "id": "distance-arret"
+    },
+    {
+     "t": "h",
+     "x": "Voir la nuit et mieux regarder"
+    },
+    {
+     "t": "p",
+     "x": "La nuit, les contrastes et les couleurs s'effacent et les yeux ont besoin de temps après un éblouissement. Face à des phares gênants, **ralentissez et dirigez votre regard vers le bord droit de la chaussée**. Un pare-brise propre, dehors comme dedans, limite beaucoup les reflets."
+    },
+    {
+     "t": "astuce",
+     "x": "Gardez un regard mobile : **loin devant, puis près, puis rétroviseurs**, et recommencez. Le regard fixé sur la voiture de devant fait découvrir les dangers trop tard."
+    }
+   ],
+   "retenir": [
+    "Acuité minimale : 5/10 avec les deux yeux, correction comprise.",
+    "Correction inscrite sur le permis = correction obligatoire.",
+    "Plus on va vite, plus le champ visuel est étroit.",
+    "Temps de réaction : environ 1 seconde si l'on est attentif, bien plus sinon.",
+    "Ébloui : ralentir et regarder le bord droit de la chaussée."
+   ]
+  },
+  {
+   "id": "C-05",
+   "titre": "Téléphone, écrans et distracteurs",
+   "min": 7,
+   "intro": "Une distraction occupe les yeux, les mains ou l'esprit. Le téléphone occupe souvent les trois à la fois.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Trois façons d'être distrait"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Les yeux** quittent la route : lire un message, chercher une station, regarder une vidéo.",
+      "**Les mains** quittent le volant : tenir un téléphone, manger, allumer une cigarette.",
+      "**L'esprit** est ailleurs : conversation tendue, dispute, soucis, appel professionnel."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Selon la Sécurité routière, manipuler un téléphone **multiplie par 3** le risque d'accident. Lire un message en roulant le multiplie **par 23**, car les yeux quittent la route pendant plusieurs secondes."
+    },
+    {
+     "t": "chiffre",
+     "n": "28",
+     "u": "m",
+     "x": "parcourus sans regarder la route si l'on baisse les yeux 2 secondes à 50 km/h."
+    },
+    {
+     "t": "h",
+     "x": "Ce que dit la règle"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Usage en circulation",
+      "Autorisé ?"
+     ],
+     "lignes": [
+      [
+       "Téléphone tenu en main",
+       "non"
+      ],
+      [
+       "Oreillette, écouteurs, casque audio",
+       "non"
+      ],
+      [
+       "Écran de divertissement (film, jeu) visible du conducteur",
+       "non"
+      ],
+      [
+       "Appel par les haut-parleurs du véhicule, sans rien à l'oreille",
+       "toléré, mais déconseillé"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Téléphone en main ou écouteurs : **135 € et 3 points**. Le permis peut aussi être suspendu par le préfet, une mesure généralisée depuis l'automne 2026 et pouvant aller jusqu'à 6 mois."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "ville",
+      "temps": "jour",
+      "voies": "simple",
+      "axe": "discontinue",
+      "feu": "rouge",
+      "vehicules": [
+       {
+        "t": "voiture",
+        "ou": "devant",
+        "feux": "stop",
+        "couleur": "gris"
+       }
+      ],
+      "tableau": {
+       "vitesse": 0
+      }
+     },
+     "legende": "Arrêté au feu ou dans un bouchon, vous êtes toujours en circulation : le téléphone reste interdit."
+    },
+    {
+     "t": "attention",
+     "x": "Pour utiliser votre téléphone en main, il faut être **garé sur un emplacement où le stationnement est permis**. S'arrêter sur la bande d'arrêt d'urgence pour répondre est interdit et très dangereux."
+    },
+    {
+     "t": "h",
+     "x": "Le mains libres n'est pas sans risque"
+    },
+    {
+     "t": "p",
+     "x": "Les deux mains sont sur le volant, mais une partie de l'attention suit la conversation. On freine plus tard, on oublie de regarder les rétroviseurs, on rate un panneau. Votre interlocuteur, lui, ne voit pas la route et continue de parler quand la situation se complique."
+    },
+    {
+     "t": "h",
+     "x": "Les autres distracteurs"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**GPS** : réglez la destination avant de partir. En route, faites-la modifier par un passager ou arrêtez-vous.",
+      "**Passagers** : une dispute ou des chahuts à l'arrière se règlent à l'arrêt.",
+      "**Objets** : un sac qui tombe ou une bouteille au sol se ramasse une fois arrêté, jamais en roulant.",
+      "**Extérieur** : publicité, paysage, accident sur l'autre chaussée. Regarder longtemps, c'est dévier."
+     ]
+    },
+    {
+     "t": "astuce",
+     "x": "Avant de démarrer : destination saisie, musique lancée, téléphone en **mode conduite** et rangé hors de portée. Ce qu'on ne voit pas ne tente pas."
+    }
+   ],
+   "retenir": [
+    "Téléphone en main, oreillette, écouteurs, casque : interdits, 135 € et 3 points.",
+    "Au feu rouge ou dans un bouchon, on est encore en circulation.",
+    "Le mains libres intégré est toléré, mais il distrait.",
+    "Lire un message multiplie le risque d'accident par 23.",
+    "GPS, musique et réglages : avant de partir."
+   ]
+  },
+  {
+   "id": "C-06",
+   "titre": "Attitude, émotions, groupe et trajets",
+   "min": 7,
+   "intro": "La plupart des accidents viennent d'un comportement, pas d'un manque de technique. Savoir se connaître fait partie de la conduite.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "L'humeur monte en voiture avec vous"
+    },
+    {
+     "t": "p",
+     "x": "Colère, tristesse, joie intense, stress : une émotion forte occupe l'esprit et modifie la conduite. On roule plus vite, on colle, on remarque moins les piétons. Si vous êtes bouleversé, **attendez de retrouver votre calme** ou laissez quelqu'un d'autre conduire. Conduire n'est pas un moyen de se défouler."
+    },
+    {
+     "t": "h",
+     "x": "Rester courtois, surtout quand les autres ne le sont pas"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Laissez de l'espace : la distance de sécurité évite aussi les conflits.",
+      "Un geste de la main pour remercier ou s'excuser apaise vite une situation.",
+      "Le klaxon sert à prévenir d'un danger immédiat, pas à protester.",
+      "Face à un conducteur agressif : pas de regard, pas de geste, laissez-le s'éloigner."
+     ]
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "campagne",
+      "temps": "jour",
+      "voies": "simple",
+      "axe": "discontinue",
+      "retro": {
+       "t": "voiture",
+       "dist": "proche"
+      },
+      "tableau": {
+       "vitesse": 80
+      }
+     },
+     "legende": "Un véhicule vous colle ? Gardez votre allure, augmentez l'espace devant vous et facilitez son dépassement dès que possible."
+    },
+    {
+     "t": "p",
+     "x": "Freiner brusquement pour « donner une leçon » ou accélérer au-delà de la limite pour échapper à un impatient sont deux mauvaises réponses. La seconde fait de vous le contrevenant."
+    },
+    {
+     "t": "h",
+     "x": "La pression du groupe"
+    },
+    {
+     "t": "p",
+     "x": "Avec des amis à bord, on conduit parfois pour impressionner. Pourtant, **le conducteur est seul responsable** de sa vitesse et de ses manœuvres. Il répond aussi du bon port de la ceinture par les passagers de moins de 18 ans. Un bon passager aide : il gère le GPS, le téléphone et la musique, et ose dire « ralentis »."
+    },
+    {
+     "t": "attention",
+     "x": "Personne ne doit monter avec un conducteur qui a bu, consommé des stupéfiants ou qui s'endort. Refuser, proposer un hébergement ou garder ses clés peut lui sauver la vie."
+    },
+    {
+     "t": "h",
+     "x": "Le piège du retard"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "10 km parcourus à",
+      "Temps"
+     ],
+     "lignes": [
+      [
+       "80 km/h",
+       "7 min 30"
+      ],
+      [
+       "100 km/h",
+       "6 min"
+      ],
+      [
+       "Gain",
+       "1 min 30"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Le gain est minuscule, et le moindre feu rouge l'efface. En échange, la distance d'arrêt sur sol sec passe d'environ 64 m à 100 m. Mieux vaut **prévenir de son retard à l'arrêt** et arriver."
+    },
+    {
+     "t": "h",
+     "x": "Trajets connus, longs trajets"
+    },
+    {
+     "t": "p",
+     "x": "Sur la route que l'on prend chaque jour, l'attention baisse : on roule « en pilote automatique » et on ne remarque plus un nouveau stop ou un piéton. Pour un long trajet, au contraire, préparez-vous : itinéraire, météo, état du véhicule, pauses et marge de temps."
+    },
+    {
+     "t": "astuce",
+     "x": "Posez-vous trois questions avant de tourner la clé : **Suis-je en état ? Ai-je le temps ? Ma voiture est-elle prête ?** Un seul « non » suffit pour changer de plan."
+    }
+   ],
+   "retenir": [
+    "Une émotion forte dégrade la conduite : on attend de se calmer.",
+    "Face à l'agressivité : ne pas répondre, laisser de la distance.",
+    "Le conducteur est responsable, quoi que disent les passagers.",
+    "Rouler plus vite fait gagner très peu de temps.",
+    "Un trajet connu demande autant d'attention qu'un autre."
+   ]
+  }
+ ],
+ "astuces": [
+  {
+   "id": "C-a01",
+   "genre": "memo",
+   "titre": "0,2 = zéro verre",
+   "x": "En probatoire, en apprentissage et avec un EAD, la limite est de 0,2 g/L. Un seul verre peut suffire à l'atteindre : comptez donc zéro alcool, sans exception."
+  },
+  {
+   "id": "C-a02",
+   "genre": "piege",
+   "titre": "Sang ou air expiré ?",
+   "x": "À l'examen, lisez l'unité. **g/L** : sang. **mg/L** : air expiré. Le nombre dans l'air est la moitié de celui du sang : 0,5 g/L devient 0,25 mg/L, et 0,2 devient 0,10."
+  },
+  {
+   "id": "C-a03",
+   "genre": "chiffre",
+   "titre": "6 points pour l'alcool",
+   "x": "Au-dessus de la limite, c'est toujours 6 points, contravention ou délit. Avec un permis tout neuf doté de 6 points, une seule fois suffit pour le perdre."
+  },
+  {
+   "id": "C-a04",
+   "genre": "piege",
+   "titre": "Café, douche, sport : non",
+   "x": "Dès qu'une réponse promet d'éliminer l'alcool plus vite, elle est fausse. Seul le temps agit."
+  },
+  {
+   "id": "C-a05",
+   "genre": "memo",
+   "titre": "Jaune, orange, rouge",
+   "x": "Pensez à un feu tricolore pour les médicaments. **Jaune** : attention, je lis. **Orange** : je demande avant. **Rouge** : je ne démarre pas."
+  },
+  {
+   "id": "C-a06",
+   "genre": "methode",
+   "titre": "La règle des deux 2",
+   "x": "Une pause **toutes les 2 heures** et **2 secondes** au moins avec le véhicule de devant : deux réflexes simples contre la fatigue et la surprise."
+  },
+  {
+   "id": "C-a07",
+   "genre": "piege",
+   "titre": "Le feu rouge n'est pas une pause téléphone",
+   "x": "Moteur tournant ou coupé, au feu ou dans un bouchon, vous êtes en circulation. Seul un véhicule garé sur un emplacement permis autorise le téléphone en main."
+  },
+  {
+   "id": "C-a08",
+   "genre": "memo",
+   "titre": "Rien dans l'oreille",
+   "x": "Oreillette, écouteurs, casque : si quelque chose est dans ou sur l'oreille, c'est interdit au conducteur."
+  },
+  {
+   "id": "C-a09",
+   "genre": "chiffre",
+   "titre": "Distance de réaction",
+   "x": "Prenez le chiffre des dizaines de la vitesse et multipliez par 3 : à 90 km/h, 9 × 3 = **27 m** parcourus en une seconde, avant même de freiner."
+  },
+  {
+   "id": "C-a10",
+   "genre": "methode",
+   "titre": "Questions de comportement",
+   "x": "Devant une question d'attitude, cherchez la réponse qui **calme, ralentit et laisse de l'espace**. Celles qui punissent, défient ou font gagner du temps sont presque toujours fausses."
+  }
+ ],
+ "cartes": [
+  {
+   "id": "C-c01",
+   "r": "Alcoolémie interdite à partir de… (permis hors probatoire) ?",
+   "v": "0,5 g/L de sang, soit 0,25 mg/L d'air expiré."
+  },
+  {
+   "id": "C-c02",
+   "r": "Alcoolémie interdite à partir de… en permis probatoire ?",
+   "v": "0,2 g/L de sang, soit 0,10 mg/L d'air expiré : zéro verre."
+  },
+  {
+   "id": "C-c03",
+   "r": "À partir de quel taux l'alcool au volant est-il un délit ?",
+   "v": "0,8 g/L de sang, soit 0,40 mg/L d'air expiré."
+  },
+  {
+   "id": "C-c04",
+   "r": "Combien de points perd-on pour alcool au volant ?",
+   "v": "6 points."
+  },
+  {
+   "id": "C-c05",
+   "r": "Comment éliminer l'alcool plus vite ?",
+   "v": "C'est impossible. Seul le temps agit."
+  },
+  {
+   "id": "C-c06",
+   "r": "Quelle quantité de stupéfiants est tolérée au volant ?",
+   "v": "Aucune."
+  },
+  {
+   "id": "C-c07",
+   "r": "Alcool et stupéfiants ensemble : combien de points ?",
+   "v": "9 points, et jusqu'à 5 ans de prison et 15 000 € d'amende."
+  },
+  {
+   "id": "C-c08",
+   "r": "Pictogramme orange (niveau 2) sur un médicament ?",
+   "v": "Demander l'avis d'un médecin ou d'un pharmacien avant de conduire."
+  },
+  {
+   "id": "C-c09",
+   "r": "Pictogramme rouge (niveau 3) sur un médicament ?",
+   "v": "Ne pas conduire."
+  },
+  {
+   "id": "C-c10",
+   "r": "À quel rythme faire une pause ?",
+   "v": "Au moins toutes les 2 heures, et dès les premiers signes de fatigue."
+  },
+  {
+   "id": "C-c11",
+   "r": "Que faire en cas de somnolence ?",
+   "v": "S'arrêter en lieu sûr dès que possible et dormir une quinzaine de minutes."
+  },
+  {
+   "id": "C-c12",
+   "r": "Temps de réaction d'un conducteur attentif ?",
+   "v": "Environ 1 seconde."
+  },
+  {
+   "id": "C-c13",
+   "r": "Acuité visuelle minimale pour le permis B ?",
+   "v": "5/10 avec les deux yeux, correction comprise."
+  },
+  {
+   "id": "C-c14",
+   "r": "Téléphone tenu en main : quelle sanction ?",
+   "v": "135 € et 3 points, avec suspension du permis possible."
+  },
+  {
+   "id": "C-c15",
+   "r": "Que devient le champ visuel quand la vitesse augmente ?",
+   "v": "Il se rétrécit."
+  }
+ ],
+ "questions": [
+  {
+   "id": "C-001",
+   "lecon": "C-01",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "alcool"
+   },
+   "q": "J'ai obtenu mon permis il y a 8 mois. La conduite m'est interdite dès que mon alcoolémie atteint :",
+   "r": [
+    [
+     "0,2 g/L de sang",
+     1
+    ],
+    [
+     "0,5 g/L de sang",
+     0
+    ],
+    [
+     "0,8 g/L de sang",
+     0
+    ]
+   ],
+   "exp": "En période probatoire, la limite est de 0,2 g/L de sang, ce qu'un seul verre peut suffire à atteindre. Le seuil de 0,5 g/L concerne les conducteurs qui ne sont plus en probatoire, et 0,8 g/L est le seuil du délit."
+  },
+  {
+   "id": "C-002",
+   "lecon": "C-01",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "ethylotest"
+   },
+   "q": "Je ne suis plus en période probatoire. Je suis en infraction à partir de :",
+   "g": [
+    "Dans le sang :",
+    "Dans l'air expiré :"
+   ],
+   "r": [
+    [
+     "0,5 g/L",
+     1
+    ],
+    [
+     "0,8 g/L",
+     0
+    ],
+    [
+     "0,50 mg/L",
+     0
+    ],
+    [
+     "0,25 mg/L",
+     1
+    ]
+   ],
+   "exp": "La limite est de 0,5 g/L de sang, ce qui correspond à 0,25 mg/L d'air expiré. À partir de 0,8 g/L, soit 0,40 mg/L, l'infraction devient un délit."
+  },
+  {
+   "id": "C-003",
+   "lecon": "C-01",
+   "diff": 1,
+   "visuel": null,
+   "q": "J'ai bu de l'alcool. Pour l'éliminer, je peux :",
+   "r": [
+    [
+     "Boire plusieurs cafés",
+     0
+    ],
+    [
+     "Prendre une douche froide",
+     0
+    ],
+    [
+     "Seulement laisser passer le temps",
+     1
+    ],
+    [
+     "Faire un effort physique",
+     0
+    ]
+   ],
+   "exp": "Le foie élimine l'alcool lentement, à un rythme que rien n'accélère. Le café ou la douche peuvent donner une impression d'éveil, mais l'alcoolémie reste la même."
+  },
+  {
+   "id": "C-004",
+   "lecon": "C-01",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "alcool"
+   },
+   "q": "Servis au bar, un ballon de vin, un demi de bière et une dose de whisky contiennent :",
+   "r": [
+    [
+     "Beaucoup plus d'alcool pour le whisky",
+     0
+    ],
+    [
+     "À peu près la même quantité d'alcool pur",
+     1
+    ],
+    [
+     "Presque pas d'alcool pour la bière",
+     0
+    ]
+   ],
+   "exp": "Les doses de bar sont adaptées à la force de la boisson : chaque verre apporte environ 10 g d'alcool pur. Croire que la bière ou le vin « comptent moins » est une erreur fréquente."
+  },
+  {
+   "id": "C-005",
+   "lecon": "C-01",
+   "diff": 2,
+   "visuel": null,
+   "q": "J'ai beaucoup bu hier soir et dormi cinq heures. Ce matin, avant de prendre le volant :",
+   "r": [
+    [
+     "Je suis en règle, puisque j'ai dormi",
+     0
+    ],
+    [
+     "Un café suffit à éliminer ce qui reste",
+     0
+    ],
+    [
+     "Mon alcoolémie peut encore dépasser la limite",
+     1
+    ]
+   ],
+   "exp": "Le sommeil n'accélère pas l'élimination de l'alcool. Après une soirée arrosée, l'alcoolémie peut rester au-dessus de la limite pendant toute la matinée : le plus sûr est de ne pas conduire."
+  },
+  {
+   "id": "C-006",
+   "lecon": "C-01",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "alcool"
+   },
+   "q": "Après deux verres, je me sens parfaitement capable de conduire. Cette impression :",
+   "r": [
+    [
+     "Peut être trompeuse : l'alcool fausse le jugement",
+     1
+    ],
+    [
+     "Prouve que je suis sous la limite",
+     0
+    ],
+    [
+     "Suffit pour faire un trajet court",
+     0
+    ]
+   ],
+   "exp": "L'alcool donne confiance en soi alors que les réflexes et la vue sont déjà dégradés. Se sentir bien ne dit rien du taux réel : seul un appareil peut le mesurer, et le plus sûr reste de ne pas conduire après avoir bu."
+  },
+  {
+   "id": "C-007",
+   "lecon": "C-01",
+   "diff": 3,
+   "visuel": {
+    "v": "icone",
+    "code": "permis"
+   },
+   "q": "Mon permis a 5 mois et compte 6 points. Je suis contrôlé avec 0,3 g/L d'alcool dans le sang :",
+   "r": [
+    [
+     "Je suis en règle : la limite est de 0,5 g/L",
+     0
+    ],
+    [
+     "Je peux perdre 6 points",
+     1
+    ],
+    [
+     "Mon permis peut être invalidé",
+     1
+    ],
+    [
+     "Je risque au maximum un rappel à la règle",
+     0
+    ]
+   ],
+   "exp": "En probatoire, la limite est de 0,2 g/L. L'infraction coûte 135 € et 6 points, c'est-à-dire la totalité du capital de la première année : le permis est alors invalidé."
+  },
+  {
+   "id": "C-008",
+   "lecon": "C-01",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "nuit",
+    "voies": "simple",
+    "axe": "discontinue",
+    "passage": true,
+    "pietons": [
+     {
+      "qui": "adulte",
+      "ou": "attend-droite"
+     }
+    ],
+    "tableau": {
+     "vitesse": 45
+    }
+   },
+   "q": "L'alcool a pour effet :",
+   "r": [
+    [
+     "De rétrécir mon champ de vision",
+     1
+    ],
+    [
+     "D'améliorer ma concentration",
+     0
+    ],
+    [
+     "D'allonger mon temps de réaction",
+     1
+    ],
+    [
+     "De me faire prendre plus de risques",
+     1
+    ]
+   ],
+   "exp": "L'alcool agit à la fois sur la vue, les réflexes et le jugement. Il ne stimule pas la concentration : après une phase d'euphorie, il provoque de la somnolence."
+  },
+  {
+   "id": "C-009",
+   "lecon": "C-01",
+   "diff": 1,
+   "visuel": null,
+   "q": "Un ami qui a bu veut reprendre sa voiture. Je peux :",
+   "r": [
+    [
+     "Le laisser partir s'il promet de rouler doucement",
+     0
+    ],
+    [
+     "Lui proposer de dormir sur place",
+     1
+    ],
+    [
+     "Garder ses clés et organiser son retour",
+     1
+    ],
+    [
+     "Lui servir un café avant qu'il parte",
+     0
+    ]
+   ],
+   "exp": "Rouler lentement ou boire un café ne rend pas la conduite sûre. Il faut empêcher le départ : hébergement, taxi, transports ou conducteur n'ayant rien bu."
+  },
+  {
+   "id": "C-010",
+   "lecon": "C-02",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "nuit",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "police",
+      "ou": "gare-droite",
+      "feux": "gyrophare"
+     }
+    ],
+    "agent": "face"
+   },
+   "q": "Conduire après avoir fumé du cannabis est :",
+   "r": [
+    [
+     "Toléré si la quantité est faible",
+     0
+    ],
+    [
+     "Permis si je me sens en forme",
+     0
+    ],
+    [
+     "Interdit, quelle que soit la quantité",
+     1
+    ]
+   ],
+   "exp": "Il n'existe aucun seuil de tolérance pour les stupéfiants : la présence du produit suffit à constituer l'infraction. Se sentir en forme n'y change rien."
+  },
+  {
+   "id": "C-011",
+   "lecon": "C-02",
+   "diff": 1,
+   "visuel": null,
+   "q": "Au bord de la route, les forces de l'ordre dépistent les stupéfiants en général avec :",
+   "r": [
+    [
+     "Un prélèvement de salive",
+     1
+    ],
+    [
+     "Un éthylotest",
+     0
+    ],
+    [
+     "Un test de lecture",
+     0
+    ]
+   ],
+   "exp": "Le dépistage se fait par un test salivaire, suivi d'une analyse de confirmation s'il est positif. L'éthylotest ne mesure que l'alcool."
+  },
+  {
+   "id": "C-012",
+   "lecon": "C-02",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "nuit",
+    "voies": "simple",
+    "axe": "discontinue",
+    "virage": "droite",
+    "tableau": {
+     "vitesse": 75
+    }
+   },
+   "q": "Le cannabis peut entraîner au volant :",
+   "r": [
+    [
+     "Des réactions plus lentes",
+     1
+    ],
+    [
+     "Une meilleure vigilance de nuit",
+     0
+    ],
+    [
+     "Une estimation plus précise des distances",
+     0
+    ]
+   ],
+   "exp": "Le cannabis ralentit les réactions, gêne le maintien de la trajectoire et favorise la somnolence. La sensation de détente ne correspond pas à une meilleure vigilance, bien au contraire."
+  },
+  {
+   "id": "C-013",
+   "lecon": "C-02",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "alcool"
+   },
+   "q": "Je consomme un peu d'alcool et un peu de cannabis dans la même soirée :",
+   "r": [
+    [
+     "Les effets des deux produits s'annulent",
+     0
+    ],
+    [
+     "Seul l'alcool est pris en compte lors d'un contrôle",
+     0
+    ],
+    [
+     "Les effets des deux produits se renforcent",
+     1
+    ]
+   ],
+   "exp": "Même à faible dose, le mélange augmente fortement le risque d'accident. Il est puni plus sévèrement : jusqu'à 5 ans de prison, 15 000 € d'amende et 9 points."
+  },
+  {
+   "id": "C-014",
+   "lecon": "C-02",
+   "diff": 2,
+   "visuel": null,
+   "q": "Inhaler du protoxyde d'azote (« gaz hilarant ») peut provoquer :",
+   "r": [
+    [
+     "Aucun effet, puisqu'il sert en cuisine",
+     0
+    ],
+    [
+     "Des vertiges et une perte d'équilibre",
+     1
+    ],
+    [
+     "Une perte de connaissance",
+     1
+    ]
+   ],
+   "exp": "L'effet est bref mais brutal et peut faire perdre le contrôle du véhicule en quelques secondes. Son usage en cuisine n'en fait pas un produit sans danger quand il est inhalé."
+  },
+  {
+   "id": "C-015",
+   "lecon": "C-02",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "police",
+      "ou": "gare-droite"
+     }
+    ],
+    "agent": "face"
+   },
+   "q": "Lors d'un contrôle, refuser de se soumettre au dépistage des stupéfiants est :",
+   "r": [
+    [
+     "Un droit, sans conséquence",
+     0
+    ],
+    [
+     "Un délit",
+     1
+    ],
+    [
+     "Une contravention sans retrait de permis possible",
+     0
+    ]
+   ],
+   "exp": "Le refus est un délit, puni de peines de prison et d'amende comparables à celles d'un contrôle positif. Il ne permet donc pas d'échapper aux poursuites."
+  },
+  {
+   "id": "C-016",
+   "lecon": "C-02",
+   "diff": 1,
+   "visuel": null,
+   "q": "La personne qui doit me ramener vient de fumer du cannabis :",
+   "r": [
+    [
+     "Je monte et je surveille la route avec elle",
+     0
+    ],
+    [
+     "Je refuse et je cherche une autre solution pour nous deux",
+     1
+    ],
+    [
+     "Je monte si le trajet est court",
+     0
+    ]
+   ],
+   "exp": "Un passager ne peut pas compenser les réflexes dégradés du conducteur, même sur un trajet court. La seule bonne décision est de ne pas partir ensemble dans cette voiture."
+  },
+  {
+   "id": "C-017",
+   "lecon": "C-03",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "medicaments"
+   },
+   "q": "La boîte de mon médicament porte un pictogramme rouge, de niveau 3 :",
+   "r": [
+    [
+     "Je ne conduis pas",
+     1
+    ],
+    [
+     "Je peux conduire si je lis la notice",
+     0
+    ],
+    [
+     "Je peux conduire sur de petits trajets",
+     0
+    ]
+   ],
+   "exp": "Le niveau 3, rouge, signale un danger : la conduite est à proscrire pendant le traitement. Lire la notice suffit seulement pour réfléchir au niveau 1, jaune."
+  },
+  {
+   "id": "C-018",
+   "lecon": "C-03",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "medicaments"
+   },
+   "q": "Mon médicament porte un pictogramme orange, de niveau 2. Avant de conduire :",
+   "r": [
+    [
+     "Je n'ai rien à vérifier",
+     0
+    ],
+    [
+     "Je demande l'avis d'un médecin ou d'un pharmacien",
+     1
+    ],
+    [
+     "Il me suffit d'éviter les autoroutes",
+     0
+    ]
+   ],
+   "exp": "Le niveau 2 signifie « soyez très prudent » : l'avis d'un professionnel de santé est nécessaire. L'effet sur la vigilance est le même sur toutes les routes."
+  },
+  {
+   "id": "C-019",
+   "lecon": "C-03",
+   "diff": 2,
+   "visuel": null,
+   "q": "J'achète sans ordonnance un médicament contre le rhume ou l'allergie :",
+   "r": [
+    [
+     "Il peut provoquer de la somnolence",
+     1
+    ],
+    [
+     "Il est forcément sans effet sur la conduite",
+     0
+    ],
+    [
+     "Il ne pose problème que s'il est pris le soir",
+     0
+    ]
+   ],
+   "exp": "Des médicaments très courants peuvent endormir ou troubler la vue. L'absence d'ordonnance ne garantit pas qu'ils soient compatibles avec la conduite."
+  },
+  {
+   "id": "C-020",
+   "lecon": "C-03",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "autoroute",
+    "temps": "jour",
+    "voies": "double",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "camion",
+      "ou": "devant-loin"
+     }
+    ],
+    "panneaux": [
+     "C207"
+    ],
+    "tableau": {
+     "vitesse": 120
+    }
+   },
+   "q": "Sur un long trajet, il est conseillé de m'arrêter :",
+   "r": [
+    [
+     "Au moins toutes les 2 heures",
+     1
+    ],
+    [
+     "Toutes les 4 heures seulement",
+     0
+    ],
+    [
+     "Dès les premiers signes de fatigue",
+     1
+    ]
+   ],
+   "exp": "Une pause au moins toutes les 2 heures limite la baisse d'attention. Si la fatigue se fait sentir avant, il faut s'arrêter plus tôt."
+  },
+  {
+   "id": "C-021",
+   "lecon": "C-03",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "autoroute",
+    "temps": "nuit",
+    "voies": "double",
+    "axe": "discontinue",
+    "tableau": {
+     "vitesse": 130
+    }
+   },
+   "q": "Je bâille sans arrêt et mes paupières sont lourdes. Je dois :",
+   "r": [
+    [
+     "Ouvrir la vitre et continuer",
+     0
+    ],
+    [
+     "Monter le volume de la musique",
+     0
+    ],
+    [
+     "M'arrêter dans un lieu sûr dès que possible",
+     1
+    ],
+    [
+     "Dormir un moment avant de repartir",
+     1
+    ]
+   ],
+   "exp": "Ces signes annoncent l'endormissement. L'air frais et la musique ne font que masquer le problème quelques minutes : seul le sommeil, même une courte sieste, permet de repartir."
+  },
+  {
+   "id": "C-022",
+   "lecon": "C-03",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "fatigue"
+   },
+   "q": "Quel signe doit m'alerter sur mon état de somnolence ?",
+   "r": [
+    [
+     "J'ai envie de parler avec mes passagers",
+     0
+    ],
+    [
+     "J'ai un peu faim",
+     0
+    ],
+    [
+     "Je ne me souviens plus des derniers kilomètres",
+     1
+    ]
+   ],
+   "exp": "Trous de mémoire, écarts de trajectoire, regard fixe et bâillements sont des signaux d'endormissement. Il faut s'arrêter sans attendre."
+  },
+  {
+   "id": "C-023",
+   "lecon": "C-03",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "lieu": "autoroute",
+    "temps": "nuit",
+    "voies": "double",
+    "axe": "discontinue",
+    "tableau": {
+     "vitesse": 130
+    }
+   },
+   "q": "À cette vitesse, si je m'endors 3 secondes, ma voiture parcourt environ :",
+   "r": [
+    [
+     "30 m",
+     0
+    ],
+    [
+     "60 m",
+     0
+    ],
+    [
+     "110 m",
+     1
+    ]
+   ],
+   "exp": "À 130 km/h, on parcourt environ 36 m par seconde, soit près de 110 m en 3 secondes. C'est plus que la longueur d'un terrain de football, sans personne aux commandes."
+  },
+  {
+   "id": "C-024",
+   "lecon": "C-03",
+   "diff": 1,
+   "visuel": null,
+   "q": "Je pars demain matin pour un trajet de 600 km. Je prévois :",
+   "r": [
+    [
+     "Une nuit de sommeil normale",
+     1
+    ],
+    [
+     "Un repas copieux juste avant le départ",
+     0
+    ],
+    [
+     "Des pauses régulières",
+     1
+    ],
+    [
+     "De rouler sans m'arrêter pour arriver plus tôt",
+     0
+    ]
+   ],
+   "exp": "Le repos et les pauses sont les seules vraies protections contre la somnolence. Un repas lourd favorise l'endormissement, et rouler sans pause fait chuter la vigilance."
+  },
+  {
+   "id": "C-025",
+   "lecon": "C-03",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "medicaments"
+   },
+   "q": "Mon traitement habituel me rend somnolent. Je dois :",
+   "r": [
+    [
+     "L'arrêter de moi-même les jours où je conduis",
+     0
+    ],
+    [
+     "Compenser avec du café",
+     0
+    ],
+    [
+     "En parler à mon médecin et ne pas conduire en attendant",
+     1
+    ]
+   ],
+   "exp": "Arrêter seul un traitement peut être aussi dangereux que la somnolence. Le médecin peut l'adapter ; en attendant, on ne prend pas le volant."
+  },
+  {
+   "id": "C-026",
+   "lecon": "C-04",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "autoroute",
+    "temps": "jour",
+    "voies": "double",
+    "axe": "discontinue",
+    "tableau": {
+     "vitesse": 130
+    }
+   },
+   "q": "Quand ma vitesse augmente, mon champ de vision utile :",
+   "r": [
+    [
+     "S'élargit",
+     0
+    ],
+    [
+     "Reste identique",
+     0
+    ],
+    [
+     "Se rétrécit",
+     1
+    ]
+   ],
+   "exp": "Plus on roule vite, plus le regard se concentre devant la voiture. À 130 km/h, il ne reste qu'environ 30° de champ utile : ce qui vient des côtés passe facilement inaperçu."
+  },
+  {
+   "id": "C-027",
+   "lecon": "C-04",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "lunettes"
+   },
+   "q": "Mon permis porte une mention m'obligeant à porter des lunettes. Je les ai oubliées et je vais tout près :",
+   "r": [
+    [
+     "Je ne dois pas conduire sans elles",
+     1
+    ],
+    [
+     "Je peux conduire en roulant lentement",
+     0
+    ],
+    [
+     "Je peux conduire de jour uniquement",
+     0
+    ]
+   ],
+   "exp": "La correction inscrite sur le permis est une condition pour conduire, quels que soient la distance, l'heure et la vitesse. Rouler lentement ne permet pas de mieux voir."
+  },
+  {
+   "id": "C-028",
+   "lecon": "C-04",
+   "diff": 1,
+   "visuel": null,
+   "q": "Le temps de réaction d'un conducteur attentif et en forme est d'environ :",
+   "r": [
+    [
+     "Un dixième de seconde",
+     0
+    ],
+    [
+     "1 seconde",
+     1
+    ],
+    [
+     "5 secondes",
+     0
+    ]
+   ],
+   "exp": "Il faut environ 1 seconde pour percevoir, comprendre, décider et poser le pied sur le frein. La fatigue, l'alcool ou la distraction allongent nettement ce délai."
+  },
+  {
+   "id": "C-029",
+   "lecon": "C-04",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "double",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant-loin",
+      "couleur": "rouge"
+     }
+    ],
+    "tableau": {
+     "vitesse": 90
+    }
+   },
+   "q": "À cette vitesse, avec un temps de réaction de 1 seconde, avant de commencer à freiner je parcours environ :",
+   "r": [
+    [
+     "9 m",
+     0
+    ],
+    [
+     "27 m",
+     1
+    ],
+    [
+     "81 m",
+     0
+    ]
+   ],
+   "exp": "On multiplie le chiffre des dizaines par 3 : 9 × 3 = 27 m. La valeur de 81 m correspond à la distance d'arrêt totale sur sol sec, freinage compris."
+  },
+  {
+   "id": "C-030",
+   "lecon": "C-04",
+   "diff": 2,
+   "visuel": null,
+   "q": "Mon temps de réaction peut être allongé par :",
+   "r": [
+    [
+     "La fatigue",
+     1
+    ],
+    [
+     "Une conversation téléphonique",
+     1
+    ],
+    [
+     "Une bonne anticipation",
+     0
+    ],
+    [
+     "L'alcool",
+     1
+    ]
+   ],
+   "exp": "Fatigue, alcool et distraction retardent la perception et la décision. L'anticipation agit à l'inverse : en repérant le danger tôt, on se prépare à freiner."
+  },
+  {
+   "id": "C-031",
+   "lecon": "C-04",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "nuit",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "face"
+     }
+    ],
+    "tableau": {
+     "vitesse": 75
+    }
+   },
+   "q": "Je suis ébloui par les feux du véhicule d'en face :",
+   "r": [
+    [
+     "J'allume mes feux de route à mon tour",
+     0
+    ],
+    [
+     "Je ralentis",
+     1
+    ],
+    [
+     "Je dirige mon regard vers le bord droit de la chaussée",
+     1
+    ],
+    [
+     "Je fixe ses phares pour garder ma position",
+     0
+    ]
+   ],
+   "exp": "Ralentir laisse aux yeux le temps de récupérer, et le bord droit sert de repère. Répondre avec ses feux de route éblouirait l'autre conducteur et rendrait la situation plus dangereuse encore."
+  },
+  {
+   "id": "C-032",
+   "lecon": "C-04",
+   "diff": 3,
+   "visuel": {
+    "v": "icone",
+    "code": "lunettes"
+   },
+   "q": "Pour le permis B, avec les deux yeux ouverts et ma correction éventuelle, mon acuité visuelle doit être d'au moins :",
+   "r": [
+    [
+     "2/10",
+     0
+    ],
+    [
+     "5/10",
+     1
+    ],
+    [
+     "10/10",
+     0
+    ]
+   ],
+   "exp": "Le minimum est de 5/10 avec les deux yeux ensemble, lunettes ou lentilles comprises. Une vue parfaite n'est pas exigée, mais une vue insuffisante doit être corrigée."
+  },
+  {
+   "id": "C-033",
+   "lecon": "C-04",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant",
+      "couleur": "blanc"
+     },
+     {
+      "t": "camionnette",
+      "ou": "gare-droite"
+     }
+    ],
+    "retro": {
+     "t": "moto",
+     "dist": "loin"
+    },
+    "tableau": {
+     "vitesse": 40
+    }
+   },
+   "q": "Pour bien m'informer, mon regard doit :",
+   "r": [
+    [
+     "Rester fixé sur le véhicule qui me précède",
+     0
+    ],
+    [
+     "Se porter loin devant et passer régulièrement par les rétroviseurs",
+     1
+    ],
+    [
+     "Revenir surtout sur le compteur de vitesse",
+     0
+    ]
+   ],
+   "exp": "Un regard loin et mobile permet de repérer tôt les dangers et de savoir ce qui se passe derrière. Fixer la voiture de devant conduit à réagir au dernier moment."
+  },
+  {
+   "id": "C-034",
+   "lecon": "C-04",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "gare-droite",
+      "couleur": "gris"
+     }
+    ],
+    "obstacle": "ballon",
+    "tableau": {
+     "vitesse": 40
+    }
+   },
+   "q": "Dans cette situation :",
+   "r": [
+    [
+     "Je garde mon allure, car aucun piéton n'est visible",
+     0
+    ],
+    [
+     "Je klaxonne et je passe",
+     0
+    ],
+    [
+     "Je freine et je me prépare à m'arrêter",
+     1
+    ]
+   ],
+   "exp": "Un ballon sur la chaussée est souvent suivi d'un enfant, que les voitures garées peuvent masquer. Il faut agir sur l'indice, sans attendre de voir l'enfant."
+  },
+  {
+   "id": "C-035",
+   "lecon": "C-05",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "feu": "rouge",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant",
+      "feux": "stop",
+      "couleur": "gris"
+     }
+    ],
+    "tableau": {
+     "vitesse": 0
+    }
+   },
+   "q": "Je peux prendre mon téléphone en main pour lire un message :",
+   "r": [
+    [
+     "Oui, tant que le feu ne change pas",
+     0
+    ],
+    [
+     "Oui, si je coupe le moteur",
+     0
+    ],
+    [
+     "Non",
+     1
+    ]
+   ],
+   "exp": "À l'arrêt au feu, le véhicule est toujours considéré comme en circulation. Il faut être garé sur un emplacement permis pour utiliser son téléphone en main."
+  },
+  {
+   "id": "C-036",
+   "lecon": "C-05",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "telephone"
+   },
+   "q": "En conduisant, la réglementation m'interdit de téléphoner avec :",
+   "r": [
+    [
+     "Une oreillette",
+     1
+    ],
+    [
+     "Des écouteurs",
+     1
+    ],
+    [
+     "Les haut-parleurs intégrés à la voiture",
+     0
+    ],
+    [
+     "Un casque audio",
+     1
+    ]
+   ],
+   "exp": "Tout dispositif porté à l'oreille est interdit au conducteur. Les haut-parleurs du véhicule sont tolérés, mais la conversation détourne quand même l'attention."
+  },
+  {
+   "id": "C-037",
+   "lecon": "C-05",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "telephone"
+   },
+   "q": "Je suis contrôlé en circulation avec mon téléphone tenu en main. Je risque :",
+   "g": [
+    "Une amende forfaitaire de :",
+    "Un retrait de :"
+   ],
+   "r": [
+    [
+     "35 €",
+     0
+    ],
+    [
+     "135 €",
+     1
+    ],
+    [
+     "3 points",
+     1
+    ],
+    [
+     "1 point",
+     0
+    ]
+   ],
+   "exp": "L'usage du téléphone tenu en main coûte 135 € et 3 points. Une suspension du permis peut s'y ajouter."
+  },
+  {
+   "id": "C-038",
+   "lecon": "C-05",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "face",
+      "couleur": "bleu"
+     }
+    ],
+    "tableau": {
+     "vitesse": 50
+    }
+   },
+   "q": "Je roule et je dois changer la destination de mon GPS :",
+   "r": [
+    [
+     "Je m'arrête d'abord sur un emplacement autorisé",
+     1
+    ],
+    [
+     "Je le fais dans une ligne droite",
+     0
+    ],
+    [
+     "Je ralentis et je le fais rapidement",
+     0
+    ]
+   ],
+   "exp": "Saisir une adresse détourne les yeux pendant plusieurs secondes, même en ligne droite. On règle le GPS avant de partir, à l'arrêt, ou par un passager."
+  },
+  {
+   "id": "C-039",
+   "lecon": "C-05",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "passage": true,
+    "tableau": {
+     "vitesse": 50
+    }
+   },
+   "q": "À cette vitesse, si je baisse les yeux 2 secondes vers un écran, je roule sans regarder pendant environ :",
+   "r": [
+    [
+     "10 m",
+     0
+    ],
+    [
+     "28 m",
+     1
+    ],
+    [
+     "60 m",
+     0
+    ]
+   ],
+   "exp": "À 50 km/h, on parcourt près de 14 m par seconde, soit environ 28 m en 2 secondes. C'est plus que la distance d'arrêt sur sol sec à cette vitesse."
+  },
+  {
+   "id": "C-040",
+   "lecon": "C-05",
+   "diff": 2,
+   "visuel": null,
+   "q": "Un appel avec les haut-parleurs de la voiture :",
+   "r": [
+    [
+     "N'a aucun effet, car mes mains restent sur le volant",
+     0
+    ],
+    [
+     "Mobilise une partie de mon attention",
+     1
+    ],
+    [
+     "Est interdit dans tous les cas",
+     0
+    ]
+   ],
+   "exp": "La conversation occupe l'esprit : on peut manquer un panneau ou un piéton. Sans rien à l'oreille, cet usage est toléré, mais il vaut mieux attendre d'être garé pour appeler."
+  },
+  {
+   "id": "C-041",
+   "lecon": "C-05",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "poste-conduite"
+   },
+   "q": "Un écran placé dans mon champ de vision diffuse un film pour mes passagers pendant que je roule :",
+   "r": [
+    [
+     "C'est permis si le son est coupé",
+     0
+    ],
+    [
+     "C'est permis sur autoroute",
+     0
+    ],
+    [
+     "C'est interdit",
+     1
+    ]
+   ],
+   "exp": "Seuls les écrans d'aide à la conduite ou à la navigation peuvent fonctionner dans le champ de vision du conducteur. Même sans le son, une image animée attire le regard."
+  },
+  {
+   "id": "C-042",
+   "lecon": "C-05",
+   "diff": 2,
+   "visuel": null,
+   "q": "Une bouteille roule à mes pieds pendant que je conduis :",
+   "r": [
+    [
+     "Elle peut se coincer sous une pédale",
+     1
+    ],
+    [
+     "Je la ramasse en gardant une main sur le volant",
+     0
+    ],
+    [
+     "Je m'arrête en lieu sûr pour la ramasser",
+     1
+    ]
+   ],
+   "exp": "Un objet sous la pédale de frein peut empêcher de freiner. Se pencher en roulant fait quitter la route des yeux et dévier la trajectoire : on s'arrête d'abord."
+  },
+  {
+   "id": "C-043",
+   "lecon": "C-06",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "retro": {
+     "t": "voiture",
+     "dist": "proche"
+    },
+    "tableau": {
+     "vitesse": 80
+    },
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "devant-loin",
+      "couleur": "gris"
+     }
+    ]
+   },
+   "q": "La vitesse est limitée à 80 km/h et ce véhicule me suit de très près :",
+   "r": [
+    [
+     "J'accélère au-delà de la limite",
+     0
+    ],
+    [
+     "J'augmente la distance avec le véhicule qui me précède",
+     1
+    ],
+    [
+     "Je freine d'un coup sec pour le faire reculer",
+     0
+    ],
+    [
+     "Je facilite son dépassement dès que possible",
+     1
+    ]
+   ],
+   "exp": "Avec plus d'espace devant soi, on peut freiner en douceur et éviter d'être percuté. Accélérer met en infraction et freiner sec peut provoquer la collision."
+  },
+  {
+   "id": "C-044",
+   "lecon": "C-06",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "unique",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "gauche",
+      "couleur": "noir"
+     }
+    ]
+   },
+   "q": "Un conducteur s'énerve et m'insulte à travers sa vitre :",
+   "r": [
+    [
+     "Je ne réponds pas et je le laisse s'éloigner",
+     1
+    ],
+    [
+     "Je le suis pour m'expliquer",
+     0
+    ],
+    [
+     "Je klaxonne pour me défendre",
+     0
+    ]
+   ],
+   "exp": "Répondre ou poursuivre fait monter la tension et peut finir en accident ou en agression. L'indifférence et la distance sont les meilleures protections."
+  },
+  {
+   "id": "C-045",
+   "lecon": "C-06",
+   "diff": 1,
+   "visuel": null,
+   "q": "Mes amis me poussent à dépasser la vitesse autorisée. En cas d'infraction, qui est sanctionné ?",
+   "r": [
+    [
+     "Les passagers qui ont insisté",
+     0
+    ],
+    [
+     "Moi seul, puisque je conduis",
+     1
+    ],
+    [
+     "Tous les occupants, à parts égales",
+     0
+    ]
+   ],
+   "exp": "Le conducteur est responsable de sa vitesse et de ses manœuvres. La pression des passagers n'est ni une excuse ni un partage de responsabilité."
+  },
+  {
+   "id": "C-046",
+   "lecon": "C-06",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "tableau": {
+     "vitesse": 80
+    }
+   },
+   "q": "Je suis en retard. En roulant à 100 km/h au lieu de 80 km/h sur 10 km, je gagnerais environ :",
+   "r": [
+    [
+     "1 minute 30",
+     1
+    ],
+    [
+     "5 minutes",
+     0
+    ],
+    [
+     "10 minutes",
+     0
+    ]
+   ],
+   "exp": "10 km demandent 7 min 30 à 80 km/h et 6 min à 100 km/h. Le gain est minime, alors que la distance d'arrêt passe d'environ 64 m à 100 m et que l'excès est sanctionné."
+  },
+  {
+   "id": "C-047",
+   "lecon": "C-06",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "panneaux": [
+     "AB4"
+    ],
+    "sol": "stop",
+    "intersection": true,
+    "tableau": {
+     "vitesse": 40
+    }
+   },
+   "q": "Je fais ce trajet tous les jours depuis des années :",
+   "r": [
+    [
+     "Je risque de rouler par automatisme et de manquer un changement",
+     1
+    ],
+    [
+     "Je peux relâcher mon attention",
+     0
+    ],
+    [
+     "Je peux passer ce stop au ralenti",
+     0
+    ]
+   ],
+   "exp": "L'habitude fait baisser la vigilance : on voit ce qu'on s'attend à voir. Un nouveau panneau, des travaux ou un piéton peuvent alors être remarqués trop tard."
+  },
+  {
+   "id": "C-048",
+   "lecon": "C-06",
+   "diff": 1,
+   "visuel": null,
+   "q": "Je viens d'apprendre une très mauvaise nouvelle et je suis bouleversé. Je dois pourtant me déplacer :",
+   "r": [
+    [
+     "Je conduis : cela me changera les idées",
+     0
+    ],
+    [
+     "J'attends d'être calmé ou je me fais conduire",
+     1
+    ],
+    [
+     "Je conduis en appelant un proche pour parler",
+     0
+    ]
+   ],
+   "exp": "Une émotion forte détourne l'attention et modifie la conduite. Conduire n'apaise pas : mieux vaut attendre ou se faire conduire."
+  },
+  {
+   "id": "C-049",
+   "lecon": "C-06",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "feu": "orange",
+    "intersection": true,
+    "tableau": {
+     "vitesse": 45
+    }
+   },
+   "q": "Le feu vient de passer à l'orange. Je suis pressé, mais je peux m'arrêter sans danger :",
+   "r": [
+    [
+     "J'accélère pour passer avant le rouge",
+     0
+    ],
+    [
+     "Je m'arrête",
+     1
+    ],
+    [
+     "Je passe en klaxonnant",
+     0
+    ]
+   ],
+   "exp": "Le feu orange impose l'arrêt, sauf si l'on est trop près pour s'arrêter sans danger. Être en retard ne change pas la règle."
+  },
+  {
+   "id": "C-050",
+   "lecon": "C-06",
+   "diff": 1,
+   "visuel": null,
+   "q": "Avant un long trajet, je prépare :",
+   "r": [
+    [
+     "Mon itinéraire et mes pauses",
+     1
+    ],
+    [
+     "L'état de mon véhicule, dont les pneus",
+     1
+    ],
+    [
+     "Le réglage du GPS, à faire une fois sur l'autoroute",
+     0
+    ]
+   ],
+   "exp": "Itinéraire, météo, pauses et vérifications se prévoient avant le départ. Régler le GPS en roulant est une distraction dangereuse."
+  }
+ ]
+}

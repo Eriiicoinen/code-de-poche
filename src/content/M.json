@@ -1,0 +1,1770 @@
+{
+ "theme": "M",
+ "lecons": [
+  {
+   "id": "M-01",
+   "titre": "Tableau de bord et voyants",
+   "min": 5,
+   "intro": "Le tableau de bord vous parle en couleurs. Savoir lire un voyant en une seconde, c'est savoir s'il faut s'arrêter, ralentir ou simplement continuer.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "La couleur donne l'urgence"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Couleur",
+      "Message",
+      "Réaction"
+     ],
+     "lignes": [
+      [
+       "Rouge",
+       "Danger ou panne grave",
+       "S'arrêter dès que possible, en sécurité"
+      ],
+      [
+       "Orange",
+       "Anomalie ou équipement à surveiller",
+       "Rouler avec prudence, faire contrôler vite"
+      ],
+      [
+       "Vert ou bleu",
+       "Équipement en marche",
+       "Vérifier qu'il est utile"
+      ]
+     ]
+    },
+    {
+     "t": "astuce",
+     "x": "Pensez au feu tricolore : rouge, je m'arrête ; orange, je me méfie ; vert, ça fonctionne."
+    },
+    {
+     "t": "h",
+     "x": "Au démarrage, un test automatique"
+    },
+    {
+     "t": "p",
+     "x": "Quand on met le contact, plusieurs voyants s'allument quelques secondes : la voiture vérifie ses circuits. Moteur en marche, ils doivent s'éteindre. **Celui qui reste allumé est un message.**"
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "ville",
+      "temps": "jour",
+      "voies": "simple",
+      "axe": "discontinue",
+      "tableau": {
+       "vitesse": 0,
+       "voyants": [
+        "huile",
+        "batterie",
+        "airbag",
+        "abs"
+       ]
+      }
+     },
+     "legende": "Contact mis, moteur arrêté : ces voyants allumés sont normaux. Ils doivent disparaître une fois le moteur lancé."
+    },
+    {
+     "t": "h",
+     "x": "Les rouges à connaître par cœur"
+    },
+    {
+     "t": "voyants",
+     "codes": [
+      "huile",
+      "temperature",
+      "batterie",
+      "frein"
+     ]
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Voyant",
+      "Ce qui se passe",
+      "Que faire ?"
+     ],
+     "lignes": [
+      [
+       "Pression d'huile",
+       "Le moteur n'est plus lubrifié",
+       "Arrêt immédiat en sécurité, moteur coupé"
+      ],
+      [
+       "Température",
+       "Le moteur surchauffe",
+       "S'arrêter, couper, laisser refroidir"
+      ],
+      [
+       "Batterie",
+       "L'alternateur ne recharge plus",
+       "S'arrêter en lieu sûr, faire dépanner : la voiture va caler"
+      ],
+      [
+       "Frein",
+       "Frein de parking serré, ou liquide trop bas",
+       "Le desserrer ; s'il reste allumé, ne pas rouler"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "Voyant d'huile rouge en roulant : quelques instants de plus peuvent détruire le moteur. On ne « finit pas le trajet »."
+    },
+    {
+     "t": "h",
+     "x": "Les oranges : à traiter vite"
+    },
+    {
+     "t": "voyants",
+     "codes": [
+      "moteur",
+      "abs",
+      "esp",
+      "pneu"
+     ]
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Moteur** : défaut de moteur ou d'antipollution. S'il clignote, on lève le pied et on s'arrête dès que possible.",
+      "**ABS** allumé en continu : on freine encore, mais sans antiblocage.",
+      "**ESP** qui clignote : le système agit, la route glisse. Allumé en continu : il est désactivé ou en panne.",
+      "**Pression des pneus** : ralentir, s'arrêter dans un lieu sûr et contrôler."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "À part les voyants, surveillez la **vitesse**, le **compte-tours** pour changer de rapport au bon moment, et la **jauge** : on évite de rouler longtemps sur la réserve."
+    }
+   ],
+   "retenir": [
+    "Rouge : arrêt dès que possible. Orange : contrôle rapide. Vert ou bleu : en marche.",
+    "Les voyants s'allument au contact, puis doivent s'éteindre.",
+    "Pression d'huile ou température : moteur coupé sans attendre.",
+    "ABS allumé : les freins marchent, l'antiblocage non.",
+    "Voyant ESP qui clignote : la route glisse, je ralentis."
+   ]
+  },
+  {
+   "id": "M-02",
+   "titre": "Moteur, niveaux et batterie",
+   "min": 5,
+   "intro": "Pas besoin d'être mécanicien : cinq liquides et une batterie suffisent à éviter la plupart des pannes.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "À quoi sert l'huile ?"
+    },
+    {
+     "t": "p",
+     "x": "Dans un moteur thermique, des pièces métalliques glissent les unes contre les autres des milliers de fois par minute. L'huile les **lubrifie**, évacue une partie de la chaleur et entraîne les saletés. Elle vieillit : la **vidange** consiste à la remplacer, en général avec son filtre, selon le kilométrage ou la durée indiqués dans le carnet d'entretien."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "jauge-huile"
+     },
+     "legende": "Le bon niveau se situe entre les repères mini et maxi, jamais au-dessus."
+    },
+    {
+     "t": "ol",
+     "x": [
+      "Garer la voiture **sur un sol plat**, moteur arrêté depuis quelques minutes.",
+      "Tirer la jauge, l'essuyer, la remettre à fond, la ressortir.",
+      "Lire le niveau entre **mini** et **maxi**.",
+      "Compléter par petites quantités, avec l'huile conseillée par le constructeur."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Les autres niveaux"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Liquide",
+      "Rôle",
+      "À savoir"
+     ],
+     "lignes": [
+      [
+       "Refroidissement",
+       "Évite la surchauffe, résiste au gel",
+       "Contrôle à froid, sur le vase d'expansion"
+      ],
+      [
+       "Frein",
+       "Transmet la force de la pédale",
+       "Baisse : plaquettes usées ou fuite"
+      ],
+      [
+       "Lave-glace",
+       "Nettoie le pare-brise",
+       "Produit antigel en hiver"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "N'ouvrez jamais le circuit de refroidissement quand le moteur est chaud : le liquide sous pression jaillit et brûle gravement."
+    },
+    {
+     "t": "h",
+     "x": "La batterie"
+    },
+    {
+     "t": "p",
+     "x": "Elle fournit le courant du démarrage et alimente les équipements moteur arrêté. En roulant, l'**alternateur** la recharge. Démarrage lent, feux qui faiblissent, froid intense, feux oubliés : ce sont les signes ou les causes classiques d'une batterie à plat."
+    },
+    {
+     "t": "ol",
+     "x": [
+      "**Rouge** sur le + de la batterie à plat.",
+      "**Rouge** sur le + de la batterie de secours.",
+      "**Noir** sur le − de la batterie de secours.",
+      "**Noir** sur une partie métallique du moteur en panne, loin de la batterie."
+     ]
+    },
+    {
+     "t": "astuce",
+     "x": "Brancher : le rouge d'abord. Débrancher : l'ordre inverse, donc le noir d'abord."
+    },
+    {
+     "t": "h",
+     "x": "Le bon carburant"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Étiquette",
+      "Famille",
+      "Exemples"
+     ],
+     "lignes": [
+      [
+       "Rond",
+       "Essence",
+       "E5, E10, E85"
+      ],
+      [
+       "Carré",
+       "Diesel",
+       "B7, B10, XTL"
+      ],
+      [
+       "Losange",
+       "Gaz et hydrogène",
+       "LPG, CNG, H2"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "La même étiquette figure près de la trappe à carburant. En cas d'erreur, **ne démarrez pas**, ne mettez même pas le contact : faites vider le réservoir. Une voiture électrique n'a ni huile moteur ni vidange moteur, mais elle garde pneus, freins, lave-glace et circuits de refroidissement à surveiller."
+    }
+   ],
+   "retenir": [
+    "Niveau d'huile : sol plat, moteur arrêté, entre mini et maxi.",
+    "Vidange : huile et filtre, au rythme du carnet d'entretien.",
+    "Circuit de refroidissement : jamais ouvert à chaud.",
+    "Liquide de frein qui baisse : usure ou fuite, à contrôler sans attendre.",
+    "Essence dans un rond, diesel dans un carré."
+   ]
+  },
+  {
+   "id": "M-03",
+   "titre": "Les pneumatiques",
+   "min": 5,
+   "intro": "Quatre surfaces grandes comme la main : c'est tout ce qui relie la voiture à la route. Leur état décide du freinage et de la tenue de route.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "L'usure"
+    },
+    {
+     "t": "chiffre",
+     "n": "1,6",
+     "u": "mm",
+     "x": "Profondeur minimale des sculptures. Des témoins d'usure, au fond des rainures, montrent la limite : si la gomme est à leur niveau, le pneu est à changer."
+    },
+    {
+     "t": "p",
+     "x": "Les rainures évacuent l'eau. Plus elles sont usées, plus la voiture risque l'**aquaplanage** : le pneu flotte sur l'eau, on ne dirige plus et on ne freine plus."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "pneu-usure"
+     },
+     "legende": "On contrôle toute la largeur du pneu : une usure irrégulière révèle un défaut."
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Usure",
+      "Cause probable"
+     ],
+     "lignes": [
+      [
+       "Au centre",
+       "Pneu trop gonflé"
+      ],
+      [
+       "Sur les deux bords",
+       "Pneu pas assez gonflé"
+      ],
+      [
+       "Sur un seul bord",
+       "Géométrie des roues déréglée"
+      ],
+      [
+       "Par endroits",
+       "Amortisseurs ou équilibrage"
+      ]
+     ]
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "pneu-pression"
+     },
+     "legende": "De gauche à droite : pas assez gonflé, bien gonflé, trop gonflé. La trace au sol montre la zone qui s'use le plus."
+    },
+    {
+     "t": "h",
+     "x": "La pression"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "La contrôler **chaque mois** et avant un long trajet, sans oublier la roue de secours.",
+      "La mesurer **à froid** : à l'arrêt depuis au moins deux heures, ou après quelques kilomètres à faible allure.",
+      "Lire la valeur sur l'étiquette de la portière, de la trappe à carburant ou dans la notice : elle augmente avec la charge.",
+      "Pneus chauds : ne **jamais dégonfler**. On ajoute 0,3 bar à la valeur conseillée à froid, puis on recontrôle à froid."
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "Sous-gonflé, un pneu s'écrase et chauffe : il peut éclater, allonge le freinage, use sa gomme et fait consommer plus."
+    },
+    {
+     "t": "h",
+     "x": "Lire et choisir un pneu"
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Marquage",
+      "Signification"
+     ],
+     "lignes": [
+      [
+       "205",
+       "Largeur en millimètres"
+      ],
+      [
+       "55",
+       "Hauteur du flanc, en % de la largeur"
+      ],
+      [
+       "R16",
+       "Structure radiale, jante de 16 pouces"
+      ],
+      [
+       "91 V",
+       "Charge et vitesse maximales"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Sur un même essieu, les deux pneus sont **de même type**. On les remplace donc par deux. Une hernie, une coupure profonde ou une toile visible impose le remplacement immédiat, même si les sculptures sont encore bonnes."
+    },
+    {
+     "t": "h",
+     "x": "L'hiver et la crevaison"
+    },
+    {
+     "t": "panneaux",
+     "codes": [
+      "B58"
+     ],
+     "legende": "Du 1er novembre au 31 mars, ce panneau impose quatre pneus hiver marqués du symbole 3PMSF, ou des chaînes ou chaussettes pour deux roues motrices."
+    },
+    {
+     "t": "p",
+     "x": "Une roue de secours étroite, dite **galette**, se limite à **80 km/h**. Une bombe ou un kit de réparation dépanne pour rejoindre un professionnel, pas pour finir l'année."
+    }
+   ],
+   "retenir": [
+    "Minimum légal : 1,6 mm de sculpture.",
+    "Pression chaque mois, à froid, adaptée à la charge.",
+    "On ne dégonfle jamais un pneu chaud.",
+    "Usure des deux bords : sous-gonflage. Usure du centre : surgonflage.",
+    "Deux pneus de même type par essieu.",
+    "Galette : 80 km/h maximum."
+   ]
+  },
+  {
+   "id": "M-04",
+   "titre": "Éclairage et signalisation du véhicule",
+   "min": 5,
+   "intro": "Les feux servent à voir, à être vu et à prévenir. Le bon feu dépend de la visibilité et de ceux que l'on risque d'éblouir.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Les feux avant"
+    },
+    {
+     "t": "voyants",
+     "codes": [
+      "feux-position",
+      "feux-croisement",
+      "feux-route",
+      "brouillard-av"
+     ]
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Feux",
+      "Portée",
+      "Quand ?"
+     ],
+     "lignes": [
+      [
+       "Position",
+       "Visibles à 150 m",
+       "Stationnement sans éclairage public"
+      ],
+      [
+       "Croisement",
+       "Éclairent à 30 m au moins",
+       "Nuit, pluie, brouillard, neige, tunnel"
+      ],
+      [
+       "Route",
+       "Éclairent à 100 m au moins",
+       "Nuit, route non éclairée, personne à éblouir"
+      ],
+      [
+       "Brouillard avant",
+       "Faisceau bas et large",
+       "Brouillard, neige, forte pluie"
+      ]
+     ]
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "route",
+      "lieu": "campagne",
+      "temps": "nuit",
+      "voies": "simple",
+      "axe": "discontinue",
+      "vehicules": [
+       {
+        "t": "voiture",
+        "ou": "face-loin",
+        "couleur": "gris"
+       }
+      ],
+      "tableau": {
+       "vitesse": 70,
+       "voyants": [
+        "feux-croisement"
+       ]
+      }
+     },
+     "legende": "Un véhicule arrive en face : on repasse en feux de croisement avant de l'éblouir."
+    },
+    {
+     "t": "p",
+     "x": "Dans le brouillard, les feux de route sont inutiles : les gouttelettes renvoient la lumière et forment un mur blanc. Hors agglomération, sur une route étroite et sinueuse, les feux de brouillard avant peuvent compléter les feux de route."
+    },
+    {
+     "t": "h",
+     "x": "Les feux arrière"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Rouge** : feux de position, plus vifs quand on freine (feux stop).",
+      "**Rouge très puissant** : feu de brouillard arrière.",
+      "**Orange** : clignotants et feux de détresse.",
+      "**Blanc** : feu de recul et éclairage de la plaque."
+     ]
+    },
+    {
+     "t": "voyants",
+     "codes": [
+      "brouillard-ar"
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "Feu de brouillard arrière : brouillard ou chute de neige **uniquement**. Sous la pluie, il éblouit celui qui suit et masque vos feux stop."
+    },
+    {
+     "t": "h",
+     "x": "Prévenir les autres"
+    },
+    {
+     "t": "p",
+     "x": "Le **clignotant** annonce une manœuvre avant de la commencer : changer de voie, tourner, dépasser, quitter un stationnement. Les **feux de détresse** signalent un véhicule en panne ou qui roule momentanément à allure très réduite, par exemple en arrivant sur un bouchon."
+    },
+    {
+     "t": "h",
+     "x": "Trois pièges courants"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Les **feux de jour** n'allument généralement pas l'arrière : sous la pluie ou en tunnel, mettez les feux de croisement.",
+      "Voiture chargée, l'avant se lève : **baissez** le faisceau avec la molette de réglage.",
+      "Une ampoule grillée se remplace tout de suite : de nuit, une voiture à un seul phare peut passer pour une moto."
+     ]
+    },
+    {
+     "t": "astuce",
+     "x": "Une fois par mois, contrôlez vos feux seul : garez-vous devant une vitrine ou un mur et regardez le reflet."
+    }
+   ],
+   "retenir": [
+    "Croisement : 30 m. Route : 100 m.",
+    "Brouillard avant : brouillard, neige, forte pluie.",
+    "Brouillard arrière : brouillard et neige, jamais la pluie.",
+    "Feux de jour : l'arrière reste le plus souvent éteint.",
+    "Voiture chargée : baisser le réglage des phares."
+   ]
+  },
+  {
+   "id": "M-05",
+   "titre": "Freins, direction, vitrage, entretien et contrôle technique",
+   "min": 5,
+   "intro": "Une voiture prévient avant de tomber en panne : bruit, vibration, odeur. Apprenez à reconnaître ces signaux, et à respecter le calendrier.",
+   "blocs": [
+    {
+     "t": "h",
+     "x": "Les freins"
+    },
+    {
+     "t": "p",
+     "x": "La pédale pousse un liquide qui serre des **plaquettes** contre un disque. Les plaquettes s'usent : c'est normal, à condition de les remplacer à temps."
+    },
+    {
+     "t": "scene",
+     "scene": {
+      "v": "icone",
+      "code": "plaquettes-disque"
+     },
+     "legende": "Quand la garniture est usée, le métal frotte sur le métal : le disque s'abîme et la voiture freine mal."
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Signe",
+      "Cause possible"
+     ],
+     "lignes": [
+      [
+       "Grincement ou frottement métallique",
+       "Plaquettes usées"
+      ],
+      [
+       "Pédale molle",
+       "Surchauffe, air ou fuite dans le circuit"
+      ],
+      [
+       "Voiture qui tire d'un côté en freinant",
+       "Freinage déséquilibré"
+      ],
+      [
+       "Volant qui tremble au freinage",
+       "Disques voilés"
+      ]
+     ]
+    },
+    {
+     "t": "attention",
+     "x": "Dans une longue descente, freiner sans arrêt fait surchauffer les freins, qui perdent leur efficacité. Engagez un rapport inférieur : le **frein moteur** retient la voiture."
+    },
+    {
+     "t": "h",
+     "x": "Direction et suspension"
+    },
+    {
+     "t": "p",
+     "x": "Un volant dur, du jeu, une vibration ou une voiture qui dévie en ligne droite se font contrôler vite. Des **amortisseurs** usés laissent la roue rebondir : distance de freinage plus longue, mauvaise tenue en virage, aquaplanage plus facile."
+    },
+    {
+     "t": "h",
+     "x": "Le vitrage"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Balais d'essuie-glace : à changer dès qu'ils laissent des traces, environ une fois par an.",
+      "Impact sur le pare-brise : à réparer vite, avant qu'il ne devienne une fissure.",
+      "Vitres avant et pare-brise : ils doivent laisser passer au moins **70 %** de la lumière. Un film trop sombre est interdit."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "L'entretien et le contrôle technique"
+    },
+    {
+     "t": "p",
+     "x": "Le carnet d'entretien fixe les échéances : vidange, filtres, liquide de frein, courroie de distribution. La rupture de cette courroie peut détruire le moteur. Le contrôle technique, lui, vérifie la sécurité et la pollution : il **ne remplace pas** l'entretien."
+    },
+    {
+     "t": "tab",
+     "tete": [
+      "Étape",
+      "Délai"
+     ],
+     "lignes": [
+      [
+       "Premier contrôle",
+       "Dans les 6 mois avant les 4 ans de la voiture"
+      ],
+      [
+       "Contrôles suivants",
+       "Tous les 2 ans"
+      ],
+      [
+       "Défaillance majeure",
+       "Réparer, contre-visite sous 2 mois"
+      ],
+      [
+       "Défaillance critique",
+       "Rouler seulement jusqu'à minuit le jour même"
+      ]
+     ]
+    },
+    {
+     "t": "astuce",
+     "x": "Une défaillance **mineure** n'oblige pas à une contre-visite, mais elle annonce la prochaine réparation."
+    }
+   ],
+   "retenir": [
+    "Bruit métallique au freinage : plaquettes à contrôler sans attendre.",
+    "Longue descente : frein moteur.",
+    "Amortisseurs usés : freinage plus long et tenue de route dégradée.",
+    "Vitres avant : au moins 70 % de lumière.",
+    "Contrôle technique : avant 4 ans, puis tous les 2 ans.",
+    "Contre-visite sous 2 mois ; défaillance critique : jusqu'à minuit."
+   ]
+  }
+ ],
+ "astuces": [
+  {
+   "id": "M-a01",
+   "genre": "memo",
+   "titre": "Le tableau de bord est un feu tricolore",
+   "x": "**Rouge** : je m'arrête. **Orange** : je fais contrôler. **Vert ou bleu** : c'est simplement allumé."
+  },
+  {
+   "id": "M-a02",
+   "genre": "memo",
+   "titre": "30 et 100",
+   "x": "Feux de **croisement** : 30 m. Feux de **route** : 100 m. On retient : « croiser de près, voir de loin »."
+  },
+  {
+   "id": "M-a03",
+   "genre": "piege",
+   "titre": "Le brouillard arrière sous la pluie",
+   "x": "Avant : brouillard, neige **et** forte pluie. Arrière : brouillard et neige, **jamais** la pluie. Le feu arrière est très puissant : il éblouit."
+  },
+  {
+   "id": "M-a04",
+   "genre": "methode",
+   "titre": "Bords ou centre ?",
+   "x": "Pneu **sous**-gonflé : il s'affaisse, les **bords** s'usent. Pneu **sur**-gonflé : il se bombe, le **centre** s'use. Dessinez-le une fois, vous ne l'oublierez plus."
+  },
+  {
+   "id": "M-a05",
+   "genre": "chiffre",
+   "titre": "1,6 mm",
+   "x": "C'est la limite d'usure des pneus. Les témoins au fond des rainures sont là pour éviter de sortir une règle."
+  },
+  {
+   "id": "M-a06",
+   "genre": "piege",
+   "titre": "ABS allumé, freins en panne ?",
+   "x": "Non. La voiture freine toujours, mais les roues peuvent se bloquer en cas de freinage fort. On adapte sa conduite et on répare."
+  },
+  {
+   "id": "M-a07",
+   "genre": "memo",
+   "titre": "4, 2, 2",
+   "x": "Contrôle technique : avant **4** ans, puis tous les **2** ans, contre-visite sous **2** mois."
+  },
+  {
+   "id": "M-a08",
+   "genre": "methode",
+   "titre": "Froid pour contrôler",
+   "x": "Pneus et liquide de refroidissement se contrôlent **à froid**. L'huile, moteur arrêté depuis quelques minutes. Dans tous les cas : jamais moteur tournant."
+  }
+ ],
+ "cartes": [
+  {
+   "id": "M-c01",
+   "r": "Voyant rouge allumé en roulant : que faire ?",
+   "v": "S'arrêter dès que possible, en sécurité"
+  },
+  {
+   "id": "M-c02",
+   "r": "Voyant orange allumé en roulant ?",
+   "v": "Rouler avec prudence et faire contrôler rapidement"
+  },
+  {
+   "id": "M-c03",
+   "r": "Où doit se situer le niveau d'huile ?",
+   "v": "Entre les repères mini et maxi"
+  },
+  {
+   "id": "M-c04",
+   "r": "Que remplace-t-on lors d'une vidange ?",
+   "v": "L'huile du moteur et, en général, le filtre à huile"
+  },
+  {
+   "id": "M-c05",
+   "r": "Profondeur minimale des sculptures d'un pneu ?",
+   "v": "1,6 mm"
+  },
+  {
+   "id": "M-c06",
+   "r": "À quelle fréquence contrôler la pression ?",
+   "v": "Chaque mois et avant un long trajet, à froid"
+  },
+  {
+   "id": "M-c07",
+   "r": "Portée minimale des feux de croisement ?",
+   "v": "30 m"
+  },
+  {
+   "id": "M-c08",
+   "r": "Portée minimale des feux de route ?",
+   "v": "100 m"
+  },
+  {
+   "id": "M-c09",
+   "r": "Quand allumer le feu de brouillard arrière ?",
+   "v": "Brouillard ou chute de neige, jamais sous la pluie seule"
+  },
+  {
+   "id": "M-c10",
+   "r": "Vitesse maximale avec une roue galette ?",
+   "v": "80 km/h"
+  },
+  {
+   "id": "M-c11",
+   "r": "Premier contrôle technique d'une voiture neuve ?",
+   "v": "Dans les 6 mois avant ses 4 ans"
+  },
+  {
+   "id": "M-c12",
+   "r": "Diesel : quelle forme d'étiquette à la pompe ?",
+   "v": "Un carré (B7, B10, XTL)"
+  }
+ ],
+ "questions": [
+  {
+   "id": "M-001",
+   "lecon": "M-01",
+   "diff": 1,
+   "visuel": {
+    "v": "voyant",
+    "codes": [
+     "huile"
+    ]
+   },
+   "q": "Je roule et ce voyant s'allume :",
+   "r": [
+    [
+     "Je termine mon trajet, puis je complète le niveau",
+     0
+    ],
+    [
+     "Je m'arrête dès que possible en sécurité et je coupe le moteur",
+     1
+    ],
+    [
+     "J'accélère un peu pour faire remonter la pression",
+     0
+    ]
+   ],
+   "exp": "C'est la pression d'huile : le moteur n'est plus lubrifié et peut être détruit très vite. Accélérer aggrave encore les dégâts."
+  },
+  {
+   "id": "M-002",
+   "lecon": "M-01",
+   "diff": 1,
+   "visuel": {
+    "v": "voyant",
+    "codes": [
+     "temperature"
+    ]
+   },
+   "q": "Ce voyant s'est allumé. Je suis arrêté, moteur coupé :",
+   "r": [
+    [
+     "J'attends que le moteur refroidisse avant d'intervenir",
+     1
+    ],
+    [
+     "J'ouvre tout de suite le bouchon pour ajouter de l'eau",
+     0
+    ],
+    [
+     "Je repars après deux minutes, en roulant plus vite pour ventiler",
+     0
+    ]
+   ],
+   "exp": "Le moteur surchauffe. Le liquide est brûlant et sous pression : ouvrir le bouchon à chaud provoque des brûlures graves. Repartir trop tôt peut casser le moteur."
+  },
+  {
+   "id": "M-003",
+   "lecon": "M-01",
+   "diff": 2,
+   "visuel": {
+    "v": "voyant",
+    "codes": [
+     "batterie"
+    ]
+   },
+   "q": "Ce voyant s'allume en roulant. Il signale :",
+   "r": [
+    [
+     "Des feux restés allumés",
+     0
+    ],
+    [
+     "Une batterie trop chargée",
+     0
+    ],
+    [
+     "Un défaut de recharge de la batterie",
+     1
+    ]
+   ],
+   "exp": "L'alternateur ne recharge plus la batterie : la voiture vit sur sa réserve et finira par s'arrêter. Je m'arrête en lieu sûr et je fais dépanner."
+  },
+  {
+   "id": "M-004",
+   "lecon": "M-01",
+   "diff": 2,
+   "visuel": {
+    "v": "voyant",
+    "codes": [
+     "frein"
+    ]
+   },
+   "q": "Ce voyant reste allumé alors que je roule. Il peut signaler :",
+   "r": [
+    [
+     "Un frein de parking mal desserré",
+     1
+    ],
+    [
+     "Un niveau de liquide de frein trop bas",
+     1
+    ],
+    [
+     "Que l'ABS est en train d'agir",
+     0
+    ]
+   ],
+   "exp": "Je vérifie d'abord le frein de parking. S'il est bien desserré, le circuit de freinage est en cause et je ne continue pas. L'ABS a son propre voyant."
+  },
+  {
+   "id": "M-005",
+   "lecon": "M-01",
+   "diff": 1,
+   "visuel": {
+    "v": "voyant",
+    "codes": [
+     "moteur"
+    ]
+   },
+   "q": "En roulant, ce voyant orange s'allume et reste fixe :",
+   "r": [
+    [
+     "Je m'arrête d'urgence, là où je suis",
+     0
+    ],
+    [
+     "Je roule avec prudence et je fais contrôler la voiture rapidement",
+     1
+    ],
+    [
+     "Je n'en tiens pas compte : seuls les voyants rouges sont importants",
+     0
+    ]
+   ],
+   "exp": "Orange fixe : une anomalie à faire contrôler vite, sans arrêt brutal. L'ignorer peut conduire à une panne plus grave, à plus de pollution et à un refus au contrôle technique."
+  },
+  {
+   "id": "M-006",
+   "lecon": "M-01",
+   "diff": 2,
+   "visuel": {
+    "v": "voyant",
+    "codes": [
+     "pneu"
+    ]
+   },
+   "q": "Ce voyant s'allume sur l'autoroute :",
+   "r": [
+    [
+     "Un pneu est probablement sous-gonflé",
+     1
+    ],
+    [
+     "La chaussée est devenue glissante",
+     0
+    ],
+    [
+     "Je ralentis et je contrôle les pneus dans un lieu sûr",
+     1
+    ],
+    [
+     "Je continue à la même allure jusqu'à destination",
+     0
+    ]
+   ],
+   "exp": "Il signale une pression anormale. À vitesse élevée, un pneu sous-gonflé chauffe et peut éclater : je ralentis et je vérifie sur la prochaine aire."
+  },
+  {
+   "id": "M-007",
+   "lecon": "M-01",
+   "diff": 3,
+   "visuel": {
+    "v": "voyant",
+    "codes": [
+     "abs"
+    ]
+   },
+   "q": "Ce voyant reste allumé en roulant.",
+   "g": [
+    "Les freins :",
+    "En freinage d'urgence, les roues :"
+   ],
+   "r": [
+    [
+     "Fonctionnent encore",
+     1
+    ],
+    [
+     "Ne fonctionnent plus",
+     0
+    ],
+    [
+     "Peuvent se bloquer",
+     1
+    ],
+    [
+     "Ne peuvent pas se bloquer",
+     0
+    ]
+   ],
+   "exp": "L'antiblocage est en panne, pas le freinage lui-même. Sans ABS, un freinage fort peut bloquer les roues et rendre la direction inefficace."
+  },
+  {
+   "id": "M-008",
+   "lecon": "M-01",
+   "diff": 2,
+   "visuel": {
+    "v": "route",
+    "lieu": "ville",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "discontinue",
+    "tableau": {
+     "vitesse": 0,
+     "voyants": [
+      "huile",
+      "batterie",
+      "airbag",
+      "abs"
+     ]
+    }
+   },
+   "q": "Je viens de mettre le contact, le moteur n'est pas encore lancé :",
+   "r": [
+    [
+     "Ces voyants signalent plusieurs pannes graves",
+     0
+    ],
+    [
+     "La batterie est à plat",
+     0
+    ],
+    [
+     "C'est un test normal, ils doivent s'éteindre moteur en marche",
+     1
+    ]
+   ],
+   "exp": "La voiture contrôle ses circuits. Moteur lancé, tout doit s'éteindre : c'est le voyant qui reste allumé qui doit m'alerter."
+  },
+  {
+   "id": "M-009",
+   "lecon": "M-02",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "jauge-huile"
+   },
+   "q": "Pour contrôler le niveau d'huile à la jauge, je place la voiture :",
+   "r": [
+    [
+     "Sur un sol plat, moteur arrêté depuis quelques minutes",
+     1
+    ],
+    [
+     "Sur un sol plat, moteur au ralenti",
+     0
+    ],
+    [
+     "Dans une pente, l'avant vers le bas",
+     0
+    ]
+   ],
+   "exp": "Il faut laisser l'huile redescendre dans le carter, sur un sol plat. Moteur tournant ou voiture inclinée, la mesure est fausse."
+  },
+  {
+   "id": "M-010",
+   "lecon": "M-02",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "jauge-huile"
+   },
+   "q": "Le niveau d'huile lu sur la jauge doit se trouver :",
+   "r": [
+    [
+     "Au-dessus du repère maxi, par sécurité",
+     0
+    ],
+    [
+     "Entre les repères mini et maxi",
+     1
+    ],
+    [
+     "Juste en dessous du repère mini",
+     0
+    ]
+   ],
+   "exp": "Trop peu d'huile : le moteur s'use et peut casser. Trop d'huile l'abîme aussi. Le bon niveau est toujours entre les deux repères."
+  },
+  {
+   "id": "M-011",
+   "lecon": "M-02",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "plaquettes-disque"
+   },
+   "q": "Le niveau du liquide de frein a nettement baissé. Cela peut venir :",
+   "r": [
+    [
+     "De l'usure des plaquettes",
+     1
+    ],
+    [
+     "D'une fuite dans le circuit",
+     1
+    ],
+    [
+     "Du froid, sans conséquence",
+     0
+    ]
+   ],
+   "exp": "Quand les plaquettes s'usent, le niveau descend un peu ; une fuite le fait baisser aussi et met en danger le freinage. Dans les deux cas, je fais contrôler les freins sans attendre."
+  },
+  {
+   "id": "M-012",
+   "lecon": "M-02",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "compartiment-moteur"
+   },
+   "q": "Je contrôle le niveau du liquide de refroidissement :",
+   "r": [
+    [
+     "Moteur chaud, bouchon ouvert",
+     0
+    ],
+    [
+     "Moteur tournant, au ralenti",
+     0
+    ],
+    [
+     "Moteur froid, avec les repères du réservoir",
+     1
+    ]
+   ],
+   "exp": "Le réservoir, appelé vase d'expansion, porte des repères mini et maxi lisibles sans l'ouvrir. À chaud, le liquide sous pression peut jaillir et brûler."
+  },
+  {
+   "id": "M-013",
+   "lecon": "M-02",
+   "diff": 1,
+   "visuel": null,
+   "q": "Faire la vidange du moteur, c'est :",
+   "r": [
+    [
+     "Ajouter l'huile qui manque",
+     0
+    ],
+    [
+     "Remplacer l'huile usagée",
+     1
+    ],
+    [
+     "Vider le réservoir de carburant",
+     0
+    ]
+   ],
+   "exp": "L'huile perd ses qualités avec le temps et les kilomètres. On la remplace, en général avec le filtre à huile. Ajouter l'huile manquante s'appelle faire l'appoint."
+  },
+  {
+   "id": "M-014",
+   "lecon": "M-02",
+   "diff": 3,
+   "visuel": {
+    "v": "voyant",
+    "codes": [
+     "batterie"
+    ]
+   },
+   "q": "Ma batterie est à plat. Une autre voiture m'aide, avec des câbles. Je relie d'abord :",
+   "r": [
+    [
+     "Les deux bornes négatives (−)",
+     0
+    ],
+    [
+     "Le + d'une batterie au − de l'autre",
+     0
+    ],
+    [
+     "Les deux bornes positives (+)",
+     1
+    ]
+   ],
+   "exp": "Câble rouge d'abord, de + à +. Ensuite le noir : le − de la batterie de secours, puis une partie métallique du moteur en panne. Relier + et − provoque un court-circuit."
+  },
+  {
+   "id": "M-015",
+   "lecon": "M-02",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "station-service"
+   },
+   "q": "Ma voiture a un moteur diesel. À la pompe, je choisis l'étiquette :",
+   "r": [
+    [
+     "B7, dans un carré",
+     1
+    ],
+    [
+     "E10, dans un rond",
+     0
+    ],
+    [
+     "E85, dans un rond",
+     0
+    ]
+   ],
+   "exp": "Le carré désigne le diesel (B7, B10, XTL), le rond l'essence (E5, E10, E85). En cas d'erreur, il ne faut surtout pas démarrer."
+  },
+  {
+   "id": "M-016",
+   "lecon": "M-03",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "pneu-usure"
+   },
+   "q": "La profondeur des sculptures d'un pneu de voiture ne doit pas descendre en dessous de :",
+   "r": [
+    [
+     "0,6 mm",
+     0
+    ],
+    [
+     "1,6 mm",
+     1
+    ],
+    [
+     "2,6 mm",
+     0
+    ]
+   ],
+   "exp": "La limite légale est de 1,6 mm. Les témoins d'usure, au fond des rainures, permettent de la repérer d'un coup d'œil."
+  },
+  {
+   "id": "M-017",
+   "lecon": "M-03",
+   "diff": 3,
+   "visuel": {
+    "v": "icone",
+    "code": "pneu-pression"
+   },
+   "q": "Après 50 km de route, je mesure une pression un peu supérieure à la valeur conseillée à froid :",
+   "r": [
+    [
+     "Je dégonfle jusqu'à la valeur conseillée",
+     0
+    ],
+    [
+     "C'est normal : un pneu chaud affiche une pression plus élevée",
+     1
+    ],
+    [
+     "Je ne dégonfle pas, je recontrôlerai à froid",
+     1
+    ]
+   ],
+   "exp": "La chaleur fait monter la pression. Si je dégonfle maintenant, le pneu sera sous-gonflé une fois refroidi."
+  },
+  {
+   "id": "M-018",
+   "lecon": "M-03",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "pneu-usure"
+   },
+   "q": "Mes pneus avant sont usés sur les deux bords, mais peu au centre. J'ai sans doute roulé :",
+   "r": [
+    [
+     "Avec des pneus pas assez gonflés",
+     1
+    ],
+    [
+     "Avec des pneus trop gonflés",
+     0
+    ],
+    [
+     "Avec un seul pneu mal équilibré",
+     0
+    ]
+   ],
+   "exp": "Un pneu sous-gonflé s'affaisse et porte sur ses bords. Trop gonflé, il se bombe et s'use au centre."
+  },
+  {
+   "id": "M-019",
+   "lecon": "M-03",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "pneu-pression"
+   },
+   "q": "Rouler avec des pneus sous-gonflés :",
+   "r": [
+    [
+     "Augmente le risque d'éclatement",
+     1
+    ],
+    [
+     "Améliore l'adhérence sur route sèche",
+     0
+    ],
+    [
+     "Augmente la consommation",
+     1
+    ],
+    [
+     "Ne change que le confort",
+     0
+    ]
+   ],
+   "exp": "Le pneu s'écrase, chauffe et freine la voiture : il peut éclater et fait consommer plus. La tenue de route est moins bonne, jamais meilleure."
+  },
+  {
+   "id": "M-020",
+   "lecon": "M-03",
+   "diff": 2,
+   "visuel": null,
+   "q": "J'ai crevé. Je roule avec une roue de secours étroite, de type galette. Ma vitesse ne doit pas dépasser :",
+   "r": [
+    [
+     "50 km/h",
+     0
+    ],
+    [
+     "110 km/h",
+     0
+    ],
+    [
+     "80 km/h",
+     1
+    ]
+   ],
+   "exp": "Une galette est une roue provisoire, plus étroite, à l'adhérence réduite : 80 km/h au maximum, le temps de rejoindre un réparateur."
+  },
+  {
+   "id": "M-021",
+   "lecon": "M-03",
+   "diff": 2,
+   "visuel": null,
+   "q": "Je dois remplacer un pneu avant très abîmé. Les deux pneus de l'essieu avant :",
+   "r": [
+    [
+     "Peuvent être différents si leur pression est la même",
+     0
+    ],
+    [
+     "Doivent être du même type",
+     1
+    ],
+    [
+     "Doivent être l'un neuf, l'autre usagé",
+     0
+    ]
+   ],
+   "exp": "Deux pneus de types différents n'adhèrent pas de la même façon : la voiture peut dévier au freinage. On remplace donc les pneus par deux, sur le même essieu."
+  },
+  {
+   "id": "M-022",
+   "lecon": "M-03",
+   "diff": 3,
+   "visuel": {
+    "v": "panneau",
+    "codes": [
+     "B58"
+    ]
+   },
+   "q": "Le 15 décembre, j'entre dans cette zone avec quatre pneus été. Je dois avoir dans ma voiture :",
+   "r": [
+    [
+     "Des chaînes ou des chaussettes pour deux roues motrices",
+     1
+    ],
+    [
+     "Une pelle et du sel",
+     0
+    ],
+    [
+     "Rien de plus s'il n'a pas neigé",
+     0
+    ]
+   ],
+   "exp": "Du 1er novembre au 31 mars, il faut quatre pneus hiver, ou des chaînes ou chaussettes pour au moins deux roues motrices. L'obligation vaut même sans neige au sol."
+  },
+  {
+   "id": "M-023",
+   "lecon": "M-04",
+   "diff": 1,
+   "visuel": {
+    "v": "voyant",
+    "codes": [
+     "feux-croisement"
+    ]
+   },
+   "q": "Ce voyant m'indique que j'ai allumé :",
+   "r": [
+    [
+     "Les feux de position",
+     0
+    ],
+    [
+     "Les feux de route",
+     0
+    ],
+    [
+     "Les feux de croisement",
+     1
+    ]
+   ],
+   "exp": "Le faisceau dessiné descend vers la route : ce sont les feux de croisement, voyant vert. Celui des feux de route est bleu, avec un faisceau horizontal."
+  },
+  {
+   "id": "M-024",
+   "lecon": "M-04",
+   "diff": 1,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "nuit",
+    "voies": "simple",
+    "axe": "discontinue",
+    "tableau": {
+     "vitesse": 80
+    }
+   },
+   "q": "La route est déserte et sans éclairage public. Je circule avec :",
+   "r": [
+    [
+     "Les feux de position",
+     0
+    ],
+    [
+     "Les feux de route",
+     1
+    ],
+    [
+     "Les feux de jour",
+     0
+    ]
+   ],
+   "exp": "Personne à éblouir, pas d'éclairage : les feux de route éclairent à au moins 100 m. À 80 km/h, il faut environ 64 m pour s'arrêter, bien plus que ce qu'éclairent les autres feux."
+  },
+  {
+   "id": "M-025",
+   "lecon": "M-04",
+   "diff": 2,
+   "visuel": {
+    "v": "voyant",
+    "codes": [
+     "feux-croisement",
+     "feux-route"
+    ]
+   },
+   "q": "Portée minimale de l'éclairage.",
+   "g": [
+    "Feux de croisement :",
+    "Feux de route :"
+   ],
+   "r": [
+    [
+     "30 m",
+     1
+    ],
+    [
+     "100 m",
+     0
+    ],
+    [
+     "30 m",
+     0
+    ],
+    [
+     "100 m",
+     1
+    ]
+   ],
+   "exp": "30 m pour les feux de croisement, qui n'éblouissent pas ; 100 m pour les feux de route, à couper dès que quelqu'un peut être ébloui."
+  },
+  {
+   "id": "M-026",
+   "lecon": "M-04",
+   "diff": 3,
+   "visuel": {
+    "v": "voyant",
+    "codes": [
+     "brouillard-ar"
+    ]
+   },
+   "q": "Je peux allumer ce feu :",
+   "r": [
+    [
+     "Par forte pluie",
+     0
+    ],
+    [
+     "Dans le brouillard",
+     1
+    ],
+    [
+     "Quand il neige",
+     1
+    ],
+    [
+     "La nuit, sur route mouillée",
+     0
+    ]
+   ],
+   "exp": "Le feu de brouillard arrière est réservé au brouillard et aux chutes de neige. Sous la pluie, il éblouit le conducteur qui suit et cache mes feux stop."
+  },
+  {
+   "id": "M-027",
+   "lecon": "M-04",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "lieu": "campagne",
+    "temps": "pluie",
+    "voies": "simple",
+    "axe": "discontinue",
+    "vehicules": [
+     {
+      "t": "voiture",
+      "ou": "face-loin",
+      "couleur": "gris"
+     }
+    ],
+    "tableau": {
+     "vitesse": 60
+    }
+   },
+   "q": "En plein jour, il pleut très fort. Je peux utiliser :",
+   "r": [
+    [
+     "Les feux de croisement",
+     1
+    ],
+    [
+     "Les feux de brouillard avant",
+     1
+    ],
+    [
+     "Le feu de brouillard arrière",
+     0
+    ],
+    [
+     "Les feux de position seuls",
+     0
+    ]
+   ],
+   "exp": "Les feux de croisement sont obligatoires, et les feux de brouillard avant peuvent les compléter par forte pluie. Le feu de brouillard arrière reste interdit, et les feux de position ne suffisent pas."
+  },
+  {
+   "id": "M-028",
+   "lecon": "M-04",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "balai-feux-arriere"
+   },
+   "q": "Je constate qu'un de mes feux stop ne s'allume plus :",
+   "r": [
+    [
+     "Je le fais réparer au plus vite",
+     1
+    ],
+    [
+     "J'attends le prochain contrôle technique",
+     0
+    ],
+    [
+     "Ce n'est pas urgent, l'autre fonctionne",
+     0
+    ]
+   ],
+   "exp": "Le véhicule qui suit doit comprendre tout de suite que je freine. Tous les feux doivent fonctionner en permanence, pas seulement le jour du contrôle technique."
+  },
+  {
+   "id": "M-029",
+   "lecon": "M-04",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "lieu": "autoroute",
+    "temps": "pluie",
+    "voies": "double",
+    "axe": "discontinue",
+    "tableau": {
+     "vitesse": 100
+    }
+   },
+   "q": "Il pleut, en plein jour. Seuls mes feux de jour sont allumés :",
+   "r": [
+    [
+     "Ils suffisent, puisqu'il fait jour",
+     0
+    ],
+    [
+     "J'allume les feux de croisement",
+     1
+    ],
+    [
+     "Mes feux arrière sont peut-être éteints",
+     1
+    ]
+   ],
+   "exp": "Les feux de jour éclairent peu et laissent souvent l'arrière éteint : on ne me voit pas de derrière. Sous la pluie, les feux de croisement sont obligatoires, même en plein jour."
+  },
+  {
+   "id": "M-030",
+   "lecon": "M-04",
+   "diff": 2,
+   "visuel": {
+    "v": "icone",
+    "code": "phares"
+   },
+   "q": "Je pars la nuit avec quatre passagers et un coffre plein. Avec la commande de réglage, mes phares :",
+   "r": [
+    [
+     "Je les relève, pour voir plus loin",
+     0
+    ],
+    [
+     "Je les abaisse",
+     1
+    ],
+    [
+     "Je ne les règle pas, la charge n'a pas d'effet",
+     0
+    ]
+   ],
+   "exp": "La charge fait descendre l'arrière et monter l'avant : le faisceau se relève et éblouit en face. Je l'abaisse pour compenser."
+  },
+  {
+   "id": "M-031",
+   "lecon": "M-05",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "plaquettes-disque"
+   },
+   "q": "J'entends un frottement métallique à chaque freinage. Je pense d'abord :",
+   "r": [
+    [
+     "À des pneus trop gonflés",
+     0
+    ],
+    [
+     "À des plaquettes usées",
+     1
+    ],
+    [
+     "À une batterie faible",
+     0
+    ]
+   ],
+   "exp": "Quand la garniture des plaquettes est usée, le métal frotte sur le disque : je freine mal et j'abîme le disque. C'est une réparation urgente."
+  },
+  {
+   "id": "M-032",
+   "lecon": "M-05",
+   "diff": 3,
+   "visuel": {
+    "v": "route",
+    "lieu": "montagne",
+    "temps": "jour",
+    "voies": "simple",
+    "axe": "continue",
+    "panneaux": [
+     "A16"
+    ],
+    "tableau": {
+     "vitesse": 60
+    }
+   },
+   "q": "Je freine sans arrêt depuis plusieurs kilomètres et la pédale devient molle :",
+   "r": [
+    [
+     "Je coupe le contact pour ralentir",
+     0
+    ],
+    [
+     "Je passe au point mort pour soulager les freins",
+     0
+    ],
+    [
+     "Je rétrograde, puis je m'arrête dès que possible pour laisser refroidir",
+     1
+    ]
+   ],
+   "exp": "Les freins surchauffent et perdent leur efficacité. Un rapport inférieur retient la voiture. Au point mort, elle prendrait de la vitesse ; contact coupé, je perdrais les assistances."
+  },
+  {
+   "id": "M-033",
+   "lecon": "M-05",
+   "diff": 1,
+   "visuel": {
+    "v": "icone",
+    "code": "controle-technique"
+   },
+   "q": "J'achète une voiture neuve. Son premier contrôle technique a lieu :",
+   "r": [
+    [
+     "Dans les 6 mois avant ses 4 ans",
+     1
+    ],
+    [
+     "À la fin de la garantie",
+     0
+    ],
+    [
+     "Au bout de 2 ans",
+     0
+    ]
+   ],
+   "exp": "Premier contrôle dans les 6 mois qui précèdent les 4 ans de la voiture, puis tous les 2 ans. La garantie n'a aucun lien avec cette date."
+  },
+  {
+   "id": "M-034",
+   "lecon": "M-05",
+   "diff": 3,
+   "visuel": {
+    "v": "icone",
+    "code": "controle-technique"
+   },
+   "q": "Le contrôle technique de ma voiture révèle une défaillance critique. Sans réparation, je peux rouler :",
+   "r": [
+    [
+     "Pendant 2 mois",
+     0
+    ],
+    [
+     "Jusqu'à minuit, le jour même",
+     1
+    ],
+    [
+     "Jusqu'au prochain contrôle, dans 2 ans",
+     0
+    ]
+   ],
+   "exp": "Critique signifie danger immédiat : la voiture ne circule plus après minuit, le jour du contrôle. Le délai de 2 mois concerne la contre-visite."
+  },
+  {
+   "id": "M-035",
+   "lecon": "M-05",
+   "diff": 2,
+   "visuel": null,
+   "q": "Je veux faire poser un film sombre sur mes vitres avant. Elles doivent laisser passer au moins :",
+   "r": [
+    [
+     "30 % de la lumière",
+     0
+    ],
+    [
+     "50 % de la lumière",
+     0
+    ],
+    [
+     "70 % de la lumière",
+     1
+    ]
+   ],
+   "exp": "Pare-brise et vitres latérales avant : 70 % au minimum. Plus sombres, elles gênent la vision de nuit et empêchent les autres usagers de croiser mon regard."
+  },
+  {
+   "id": "M-036",
+   "lecon": "M-05",
+   "diff": 2,
+   "visuel": null,
+   "q": "Des amortisseurs usés :",
+   "r": [
+    [
+     "Allongent la distance de freinage",
+     1
+    ],
+    [
+     "Dégradent la tenue de route en virage",
+     1
+    ],
+    [
+     "Ne changent que le confort des passagers",
+     0
+    ]
+   ],
+   "exp": "L'amortisseur plaque la roue au sol. Usé, il la laisse rebondir : moins d'adhérence, donc un freinage plus long et des virages moins sûrs."
+  }
+ ]
+}
